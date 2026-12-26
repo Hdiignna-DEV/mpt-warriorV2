@@ -1,0 +1,750 @@
+[
+ {
+  "slug": "selamat-datang-warrior",
+  "title": "Selamat Datang, Warrior",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Kamu memegang pintu masuk ke dunia Mindset Plan Trader. Edisi Umum ini dibuat untuk satu tujuan: membuatmu paham, bukan sekadar tahu, bagaimana trader yang bertahan lama berpikir."
+   },
+   {
+    "type": "p",
+    "text": "Kebanyakan orang masuk ke trading dengan pertanyaan, \"Beli atau jual di mana?\" Trader yang bertahan memulai dengan pertanyaan lain: \"Berapa yang siap saya risikokan, dan apa rencana saya kalau salah?\" Seluruh isi modul ini bergerak dari pergeseran pertanyaan itu."
+   },
+   {
+    "type": "p",
+    "text": "Siapa kami, nilai apa yang kami pegang, dan apa itu THE MPT WAY."
+   },
+   {
+    "type": "p",
+    "text": "Mengapa emosi, bukan analisis, yang paling sering merusak trader. Dan cara mengelolanya."
+   },
+   {
+    "type": "p",
+    "text": "Aturan risiko 1% dan mengapa melindungi modal lebih penting daripada mengejar profit."
+   },
+   {
+    "type": "p",
+    "text": "Cara membaca arah market dan level penting dengan chart yang bersih."
+   },
+   {
+    "type": "p",
+    "text": "Rencana tujuh hari, template plan sederhana, dan kuis akhir untuk mengukur pemahamanmu."
+   },
+   {
+    "type": "p",
+    "text": "Baca satu bab per sesi Jangan dikebut. Satu bab cukup 45-60 menit. Berhenti di akhir bab."
+   },
+   {
+    "type": "p",
+    "text": "Kerjakan Cek Pemahaman Tutup jawabannya, jawab dulu dengan kata-katamu sendiri, baru bandingkan."
+   },
+   {
+    "type": "p",
+    "text": "Catat satu hal yang berubah Di akhir tiap bab, tulis satu kebiasaan yang akan kamu ubah mulai besok."
+   },
+   {
+    "type": "p",
+    "text": "Simpan modul ini Baca ulang tiap bulan. Pemahaman trading tumbuh lewat pengulangan, bukan sekali baca."
+   },
+   {
+    "type": "p",
+    "text": "Semua angka dan gambar di modul ini adalah ilustrasi untuk belajar. Modul ini tidak memberi sinyal beli atau jual, dan tidak menjanjikan hasil. Trading berisiko tinggi. Baca disclaimer di halaman awal."
+   },
+   {
+    "type": "p",
+    "text": "MPT menerbitkan dua edisi. Edisi Umum (yang kamu pegang) adalah pengantar yang terbuka untuk siapa saja. Edisi Member adalah modul lengkap enam bab yang dipakai dalam pembinaan komunitas. Di sepanjang halaman ini kamu akan menemui kotak kuning bertanda \"Ada di Edisi Member\": itu penanda materi yang dibahas lebih dalam di sana. Edisi Umum"
+   },
+   {
+    "type": "p",
+    "text": "Menjadi Plan Warrior yang siap eksekusi Enam modul: Mindset, Shield, Map, Sword, Chronicle, Med-Kit"
+   },
+   {
+    "type": "p",
+    "text": "SOP ritual harian, setup entry, manajemen posisi, jurnal, scaling"
+   },
+   {
+    "type": "p",
+    "text": "Kenali MPT Identitas, nilai, dan cara berpikir komunitas “Trading bukan tentang seberapa cepat kita kaya, melainkan seberapa lama kita mampu bertahan dan tumbuh secara konsisten.”"
+   },
+   {
+    "type": "p",
+    "text": "Mengenal apa itu Mindset Plan Trader Memahami lima nilai inti komunitas Memahami empat pilar THE MPT WAY Mengenal kode utama: No Plan, No Trade"
+   }
+  ],
+  "key_points": [],
+  "briefing": "Aku Commander Arka. Selama beberapa jam ke depan aku menemanimu. Aku tidak menjanjikan profit. Aku menjanjikan satu hal: kalau kamu paham isi halaman ini, kamu tidak akan trading seperti kebanyakan pemula. Apa yang akan kamu dapat Bagian Selamat datang di barisan, Warrior. Sebelum belajar membaca peta, kenali dulu siapa kita dan untuk apa kita berlatih."
+ },
+ {
+  "slug": "profil-mindset-plan-trader",
+  "title": "Profil Mindset Plan Trader",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Di tengah pasar yang bergerak liar, apa yang membuat sebuah komunitas layak diikuti: sinyalnya, atau caranya membentuk kamu? Mindset Plan Trader (MPT) adalah wadah edukasi dan komunitas trading yang berdedikasi mencetak trader mandiri dengan integritas, disiplin tinggi, dan logika yang matang. MPT hadir sebagai kompas agar trader tidak terjebak spekulasi liar dan emosi sesaat. MPT bukan komunitas sinyal. MPT adalah tempat berlatih: membangun pola pikir, aturan, dan kebiasaan yang membuat seseorang mampu berdiri sendiri di depan chart."
+   },
+   {
+    "type": "p",
+    "text": "Integritas Jujur pada diri sendiri, jujur pada jurnal, jujur pada proses."
+   },
+   {
+    "type": "p",
+    "text": "Profesionalisme Memperlakukan trading sebagai bisnis serius, bukan hobi atau judi."
+   },
+   {
+    "type": "p",
+    "text": "Kemandirian Membangun kemampuan analisis sendiri, tidak bergantung pada sinyal. Kedisiplinan Patuh pada rencana tanpa kompromi. Kerendahan hati Selalu siap belajar dan menerima bahwa pasar selalu benar. BRIEFING ARKA"
+   },
+   {
+    "type": "p",
+    "text": "Kalau ada yang menjanjikan profit pasti, itu bukan cara kita. Kita berlatih supaya bisa berdiri sendiri."
+   }
+  ],
+  "key_points": [],
+  "briefing": ""
+ },
+ {
+  "slug": "empat-pilar-the-mpt-way",
+  "title": "Empat Pilar: THE MPT WAY",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Sebuah bangunan tidak berdiri dengan satu tiang. THE MPT WAY punya empat, dan semuanya wajib terpasang."
+   },
+   {
+    "type": "p",
+    "text": "Empat pilar THE MPT WAY: Mindset, Plan, Risk Management, Discipline."
+   },
+   {
+    "type": "p",
+    "text": "Menerima risiko sebagai bagian dari bisnis; tenang menghadapi kondisi market; tidak terpengaruh hasil trade sebelumnya."
+   },
+   {
+    "type": "p",
+    "text": "Titik entry, stop loss, dan target ditentukan sebelum entry; pt ada skenario cadangan jika market berbalik."
+   },
+   {
+    "type": "p",
+    "text": "Risiko per trade maksimal 1% dari equity; lot dihitung dari jarak stop loss; tidak averaging posisi yang rugi."
+   },
+   {
+    "type": "p",
+    "text": "Entry hanya saat setup valid; stop loss tidak dilebarkan; jurnal diisi jujur."
+   },
+   {
+    "type": "p",
+    "text": "Tidak entry sebelum titik masuk, stop loss, dan target ditentukan."
+   },
+   {
+    "type": "p",
+    "text": "Tujuannya membuat trader mandiri, bukan bergantung pada orang lain."
+   },
+   {
+    "type": "p",
+    "text": "Janji Setia Plan Warrior (kode etik), Lembar Komitmen, jenjang level keanggotaan, aturan komunitas, glossary, dan koleksi quote ada di Bagian I Edisi Member."
+   },
+   {
+    "type": "p",
+    "text": "Pasar tidak bisa kamu kendalikan. Yang bisa kamu kendalikan adalah dirimu."
+   },
+   {
+    "type": "p",
+    "text": "Membedakan trader spekulan dan trader pebisnis Mengenali tiga serigala emosi: Greed, Fear, Hope Memahami probabilitas, losing streak, dan expectancy Mengenal kerangka 4R untuk membangun disiplin"
+   }
+  ],
+  "key_points": [
+   "Empat pilar: Mindset, Plan, Risk Management, Discipline.",
+   "Satu pilar lemah membuat seluruh bangunan goyah, sekuat apa pun pilar lainnya.",
+   "Kode utama komunitas: No Plan, No Trade."
+  ],
+  "briefing": "Analisis hanya separuh perang. Separuh lainnya terjadi di kepalamu. Kita mulai dari sana, Warrior."
+ },
+ {
+  "slug": "dari-spekulan-menjadi-pebisnis",
+  "title": "Dari Spekulan Menjadi Pebisnis",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Dua orang membuka posisi yang sama pada setengah detik yang sama. Satu bertahan sepuluh tahun, satu menyerah dalam dua bulan. Bedanya bukan di chart. Trader spekulan mengejar satu hal: menang di trade berikutnya. Trader pebisnis memikirkan hal lain: apakah sistem-nya menguntungkan setelah ratusan trade, dan apakah risikonya terkendali di tiap langkah. Spekulan"
+   },
+   {
+    "type": "p",
+    "text": "Bertanya \"apakah trade ini sesuai plan dan risikonya wajar?\""
+   },
+   {
+    "type": "p",
+    "text": "Pemilik restoran tidak panik saat satu pelanggan pergi tanpa memesan. Ia tahu bisnisnya bergantung pada ratusan pelanggan, bukan satu orang. Ia punya biaya tetap, standar kualitas, dan catatan keuangan. Trade yang rugi adalah biaya operasional, bukan kegagalan pribadi. Yang berbahaya adalah satu pesanan sebesar itu sampai menutup restoran: karena itu ada batas risiko per trade."
+   },
+   {
+    "type": "p",
+    "text": "Berhenti bertanya \"bagaimana caranya menang hari ini?\" Mulai bertanya \"bagaimana caranya masih trading satu tahun lagi?\" Pertanyaan kedua mengubah semua keputusanmu."
+   },
+   {
+    "type": "p",
+    "text": "Pernyataan identitas Plan Warrior (centang yang sudah kamu yakini)"
+   },
+   {
+    "type": "bullet",
+    "text": "Saya trading untuk membangun bisnis jangka panjang, bukan mengejar untung cepat. ☐ Saya menilai diri dari proses, bukan hasil satu trade. ☐ Saya menerima bahwa loss adalah bagian dari bisnis. ☐ Saya tidak menambah risiko untuk membalas kerugian. BRIEFING ARKA"
+   },
+   {
+    "type": "p",
+    "text": "Satu loss bukan akhir dunia. Yang mengakhiri karier trader adalah keputusan emosional sesudah loss itu."
+   }
+  ],
+  "key_points": [],
+  "briefing": ""
+ },
+ {
+  "slug": "tiga-serigala-emosi",
+  "title": "Tiga Serigala Emosi",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Di dalam setiap trader ada tiga serigala. Mereka tidak bisa dibunuh. Tapi mereka bisa dijinakkan kalau kamu mengenali wajahnya. Serigala"
+   },
+   {
+    "type": "p",
+    "text": "Menambah lot melebihi hitungan, tidak mau tutup profit, terlalu banyak trade dalam sehari."
+   },
+   {
+    "type": "p",
+    "text": "Cut profit terlalu cepat, ragu entry di setup valid, lot jauh di bawah hitungan."
+   },
+   {
+    "type": "p",
+    "text": "Menggeser atau menghapus stop loss, \"Nanti juga balik\", membiarkan posisi rugi menggantung."
+   },
+   {
+    "type": "p",
+    "text": "Greed bukan berarti ingin untung. Semua trader ingin untung. Greed adalah ketika keinginan itu mengalahkan rencana: lot diperbesar karena \"lagi hoki\", target digeser terus karena \"kayaknya masih naik\", atau membuka trade ketiga, keempat, kelima padahal batas harian sudah lewat."
+   },
+   {
+    "type": "p",
+    "text": "Dua trade pagi, keduanya profit kecil sesuai plan. Merasa \"on fire\", ia membuka tiga trade lagi tanpa setup jelas. Sore hari, semua profit pagi habis dan ia rugi bersih."
+   },
+   {
+    "type": "p",
+    "text": "Pelajaran: setelah target tercapai, hentikan. Hari bagus bukan izin untuk melanggar aturan."
+   },
+   {
+    "type": "p",
+    "text": "Fear membuat trader membuang keunggulannya sendiri. Setup valid muncul, tapi ia ragu. Atau ia masuk lalu menutup begitu profit kecil muncul karena takut berbalik, lalu melihat harga lanjut jauh ke target. Setelah dua-tiga loss berturut-turut, rasa takut bertambah dan ia berhenti trading di setup yang sebenarnya bagus."
+   },
+   {
+    "type": "p",
+    "text": "Sistemnya menunjukkan win rate 55% dengan RRR 1:2. Dari 20 setup valid, ia hanya mengambil 5 karena takut. Sisanya dilewatkan. Jika ia mengeksekusi konsisten, 20 setup bisa menghasilkan sekitar +13R (13 kali risiko per trade). Fear mengubah peluang itu menjadi hasil yang nyaris nol."
+   },
+   {
+    "type": "p",
+    "text": "Serigala ketiga: Hope Hope paling licik karena menyamar sebagai kesabaran. Trader menggeser stop loss \"sedikit saja\" agar tidak kena, dengan harapan harga akan kembali. Satu kali berhasil, dan kebiasaan buruk itu diberi hadiah. Sampai suatu hari harga tidak kembali."
+   },
+   {
+    "type": "p",
+    "text": "Menggeser stop loss untuk menghindari loss kecil adalah jalan tercepat menuju loss besar. Stop loss ditentukan sebelum entry dan tidak boleh dilebarkan."
+   },
+   {
+    "type": "p",
+    "text": "Rutinitas singkat sebelum trading: cek kondisi mental, baca plan, tentukan batas hari ini."
+   },
+   {
+    "type": "p",
+    "text": "Sebelum klik entry, jeda 10 detik: \"Apakah ini sesuai plan, atau sesuai perasaanku?\""
+   },
+   {
+    "type": "p",
+    "text": "Catat apa yang kamu rasakan saat entry dan exit. Pola emosi baru terlihat setelah dicatat."
+   },
+   {
+    "type": "p",
+    "text": "Tentukan jumlah trade dan batas rugi harian sebelum market dibuka."
+   },
+   {
+    "type": "p",
+    "text": "Setelah rangkaian loss, berhenti dan menjauh dari layar. Menyerang balik saat emosi sedang panas hampir selalu memperburuk keadaan."
+   },
+   {
+    "type": "p",
+    "text": "Ceritakan plan-mu pada rekan sesama trader yang bisa menegurmu."
+   },
+   {
+    "type": "p",
+    "text": "coGreed adalah ketika keinginan itu mengalahkan rencana Jawaban singkat"
+   },
+   {
+    "type": "p",
+    "text": "Mengubah loss kecil terencana menjadi loss besar yang tak terkendali."
+   },
+   {
+    "type": "p",
+    "text": "Enam teknik netralisasi emosi dengan templat, self-assessment profil emosi, contoh kasus lengkap, dan sistem sanksi Cooling Off ada di Modul 1 Edisi Member."
+   }
+  ],
+  "key_points": [
+   "Greed, Fear, dan Hope adalah tiga musuh internal yang pasti ada pada setiap trader.",
+   "Mengenali wajahnya lebih penting daripada mencoba menghilangkannya.",
+   "Aturan tertulis dan batas harian adalah senjata terbaik melawan emosi."
+  ],
+  "briefing": ""
+ },
+ {
+  "slug": "hukum-probabilitas-salah-bukan-gagal",
+  "title": "Hukum Probabilitas: Salah Bukan Gagal",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Dua trader memegang setup yang sama, win rate 50%. Satu rugi tiga kali berturut-turut lalu berhenti. Yang lain rugi tiga kali lalu tetap mengikuti rencana. Hanya satu yang masih ada di tahun depan. Setiap trade adalah satu lemparan dalam rangkaian panjang. Hasil satu trade hampir tidak berarti. Yang berarti adalah hasil ratusan trade. Karena itu loss bukan bukti sistemmu salah. Ia bagian wajar dari distribusi hasil."
+   },
+   {
+    "type": "p",
+    "text": "Bahkan dengan win rate 50%, rentetan loss beruntun pasti muncul. Dalam 100 trade, lima loss berturut-turut kemungkinannya lebih dari 80% untuk terjadi minimal sekali. Pemula mengira itu pertanda sistem rusak. Trader berpengalaman menganggapnya hal yang sudah dihitung."
+   },
+   {
+    "type": "p",
+    "text": "Kamu tidak perlu menang lebih dari separuh. Kamu perlu rata-rata keuntungan lebih besar daripada rata-rata kerugian. Hubungannya sederhana:"
+   },
+   {
+    "type": "p",
+    "text": "Dengan RRR 1:2 kamu bisa salah dua dari tiga trade dan tetap impas. Itu sebabnya MPT menetapkan RRR minimal 1:2: kamu tidak perlu sempurna untuk tetap hidup."
+   },
+   {
+    "type": "p",
+    "text": "Simulasi: 100 trade, win rate 50%, RRR 1:2, risiko $10 Hasil"
+   },
+   {
+    "type": "p",
+    "text": "Setengah dari trade-nya kalah, dan hasil akhirnya tetap positif. Itulah kekuatan memikirkan rangkaian, bukan satu trade."
+   },
+   {
+    "type": "p",
+    "text": "\"Sampel saya baru sedikit. Saya evaluasi setelah cukup banyak trade.\""
+   },
+   {
+    "type": "p",
+    "text": "Hasil acak per trade; keunggulan terlihat dalam ratusan trade."
+   },
+   {
+    "type": "p",
+    "text": "3. Win rate 50%, RRR 1:2, risiko $10, 100 trade. Hasil bersih?"
+   },
+   {
+    "type": "p",
+    "text": "Hukum angka besar dengan simulasi lengkap, tabel losing streak, expectancy, dan latihan hitung ada di Modul 1 Edisi Member."
+   }
+  ],
+  "key_points": [
+   "Hasil satu trade hampir tidak bermakna. Pikirkan rangkaian ratusan trade.",
+   "Losing streak pasti datang. Yang menentukan nasibmu adalah cara menghadapinya.",
+   "Win rate impas = 1 ÷ (1 + RRR). Dengan RRR 1:2, win rate 33.3% sudah impas. Cek Pemahaman"
+  ],
+  "briefing": ""
+ },
+ {
+  "slug": "disiplin-sebagai-mata-uang",
+  "title": "Disiplin sebagai Mata Uang",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Di trading, disiplin adalah satu-satunya aset yang sepenuhnya milikmu. Strategi bisa ditiru. Disiplin tidak bisa dipinjam. Disiplin sulit karena otak manusia dirancang untuk mencari kenyamanan dan menghindari rasa sakit. Menaati stop loss terasa seperti menerima kekalahan. Menunggu setup terasa seperti membuang waktu. Karena itu disiplin perlu sistem, bukan sekadar niat."
+   },
+   {
+    "type": "p",
+    "text": "Trade yang melanggar aturan lalu kebetulan profit justru yang paling berbahaya. Ia memberi hadiah pada perilaku buruk, dan perilaku yang diberi hadiah akan diulang."
+   },
+   {
+    "type": "p",
+    "text": "Cek kalender ekonomi dan tulis plan harian sebelum market; jurnal di malam hari."
+   },
+   {
+    "type": "p",
+    "text": "\"Setiap posisi WAJIB punya stop loss sebelum entry. Tanpa pengecualian.\""
+   },
+   {
+    "type": "p",
+    "text": "o kecil setelah seminggu penuh patuh plan, terlepas dari Hadiah pt hasil profit. Jeda trading dan evaluasi tertulis setelah melanggar aturan."
+   },
+   {
+    "type": "p",
+    "text": "Analogi: pilot paling senior pun tetap membaca checklist sebelum terbang. Bukan karena lupa, tetapi karena rutinitas melindungi dari keputusan impulsif."
+   },
+   {
+    "type": "p",
+    "text": "Tidak efektif: \"Saya akan berusaha pasang stop loss.\" Efektif: \"Setiap posisi WAJIB memiliki stop loss sebelum entry. Tanpa pengecualian.\""
+   },
+   {
+    "type": "p",
+    "text": "1. Mengapa trade melanggar aturan yang kebetulan profit itu berbahaya?"
+   },
+   {
+    "type": "p",
+    "text": "Rincian 4R lengkap dengan template ritual harian, sistem sanksi, Daily Discipline Scorecard, serta rencana latihan 30 hari ada di Modul 1 Edisi Member."
+   },
+   {
+    "type": "p",
+    "text": "Memahami mengapa risiko per trade harus dibatasi Menghitung risiko dengan aturan RPT 1% Memahami mengapa drawdown dalam sangat sulit dipulihkan Memahami RRR minimal 1:2 sebagai keunggulan jangka panjang"
+   }
+  ],
+  "key_points": [
+   "Disiplin butuh sistem, bukan hanya niat.",
+   "Ukur dirimu dari kepatuhan pada plan, bukan dari profit hari ini.",
+   "4R: Ritual, Rules, Reward, Repercussion."
+  ],
+  "briefing": "Pemahaman bab ini sudah cukup untuk mengubah caramu memandang loss. Sekarang kita lindungi modalmu dengan perisai. Risk management: melindungi modal agar kamu tetap bertahan Modal adalah amunisi. Lindungi dulu, baru berpikir menyerang. Perisai dipasang SEBELUM peluru datang. Mari kita bangun perisaimu, Warrior."
+ },
+ {
+  "slug": "mengapa-risiko-datang-lebih-dulu",
+  "title": "Mengapa Risiko Datang Lebih Dulu",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Pemula bertanya \"berapa banyak yang bisa saya dapat?\" Trader yang bertahan bertanya \"berapa banyak yang bisa saya rugi, dan apakah saya masih bisa lanjut?\" Di trading, kamu tidak bisa mengendalikan arah harga. Kamu bisa mengendalikan satu hal: seberapa besar kamu rela rugi di tiap trade. Itulah yang disebut risk management, dan itulah yang membuat seorang trader tetap hidup cukup lama untuk membuktikan keunggulannya. PRINSIP UTAMA"
+   },
+   {
+    "type": "p",
+    "text": "Tujuan pertama trader bukan menghasilkan uang, melainkan tidak kehilangan modal. Modal yang utuh memberi kesempatan tak terbatas. Modal yang habis mengakhiri permainan."
+   },
+   {
+    "type": "p",
+    "text": "Bayangkan dua trader dengan modal $1,000. Keduanya mengalami 10 kali loss beruntun, hal yang bukan tidak mungkin terjadi."
+   },
+   {
+    "type": "p",
+    "text": "Panik, ingin balas dendam ptHasilnya berbeda total karena ukuran risiko. Itulah Dua trader ini bisa punya sistem yang sama persis. kekuatan perisai. Kondisi mental"
+   }
+  ],
+  "key_points": [],
+  "briefing": ""
+ },
+ {
+  "slug": "aturan-emas-rpt-1",
+  "title": "Aturan Emas RPT 1%",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "RPT (Risk Per Trade) adalah batas maksimum uang yang boleh hilang dalam satu trade. Aturan MPT: maksimal 1% dari equity. RISIKO MAKSIMAL PER TRADE"
+   },
+   {
+    "type": "p",
+    "text": "Mengapa 1%, bukan 5% atau 10%? Karena 1% memberimu ruang untuk salah berkali-kali tanpa merusak akun. Dengan 1%, sepuluh loss beruntun hanya mengurangi sekitar 9.6% dari modal. Rasa tenang inilah yang menjaga keputusanmu tetap rasional. EQUITY, BUKAN SEKADAR BALANCE"
+   },
+   {
+    "type": "p",
+    "text": "Risiko dihitung dari equity (modal berikut profit/loss floating), bukan angka awal. Ketika equity naik, risiko 1% ikut naik secara wajar. Ketika equity turun, risiko ikut mengecil dan itu bagus: perisai mengecil seiring luka."
+   },
+   {
+    "type": "p",
+    "text": "\"Pakai 1% tapi stop loss digeser jauh.\" \"Satu trade saja, 1% terlalu kecil.\""
+   },
+   {
+    "type": "p",
+    "text": "Itu revenge trading. Risiko justru harus tetap atau lebih kecil. Risiko sebenarnya jadi lebih besar dari 1%."
+   },
+   {
+    "type": "p",
+    "text": "Cara mengubah risiko dolar menjadi ukuran lot yang presisi, Margin dan Leverage, tabel referensi lot, serta kapan RPT harus diturunkan ada di Modul 2 Edisi Member."
+   }
+  ],
+  "key_points": [],
+  "briefing": ""
+ },
+ {
+  "slug": "drawdown-jalan-turun-mudah-naik-sulit",
+  "title": "Drawdown: Jalan Turun Mudah, Naik Sulit",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Kehilangan 50% dari modal tidak bisa ditebus dengan untung 50%. Matematikanya tidak simetris, dan inilah alasan terbesar kita melindungi modal sejak awal. RECOVERY YANG DIBUTUHKAN"
+   },
+   {
+    "type": "p",
+    "text": "RECOVERY = DD% ÷ (100% - DD%) Contoh: DD 20% → 20 ÷ 80 = 25%."
+   },
+   {
+    "type": "p",
+    "text": "Semakin dalam penurunan, kenaikan yang dibutuhkan untuk impas tumbuh jauh lebih cepat. Turun"
+   },
+   {
+    "type": "bullet",
+    "text": "10% -20% -30%"
+   },
+   {
+    "type": "p",
+    "text": "Jatuh ke lubang 1 meter bisa kamu panjat dengan satu langkah. Jatuh ke lubang 10 meter butuh tangga yang jauh lebih panjang. Semakin dalam lubangnya, semakin mahal naiknya."
+   },
+   {
+    "type": "p",
+    "text": "1. Akun turun 20%. Berapa kenaikan yang dibutuhkan untuk impas?"
+   },
+   {
+    "type": "p",
+    "text": "3. Di level mana kamu mulai mengurangi risiko dan evaluasi mendalam?"
+   },
+   {
+    "type": "p",
+    "text": "Protokol lengkap di tiap level drawdown, 4 fase pemulihan, serta manajemen psikologi setelah loss besar ada di Modul 2 dan Modul 6 Edisi Member."
+   }
+  ],
+  "key_points": [
+   "Recovery = DD ÷ (100 - DD). Turun 50% butuh naik 100%.",
+   "Mencegah drawdown besar jauh lebih mudah daripada memulihkannya.",
+   "MPT memakai lima level drawdown sebagai sistem peringatan dini."
+  ],
+  "briefing": ""
+ },
+ {
+  "slug": "risk-to-reward-ratio-rrr",
+  "title": "Risk to Reward Ratio (RRR)",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Bisakah trader dengan win rate 40% lebih untung daripada trader dengan win rate 70%? Bisa, jika RRR-nya lebih baik."
+   },
+   {
+    "type": "p",
+    "text": "RRR = JARAK TAKE PROFIT ÷ JARAK STOP LOSS Atau: potensi reward ÷ potensi risk."
+   },
+   {
+    "type": "p",
+    "text": "Stop Loss 1990 Entry 2000, SL 1990 (risk 100 pips), TP 2020 (reward 200 pips): RRR 1:2."
+   },
+   {
+    "type": "p",
+    "text": "Analogi: RRR seperti harga dan keuntungan di toko. Jika setiap barang kamu jual dengan untung dua kali lipat dari risiko rugi, tokomu tetap hidup walau sebagian barang tidak laku. STANDAR MPT"
+   },
+   {
+    "type": "p",
+    "text": "RRR minimal 1:2. Untuk setiap $1 yang kamu risikokan, potensi profit minimal $2."
+   },
+   {
+    "type": "p",
+    "text": "Mengapa minimal 1:2? Simulasi 100 trade Asumsi risiko $10 per trade dan win rate 50% untuk ketiga trader. Trader"
+   },
+   {
+    "type": "p",
+    "text": "Dengan win rate yang sama, hanya RRR yang berbeda. Trader A impas. Trader B menghasilkan 50% dari total risikonya."
+   },
+   {
+    "type": "p",
+    "text": "o lebih jarang, profit per trade besar Menang pt Banyak loss kecil, sesekali menang besar"
+   },
+   {
+    "type": "p",
+    "text": "Bagi kebanyakan trader, RRR 1:2 sampai 1:3 adalah sweet spot: cukup realistis untuk dicapai dan cukup menguntungkan untuk konsisten."
+   },
+   {
+    "type": "p",
+    "text": "Menarik take profit sejauh mungkin hanya untuk memenuhi RRR membuat target jarang tercapai. Take profit harus tetap berdasarkan level yang masuk akal di chart."
+   },
+   {
+    "type": "p",
+    "text": "Jika RRR cukup besar, rata-rata profit mengalahkan rata-rata loss."
+   },
+   {
+    "type": "p",
+    "text": "Perhitungan lot, kalkulasi lengkap dengan Entry-SL-TP, template evaluasi RRR, margin, leverage, dan seluruh latihan Modul 2 ada di Edisi Member."
+   },
+   {
+    "type": "p",
+    "text": "Seorang warrior tidak menang hanya dengan berani. Ia butuh peta medan perang."
+   },
+   {
+    "type": "p",
+    "text": "Memahami filosofi chart bersih (KISS) Membaca struktur market: uptrend, downtrend, sideways Mengenali swing high, swing low, BOS, dan CHoCH Menandai zona Support dan Resistance"
+   }
+  ],
+  "key_points": [
+   "RRR = jarak TP ÷ jarak SL. MPT menetapkan minimal 1:2.",
+   "RRR yang baik membuat kamu tidak perlu menang lebih dari separuh.",
+   "Target tetap harus realistis menurut chart, bukan sekadar memenuhi angka."
+  ],
+  "briefing": "Perisai sudah terpasang. Satu loss sudah bisa kita tanggung. Sekarang waktunya belajar membaca medan. The Map Analisis teknikal sederhana yang objektif Perisai sudah terpasang, Warrior. Sekarang kita belajar membaca medan. Kita cari beberapa titik yang benar-benar penting."
+ },
+ {
+  "slug": "peta-sebelum-pertempuran",
+  "title": "Peta Sebelum Pertempuran",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Kalau Bab 1 melatih pikiranmu dan Bab 2 memasang perisaimu, Bab 3 memberimu peta. Tanpa peta, keberanian hanya membuatmu tersesat lebih cepat. Di MPT, \"peta\" berarti analisis teknikal: kemampuan membaca chart, memahami arah market, dan menemukan level tempat harga kemungkinan besar bereaksi. Pendekatannya sengaja sederhana: kita tidak memakai puluhan indikator yang saling bertentangan."
+   },
+   {
+    "type": "p",
+    "text": "Keep It Simple, Stupid. Banyak pemula terjebak \"indicator overload\": chart penuh indikator yang saling membantah, lalu berakhir dengan analysis paralysis. MPT memakai chart bersih, price action, dan level yang benar-benar penting."
+   }
+  ],
+  "key_points": [],
+  "briefing": "Peta yang bagus itu sedikit garisnya, Warrior. Kalau kamu butuh 20 level untuk yakin, berarti kamu belum yakin."
+ },
+ {
+  "slug": "market-structure-membaca-arah",
+  "title": "Market Structure: Membaca Arah",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Sebelum bertanya \"entry di mana?\", tanyakan dulu \"market sedang ke mana?\". Berenang searah arus itu hemat tenaga. Melawan arus itu mahal. Market hanya berada dalam salah satu dari tiga kondisi: uptrend (naik dominan), downtrend (turun dominan), atau sideways (bergerak di range horizontal). Kuncinya adalah membaca pola puncak dan lembah."
+   },
+   {
+    "type": "p",
+    "text": "Tiga kondisi market. Garis putus-putus menghubungkan lembah (uptrend) atau puncak (downtrend). Ilustrasi, bukan data pasar. Kondisi"
+   },
+   {
+    "type": "p",
+    "text": "Di tengah range, jarak ke support dan resistance sama-sama jauh. Stop loss lebar, reward sempit. Tunggu harga mendekati tepi range, atau tunggu breakout yang terkonfirmasi."
+   },
+   {
+    "type": "p",
+    "text": "pt candle dengan high tertinggi yang diapit minimal 2 Struktur dibaca dari titik-titik balik. Swing High adalah candle ber-high lebih rendah di kiri dan kanan. Swing Low adalah kebalikannya. Swing High dan Swing Low"
+   },
+   {
+    "type": "p",
+    "text": "high tertinggi, diapit 2 candle yang lebih rendah di kiri dan kanan"
+   },
+   {
+    "type": "p",
+    "text": "low terendah, diapit 2 candle yang lebih tinggi di kiri dan kanan"
+   },
+   {
+    "type": "p",
+    "text": "Swing High dan Swing Low: titik balik yang menjadi \"tulang\" struktur market."
+   },
+   {
+    "type": "p",
+    "text": "BOS dan CHoCH: kapan arah berubah Break of Structure (BOS) terjadi ketika harga menembus titik penting struktur. Pada uptrend, BOS berarti harga membuat Lower Low (menembus di bawah HL terakhir). BOS adalah sinyal awal bahwa trend mungkin berakhir, bukan jaminan."
+   },
+   {
+    "type": "p",
+    "text": "Change of Character (CHoCH) adalah konfirmasi yang lebih kuat. Urutan bearish CHoCH: uptrend berlangsung, harga break di bawah HL terakhir (BOS), pullback gagal membuat high baru (Lower High), lalu low baru terbentuk (Lower Low). Bearish CHoCH (cermin dari bullish CHoCH)"
+   },
+   {
+    "type": "p",
+    "text": "Dari BOS ke CHoCH: struktur uptrend patah, pullback gagal membuat high baru, lalu low baru terbentuk. SABAR MENUNGGU KONFIRMASI"
+   },
+   {
+    "type": "p",
+    "text": "Satu candle menembus level belum berarti arah berubah. Banyak pemula membalik posisi pada BOS pertama lalu terjebak koreksi biasa. Tunggu urutan lengkapnya."
+   }
+  ],
+  "key_points": [
+   "BOS = sinyal awal; CHoCH = konfirmasi perubahan pt karakter.",
+   "Tiga kondisi market: uptrend (HH + HL), downtrend (LH + LL), sideways.",
+   "Searah trend lebih mudah daripada melawannya."
+  ],
+  "briefing": ""
+ },
+ {
+  "slug": "support-dan-resistance-zona-bukan-garis",
+  "title": "Support dan Resistance: Zona, Bukan Garis",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Harga tidak bereaksi tepat di satu angka. Ia bereaksi di sekitar area. Karena itu MPT menandai level sebagai zona. Support bekerja karena..."
+   },
+   {
+    "type": "p",
+    "text": "Trader yang sudah SELL memasang stop loss di atas resistance"
+   },
+   {
+    "type": "p",
+    "text": "Itulah psikologi massa: banyak orang menaruh keputusan di tempat yang sama, sehingga harga sering bereaksi di sana."
+   },
+   {
+    "type": "p",
+    "text": "Resistance dengan 3 touch: harga bereaksi di sekitar area, bukan tepat di satu angka."
+   },
+   {
+    "type": "p",
+    "text": "Lihat S/R sebagai ZONA, bukan garis tipis. Beri buffer 5-15 pips dari level untuk mengantisipasi overshoot. Contoh: level 2650.00 dengan buffer 15 pips (1.5 point) menjadi zona 2648.50 - 2651.50."
+   },
+   {
+    "type": "p",
+    "text": "Role reversal: SBR dan RBS Ketika support ditembus, ia berubah menjadi resistance (SBR, Support Become Resistance). Ketika resistance ditembus, ia berubah menjadi support (RBS, Resistance Become Support)."
+   },
+   {
+    "type": "p",
+    "text": "Role reversal (polaritas): level yang berhasil ditembus berganti peran saat di-retest. ANALOGI LANTAI DAN PLAFON"
+   },
+   {
+    "type": "p",
+    "text": "Support itu lantai: harga jatuh lalu berhenti di atasnya. Resistance itu plafon: harga naik lalu terbentur. Semakin sering plafon \"diuji\" tanpa jebol, semakin orang percaya ia kokoh. Tapi kalau akhirnya jebol, plafon itu menjadi lantai bagi lantai di atasnya."
+   },
+   {
+    "type": "p",
+    "text": "Bertemu dengan level lain (Pivot, round number, dan sebagainya)."
+   },
+   {
+    "type": "p",
+    "text": "Pivot Point (hitung dan pakai sebagai kompas bias), Kunci Atas dan Kunci Bawah dari range Asia, analisis multi-timeframe H4 > H1 > M15, kartu analisis, dan latihan chart ada di Modul 3 Edisi Member."
+   },
+   {
+    "type": "p",
+    "text": "Menjalankan rencana tujuh hari untuk membangun fondasi Menyusun trading plan sederhana pertamamu Mengukur pemahaman lewat kuis akhir"
+   }
+  ],
+  "key_points": [
+   "Support dan resistance adalah zona, bukan garis tipis.",
+   "Level yang ditembus berganti peran (SBR/RBS).",
+   "Makin banyak touch, timeframe makin besar, dan confluence makin banyak, makin kuat levelnya. Cek Pemahaman"
+  ],
+  "briefing": "Peta sudah terbentang. Tapi peta saja belum cukup: kamu perlu pedang dan latihan. Itu ada di barisan Member, Warrior. Dari Paham ke Praktik Rencana tujuh hari dan kuis penutup Pemahaman baru berarti kalau kamu menerapkannya. Membaca modul tidak membuatmu jadi Plan Warrior. Melakukan yang kamu baca, itulah yang membuatnya. Mulai kecil, mulai hari ini."
+ },
+ {
+  "slug": "rencana-7-hari-plan-warrior",
+  "title": "Rencana 7 Hari Plan Warrior",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Tujuh hari, tanpa uang sungguhan yang dipertaruhkan. Tujuannya membangun kebiasaan, bukan mencari profit. Hari"
+   },
+   {
+    "type": "p",
+    "text": "Baca ulang Bab 1. Tulis tiga pernyataan identitas Plan Warrior dengan kata-katamu sendiri."
+   },
+   {
+    "type": "p",
+    "text": "Tuliskan wajah tiga serigala (Greed, Fear, Hope) yang paling sering kamu alami. Beri contoh nyata."
+   },
+   {
+    "type": "p",
+    "text": "Hitung risiko 1% dari equity yang kamu rencanakan. Tulis di kertas dan tempel di meja."
+   },
+   {
+    "type": "p",
+    "text": "Baca ulang Bab 3. Buka chart dan tandai swing high-low pada satu pair. Tentukan kondisi: uptrend, downtrend, atau sideways."
+   },
+   {
+    "type": "p",
+    "text": "Tandai dua zona support dan dua zona resistance terdekat pada chart yang sama."
+   },
+   {
+    "type": "p",
+    "text": "Tulis trading plan sederhana (template di halaman berikut) untuk satu skenario hipotetis. Tanpa eksekusi."
+   },
+   {
+    "type": "p",
+    "text": "Review: apa yang paling berubah dalam caramu berpikir? Tulis tiga kalimat."
+   }
+  ],
+  "key_points": [],
+  "briefing": "Tujuh hari cukup untuk membuktikan apakah kamu sungguh-sungguh. Kalau hari kelima kamu sudah malas, itu data penting tentang dirimu."
+ },
+ {
+  "slug": "template-trading-plan",
+  "title": "Template Trading Plan",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Satu rencana yang ditulis sebelum entry. Jika salah satu kolom kosong, belum boleh trading."
+   },
+   {
+    "type": "bullet",
+    "text": "Saya sudah menulis semua kolom sebelum entry. ☐ Risiko saya tidak lebih dari 1% dari equity. ☐ RRR saya minimal 1:2. ☐ Saya tahu persis di mana stop loss dan saya tidak akan menggesernya. ☐ Saya dalam kondisi emosi yang tenang. ADA DI EDISI MEMBER"
+   },
+   {
+    "type": "p",
+    "text": "Template Daily Trading Plan lengkap, ritual Pre-Market 40 menit, dua setup entry (Rejection dan Breakout + Retest), serta jurnal trade dengan R-multiple ada di Modul 4 dan 5 Edisi Member."
+   }
+  ],
+  "key_points": [],
+  "briefing": ""
+ }
+]

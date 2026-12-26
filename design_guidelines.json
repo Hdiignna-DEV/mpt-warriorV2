@@ -1,0 +1,241 @@
+{
+  "_comment": "Design Guidelines for Website MPT Warrior v2 - Mindset Plan Trader Indonesia",
+  "app_type": "hybrid_fullstack",
+  "theme": "dark_primary",
+  "locale": "id-ID",
+  "typography": {
+    "font_family_heading": "Outfit, sans-serif",
+    "font_family_body": "Plus Jakarta Sans, sans-serif",
+    "font_family_mono": "JetBrains Mono, monospace",
+    "import_statement": "@import '@fontsource-variable/outfit';\n@import '@fontsource-variable/plus-jakarta-sans';\n@import '@fontsource-variable/jetbrains-mono';",
+    "scale_px": {
+      "display": 52,
+      "h1": 40,
+      "h2": 30,
+      "h3": 22,
+      "h4": 18,
+      "body": 16,
+      "caption": 14
+    },
+    "hierarchy_rules": {
+      "display": "text-4xl sm:text-5xl font-black tracking-tight leading-tight uppercase font-heading",
+      "h1": "text-3xl sm:text-4xl font-extrabold tracking-tight font-heading text-white",
+      "h2": "text-2xl sm:text-3xl font-bold tracking-tight font-heading text-white",
+      "h3": "text-xl sm:text-2xl font-semibold tracking-tight text-slate-100",
+      "h4": "text-lg sm:text-xl font-semibold text-slate-100",
+      "body": "text-base font-normal leading-relaxed text-slate-300 font-sans",
+      "caption": "text-sm font-medium tracking-wide text-slate-400 uppercase",
+      "mono_data": "font-mono text-sm tracking-tight text-teal-300"
+    }
+  },
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#060A17",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#3FD0C0",
+          "error": "#F87171",
+          "success": "#34D399",
+          "warning": "#FBBF24",
+          "gold_accent": "#F0C75E"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#0B1124",
+        "on_bg": "#F1F5F9",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#3FD0C0",
+          "error": "#F87171",
+          "success": "#34D399",
+          "border": "#1E293B"
+        }
+      },
+      {
+        "name": "card_elevated",
+        "kind": "solid",
+        "bg": "#101833",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CBD5E1",
+        "roles": {
+          "border_glow": "rgba(63, 208, 192, 0.25)",
+          "border_gold": "rgba(240, 199, 94, 0.35)"
+        }
+      },
+      {
+        "name": "member_card_teal",
+        "kind": "solid",
+        "bg": "#071224",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#A5F3FC",
+        "roles": {
+          "border": "#3FD0C0",
+          "accent_gold": "#F0C75E",
+          "status_badge": "#0D9488"
+        }
+      },
+      {
+        "name": "member_card_gold",
+        "kind": "solid",
+        "bg": "#1C1405",
+        "on_bg": "#FFFBEB",
+        "on_bg_muted": "#FDE68A",
+        "roles": {
+          "border": "#F0C75E",
+          "status_badge": "#D97706"
+        }
+      },
+      {
+        "name": "member_card_silver",
+        "kind": "solid",
+        "bg": "#0F172A",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#CBD5E1",
+        "roles": {
+          "border": "#94A3B8",
+          "status_badge": "#475569"
+        }
+      },
+      {
+        "name": "hero",
+        "kind": "image",
+        "contrast_against": "#080E21",
+        "guarantee": "scrim: linear-gradient(180deg, rgba(6,10,23,0.88) 0%, rgba(6,10,23,0.96) 100%)",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CBD5E1",
+        "roles": {
+          "link": "#3FD0C0",
+          "error": "#F87171",
+          "success": "#34D399"
+        }
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0B1124",
+        "on_bg_muted": "#475569"
+      }
+    ],
+    "accent": "#F0C75E",
+    "on_accent": "#0A0F1D",
+    "secondary_accent": "#3FD0C0",
+    "on_secondary_accent": "#042F2E",
+    "brand_navy": "#070B1A",
+    "brand_teal": "#3FD0C0",
+    "brand_gold": "#F0C75E",
+    "brand_silver": "#CBD5E1"
+  },
+  "entry_surfaces": {
+    "/": "dark tactical hero with MPT shield mark, live signal badge, 4 pillars preview left and quick risk calculator right",
+    "/login": "split branded auth with Commander Arka briefing message and quick demo credentials",
+    "/register": "tactical recruit onboarding form with tier preview and security guarantee",
+    "/member": "app shell with bottom navigation on mobile, sidebar on desktop, active warrior status banner",
+    "/verifikasi": "instant member badge card validator with QR search and status indicator (Aktif / Kedaluwarsa)"
+  },
+  "layout_and_navigation": {
+    "mobile_first_pwa": {
+      "bottom_navigation_bar": {
+        "description": "Fixed bottom bar on mobile (<768px) with 5 high-priority icons",
+        "items": [
+          {"label": "Home", "icon": "Home", "to": "/member"},
+          {"label": "Modul", "icon": "BookOpen", "to": "/member/course"},
+          {"label": "Jurnal", "icon": "TrendingUp", "to": "/member/journal"},
+          {"label": "Arka AI", "icon": "Bot", "to": "/member/ai-mentor"},
+          {"label": "Kartu", "icon": "CreditCard", "to": "/member/card"}
+        ],
+        "classes": "md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#0B1124]/90 backdrop-blur-xl border-t border-slate-800/80 px-2 py-2 flex items-center justify-around shadow-2xl"
+      },
+      "desktop_sidebar": {
+        "classes": "hidden md:flex flex-col w-64 bg-[#0B1124] border-r border-slate-800/80 h-screen sticky top-0 p-4 shrink-0"
+      },
+      "header": {
+        "classes": "sticky top-0 z-40 bg-[#060A17]/85 backdrop-blur-xl border-b border-slate-800/60 px-4 py-3 flex items-center justify-between"
+      }
+    },
+    "grid_modes": {
+      "marketing_bento": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "member_dashboard": "grid grid-cols-1 lg:grid-cols-3 gap-6",
+      "admin_table": "w-full overflow-x-auto rounded-xl border border-slate-800 bg-[#0B1124]"
+    }
+  },
+  "visual_enhancers": {
+    "hex_grid_texture": "background-image: radial-gradient(rgba(63, 208, 192, 0.08) 1px, transparent 1px); background-size: 24px 24px;",
+    "glow_border_gold": "border border-[#F0C75E]/40 shadow-[0_0_15px_rgba(240,199,94,0.12)]",
+    "glow_border_teal": "border border-[#3FD0C0]/40 shadow-[0_0_15px_rgba(63,208,192,0.12)]",
+    "card_tactical_bevel": "relative rounded-2xl bg-[#0B1124] border border-slate-800/80 hover:border-teal-500/40 transition-colors"
+  },
+  "digital_member_card_spec": {
+    "format": "ID-1 landscape aspect-ratio [85.6mm x 53.98mm ~ aspect-[1.586/1]]",
+    "front_side": {
+      "bg_theme": {
+        "member": "from-[#081329] via-[#0B1B38] to-[#040C1A] border-[#3FD0C0]/60",
+        "mentor": "from-[#111827] via-[#1E293B] to-[#0F172A] border-[#94A3B8]/60",
+        "founder": "from-[#1F1604] via-[#2E2007] to-[#120D02] border-[#F0C75E]/80"
+      },
+      "elements": [
+        "Top-left: MPT Shield Logo (Gold/Teal) + text 'MINDSET PLAN TRADER'",
+        "Top-right: Header 'KARTU ANGGOTA' + Status Pill (e.g. 'AKTIF' in green badge)",
+        "Center-left: Avatar photo container with glowing border + Name (bold uppercase) + Member ID (e.g. MPT-26-0002) + Join Date",
+        "Center-right: Full-body mascot Commander Arka illustration badge / warrior avatar",
+        "Bottom strip: Metallic gold banner with slogan 'MINDSET • PLAN • TRADER' & 'NO PLAN, NO TRADE'"
+      ]
+    },
+    "back_side": {
+      "elements": [
+        "Code of Conduct: '1. No Plan, No Trade. 2. Disiplin Risk Management. 3. Kontrol Emosi.'",
+        "Interactive QR Code linking to public verification page `/verifikasi?id=MPT-26-0002`",
+        "Official Digital Stamp: 'VERIFIED FOUNDER MPT' with Founder signature insignia",
+        "Disclaimer & Member ID Barcode"
+      ]
+    }
+  },
+  "locked_feature_pattern": {
+    "description": "Freemium lock overlay for unpaid / free accounts",
+    "component_style": "relative overflow-hidden rounded-xl border border-amber-500/20 bg-[#0B1124]/90 p-6 text-center backdrop-blur-md",
+    "lock_badge": "bg-amber-500/10 text-amber-400 border border-amber-500/30 px-3 py-1 rounded-full text-xs font-bold inline-flex items-center gap-1.5",
+    "cta_button": "bg-gradient-to-r from-[#F0C75E] to-[#E5B53B] text-slate-950 font-bold hover:brightness-110 shadow-lg px-5 py-2.5 rounded-xl text-sm"
+  },
+  "motion": {
+    "default_transition": "transition-colors duration-200 ease-out, opacity 200ms ease-out",
+    "card_hover": "hover:-translate-y-1 transition-transform duration-200 ease-out",
+    "sheet_drawer": "spring: { damping: 25, stiffness: 200 }"
+  },
+  "accessibility": {
+    "wcag_level": "WCAG AA compliant (minimum 4.5:1 text contrast)",
+    "focus_ring": "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3FD0C0] focus-visible:ring-offset-2 focus-visible:ring-offset-[#060A17]",
+    "touch_targets": "min-h-[44px] min-w-[44px] for all mobile interactive elements",
+    "test_attributes": "All buttons, inputs, links, and cards must include data-testid (kebab-case)"
+  },
+  "image_urls": {
+    "hero_chart_bg": {
+      "url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "category": "marketing_hero",
+      "description": "Candlestick chart on dark screen for landing hero background scrim"
+    },
+    "course_thumbnail_analysis": {
+      "url": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "category": "course_module",
+      "description": "Trading chart and candlestick analysis screen for course cover"
+    },
+    "desk_setup_preview": {
+      "url": "https://images.unsplash.com/photo-1563986768711-b3bde3dc821e?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "category": "about_community",
+      "description": "Laptop with trading workstation on workspace desk"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. IMPLEMENTATION STACK: Farm-ts (FastAPI backend + Vite React 19 frontend). Use Tailwind v4 in frontend/src/index.css.",
+    "2. LOCALE & CURRENCY: Use Indonesian UI copy and IDR formatting (e.g. 'Rp 199.000', 'Rp 749.000', 'Rp 1.499.000'). Slogans: 'Focus on the Plan, Not the Panic', 'No Plan, No Trade'.",
+    "3. COLOR TOKENS: Apply Dark Navy #060A17 as base, #0B1124 as panel, Teal #3FD0C0 as primary kinetic/link accent, Gold #F0C75E as highlight/tier/CTA accent.",
+    "4. RESPONSIVE / MOBILE-FIRST PWA: Ensure bottom navigation is active on screens < 768px in the member area, and sidebar on desktop.",
+    "5. CORE MODULES REQUIRED: Public Landing (4 pillars THE MPT WAY: Mindset, Plan, Risk Management, Discipline), About MPT & Commander Arka mascot, Edisi Umum module reader + PDF download + 10-question quiz, Economic calendar, Simple Risk calculator, Pricing (1 Bulan Rp199k, 6 Bulan Rp749k 'Paling Laris', Lifetime Rp1.499k), Member-card public verification (/verifikasi), Disclaimer, Member Dashboard, 6-chapter course with sequential unlock, Trading Journal (R-multiple + emotion tracker), Full Lot Calculator, Leaderboard & Badges (Recruit, Elite Warrior, Commander, Legendary Mentor), AI Mentor Commander Arka chat with chart upload mock, Interactive ID-1 Digital Member Card (flip front/back with QR + Founder stamp), Manual payment proof upload flow, Admin panel with payment verification queue & member management.",
+    "6. TESTING HOOKS: Place data-testid attributes on all key buttons, inputs, links, tabs, and status cards."
+  ]
+}

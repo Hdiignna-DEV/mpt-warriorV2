@@ -1,0 +1,3666 @@
+{
+ "m1": [
+  {
+   "code": "1.1",
+   "title": "Dari Spekulan Menjadi Pebisnis",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ada yang bertanya, \"Kerjaanmu apa?\" Jawabanmu: \"Lagi coba main forex\"? Atau: \"Saya pebisnis pasar keuangan\"?"
+    },
+    {
+     "type": "p",
+     "text": "Langkah pertama menjadi Plan Warrior bukan belajar teknik baru, tetapi mengubah identitas. Identitas menentukan perilaku, dan perilaku menentukan hasil. Bandingkan dua cara memandang trading berikut. Aspek"
+    },
+    {
+     "type": "p",
+     "text": "Tiga alasan pergeseran ini penting Ekspektasi yang realistis Spekulan menuntut profit tiap hari, lalu frustrasi dan membuat keputusan buruk. Pebisnis tahu ada hari untung dan hari rugi. Yang dilihat adalah hasil akhir bulan atau kuartal."
+    },
+    {
+     "type": "p",
+     "text": "Pengelolaan risiko Spekulan menganggap risiko musuh yang harus dihindari atau diabaikan. Pebisnis memperlakukannya sebagai variabel yang dikelola, seperti restoran yang bisa sepi."
+    },
+    {
+     "type": "p",
+     "text": "Keberlanjutan Spekulan bisa untung besar hari ini lalu bangkrut minggu depan. Pebisnis untung lebih kecil, tetapi bisnisnya bertahan dan bertumbuh bertahun-tahun."
+    },
+    {
+     "type": "p",
+     "text": "\"Target BEP 6 sampai 12 bulan dengan perencanaan matang.\" \"Listrik, gaji, bahan baku adalah biaya yang harus dihitung.\""
+    },
+    {
+     "type": "p",
+     "text": "Business card mental Bayangkan kartu namamu: [NAMA KAMU], Professional Market Businessman, Mindset Plan Trader. Setiap kali ingin entry tanpa plan, tanyakan: apakah tindakan ini pantas untuk pemilik kartu itu?"
+    },
+    {
+     "type": "p",
+     "text": "Audit perilaku Jawab 8 pertanyaan di tabel berikut dengan jujur."
+    },
+    {
+     "type": "p",
+     "text": "Jika kamu menjawab \"Tidak\" pada nomor 1 sampai 5, atau \"Ya\" pada nomor 6 sampai 7, kamu masih beroperasi sebagai spekulan. Itu bukan vonis. Itu titik awal perbaikan."
+    },
+    {
+     "type": "p",
+     "text": "Akun $1,000, risiko 1% = $10 per trade. Dina loss dua kali pagi ini: −$10 dan −$10, total −$20 (2%). Dina versi spekulan: \"Harus balik modal hari ini!\" Ia menaikkan risiko jadi $50 (5%) dan loss lagi. Total hari itu −$70 atau 7%, sudah di level Warning (drawdown 5 sampai 10%). Dina versi pebisnis: dua loss berarti Cooling Off 2 jam, lalu evaluasi jurnal. Kerugian tertahan di 2%, dan besok ia masih punya modal penuh untuk bekerja."
+    },
+    {
+     "type": "bullet",
+     "text": "Menganggap \"pebisnis\" hanya slogan, padahal buktinya ada di perilaku: plan tertulis, risiko dihitung, jurnal terisi. ✗ Menilai bisnis dari satu hari. Lihat hasil per bulan atau per kuartal. ✗ Memakai uang panas (uang kebutuhan atau pinjaman). Tekanan hutang membuat setiap keputusan emosional. Cek Pemahaman"
+    },
+    {
+     "type": "p",
+     "text": "Seperti listrik restoran, loss sudah diperhitungkan di awal (1% per trade) dan tidak bisa dihindari. Yang gagal adalah bisnis yang biayanya tidak dikendalikan."
+    },
+    {
+     "type": "p",
+     "text": "2. Spekulan untung besar hari ini tetapi bangkrut minggu depan. Apa yang membedakannya dari pebisnis?"
+    },
+    {
+     "type": "p",
+     "text": "Pebisnis membatasi dan menghitung risiko di setiap trade, sehingga bisnisnya bertahan lama walau untungnya lebih kecil."
+    },
+    {
+     "type": "p",
+     "text": "3. Kamu merasa sangat yakin pada sebuah entry tetapi belum punya plan tertulis. Apa yang kamu lakukan?"
+    },
+    {
+     "type": "p",
+     "text": "Tidak ada plan berarti tidak ada trade. Tulis plan dan hitung risikonya dulu. Jika tidak sempat, lewati."
+    },
+    {
+     "type": "bullet",
+     "text": "Trading adalah BISNIS, bukan cara cepat kaya"
+    },
+    {
+     "type": "bullet",
+     "text": "Saya PEBISNIS, bukan penjudi"
+    },
+    {
+     "type": "bullet",
+     "text": "Loss adalah BIAYA OPERASIONAL, bukan kegagalan"
+    },
+    {
+     "type": "bullet",
+     "text": "Keputusan berdasarkan DATA, bukan feeling"
+    },
+    {
+     "type": "bullet",
+     "text": "Konsistensi jangka panjang lebih penting daripada sekali profit besar"
+    }
+   ],
+   "key_points": [
+    "Perubahan identitas mendahului perubahan perilaku dan hasil.",
+    "Loss adalah biaya operasional, jurnal adalah laporan keuangan, trading plan adalah business plan.",
+    "Trading bukan soal seberapa cepat kita kaya, tetapi seberapa lama kita bertahan dan tumbuh secara konsisten."
+   ],
+   "briefing": "Pebisnis tidak panik karena satu hari sepi. Dia membaca laporan, memperbaiki proses, lalu buka lagi besok. Itu sikap yang kita latih. Latihan transformasi identitas Pernyataan identitas baru Ucapkan dan tulis tiap pagi selama 21 hari: \"Saya adalah pebisnis pasar keuangan. Setiap keputusan saya didasarkan pada analisis dan rencana, bukan emosi. Loss adalah biaya operasional, profit adalah hasil dari proses yang benar.\""
+  },
+  {
+   "code": "1.2",
+   "title": "Anatomi Emosi: Tiga Serigala",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Posisimu profit 80 pips. Jarimu siap menekan close, tetapi ada bisikan: \"Sedikit lagi...\" Itu bukan analisis. Itu salah satu dari Tiga Serigala. Emosi adalah bagian dari menjadi manusia. Kita tidak bisa dan tidak perlu menghapusnya. Yang kita lakukan: mengenali, memahami, dan mengelola agar emosi tidak merusak keputusan. Di MPT ada tiga emosi utama yang mengintai di balik setiap keputusan."
+    },
+    {
+     "type": "p",
+     "text": "Margin call (MC): broker menutup posisi secara paksa karena modal di akun tidak lagi cukup menopang posisi yang terbuka."
+    },
+    {
+     "type": "p",
+     "text": "Definisi. Keinginan berlebihan untuk mendapatkan lebih, meski sudah cukup atau sudah melewati target. Gejala"
+    },
+    {
+     "type": "p",
+     "text": "TP sudah tercapai, tetapi tidak close karena \"masih bisa naik\""
+    },
+    {
+     "type": "p",
+     "text": "Profit besar tidak pernah ditarik karena ingin compound terus"
+    },
+    {
+     "type": "p",
+     "text": "Dampak. Profit di tangan berubah jadi loss; overtrading melelahkan dan merusak keputusan; overleveraging mempercepat margin call."
+    },
+    {
+     "type": "p",
+     "text": "Akun $1,000 tumbuh menjadi $1,500 (+50%) dalam 2 minggu. Merasa \"sedang hot\", Trader A menaikkan lot dari 0.10 ke 0.50 (5 kali lipat), tidak memasang SL, dan membuka 3 posisi sekaligus. Satu berita besar datang. Semua posisi floating loss, margin call. $1,500 menjadi $0 dalam satu hari."
+    },
+    {
+     "type": "p",
+     "text": "Tetapkan target harian atau mingguan dan BERHENTI saat tercapai. Pakai lot sesuai kalkulasi RPT. Jangan naikkan hanya karena winning streak."
+    },
+    {
+     "type": "p",
+     "text": "Ingat: profit di tangan lebih baik daripada profit di angan."
+    },
+    {
+     "type": "p",
+     "text": "Serigala kedua: Fear Definisi. Rasa takut berlebihan yang membuat trader tidak berani mengambil keputusan atau keluar dari posisi terlalu cepat. Gejala"
+    },
+    {
+     "type": "p",
+     "text": "Hitungan RPT menyebut 0.05 lot, tetapi selalu memakai 0.01 karena takut"
+    },
+    {
+     "type": "p",
+     "text": "Setelah 2 sampai 3 loss, tidak berani trading berminggu-minggu"
+    },
+    {
+     "type": "p",
+     "text": "Dampak. Peluang valid hilang, RRR rusak karena TP terlalu kecil, eksekusi tidak konsisten, dan belajar lambat karena jarang berpraktik. CONTOH: TRADER B DAN 20 SETUP"
+    },
+    {
+     "type": "p",
+     "text": "Backtest sistem MPT menunjukkan win rate 55% dengan RRR 1:2. Di live trading, dari 20 setup valid Trader B hanya entry 5 kali, dan dari 5 entry itu 3 kali di-cut di RRR 1:0.5 karena takut berbalik."
+    },
+    {
+     "type": "p",
+     "text": "Jika 20 setup dieksekusi konsisten: 20 × (0.55 × 2 − 0.45 × 1) = +13R, yaitu 13 kali risiko per trade. Fear mengubah peluang itu menjadi hasil yang nyaris nol."
+    },
+    {
+     "type": "p",
+     "text": "2. Fokus pada eksekusi yang benar, bukan hasilnya. 3. Bangun kepercayaan diri dengan lot kecil m(di akun demo atau lot minimum), lalu naik bertahap sesuai"
+    },
+    {
+     "type": "p",
+     "text": "Setelah loss, jangan berhenti total. Evaluasi, lalu lanjutkan sesuai aturan Cooling Off."
+    },
+    {
+     "type": "p",
+     "text": "Ingat: tidak entry pada setup valid juga kerugian (opportunity cost). Buat checklist setup. Jika semua tercentang, WAJIB entry. BRIEFING ARKA"
+    },
+    {
+     "type": "p",
+     "text": "Kita tidak menakut-nakuti diri dengan loss. Loss sudah dihitung di awal: 1% per trade. Yang tidak boleh terjadi adalah plan yang tidak dieksekusi."
+    },
+    {
+     "type": "p",
+     "text": "Serigala ketiga: Hope Definisi. Harapan tidak rasional bahwa posisi yang rugi akan berbalik profit, tanpa dasar analisis yang jelas. Gejala"
+    },
+    {
+     "type": "p",
+     "text": "Posisi rugi malah ditambah dengan harapan harga rata-rata membaik"
+    },
+    {
+     "type": "p",
+     "text": "\"Cuma koreksi sementara,\" padahal struktur sudah patah (break structure)"
+    },
+    {
+     "type": "p",
+     "text": "Dampak. Loss kecil menjadi loss besar, lalu margin call; modal tersangkut di satu trade yang \"diharapkan\"; waktu terbuang menunggu posisi yang tak kunjung pulih. CONTOH: TRADER C DAN SL YANG BERGESER"
+    },
+    {
+     "type": "p",
+     "text": "Trader C SELL di resistance dengan plan SL 50 pips dan TP 100 pips. Harga naik mendekati SL."
+    },
+    {
+     "type": "p",
+     "text": "\"Pasti cuma wick\" lalu SL digeser. \"Ini false breakout\" lalu digeser lagi. \"Sudah terlalu jauh untuk cut\" lalu pasrah. Hasil: loss 500 pips, 10 kali lipat dari rencana awal, atau margin call."
+    },
+    {
+     "type": "p",
+     "text": "Dalam angka: pada akun $1,000 dengan RPT 1%, rencana loss $10 membengkak menjadi $100 (10% equity), tepat di batas Warning dan Danger."
+    },
+    {
+     "type": "p",
+     "text": "Stop loss adalah KONTRAK dengan dirimu sendiri. Tidak bisa dinegosiasi."
+    },
+    {
+     "type": "p",
+     "text": "5. Setelah SL terpasang, jangan menatap chartp terus-menerus."
+    },
+    {
+     "type": "p",
+     "text": "Lebih baik loss kecil yang terencana daripada loss besar yang tak terkendali."
+    },
+    {
+     "type": "p",
+     "text": "\"Saya tidak di sini untuk kaya hari ini. Saya di sini untuk tetap di market besok, lusa, dan bertahun-tahun mendatang.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Saya tidak takut loss. Saya takut tidak mengeksekusi rencana yang sudah saya buat dengan benar.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Stop loss saya adalah perlindungan, bukan kekalahan. Lebih baik kehilangan sedikit hari ini daripada kehilangan semua besok.\""
+    },
+    {
+     "type": "p",
+     "text": "Ketika serigala bekerja sama Ketiganya sering berkolaborasi menghancurkan akun. Skenario 1 adalah yang paling klasik: GREED profit ditahan"
+    },
+    {
+     "type": "p",
+     "text": "Rantai kehancuran: Greed menyeret Fear, Fear melahirkan Hope."
+    },
+    {
+     "type": "p",
+     "text": "Profit 100 pips tidak di-close. Harga berbalik, takut profit habis tetapi juga takut close. Jadi floating loss, lalu berharap \"pasti balik\"."
+    },
+    {
+     "type": "p",
+     "text": "Tidak berani entry 5 setup valid berturut-turut, ternyata semuanya profit. Lalu FOMO masuk setup ke-6 yang kurang valid dengan lot besar."
+    },
+    {
+     "type": "p",
+     "text": "Posisi rugi ditahan dan kebetulan berbalik jadi profit. \"Menahan ternyata berhasil!\" Diulang di trade berikutnya, kali ini tidak berbalik."
+    },
+    {
+     "type": "p",
+     "text": "The 10-Second Rule Sebelum klik BUY atau SELL, hitung mundur dari 10 sambil bertanya: sesuai checklist? SL dan TP sudah ditentukan? Lot sesuai kalkulasi? Entry karena analisis atau emosi? Jika ada satu jawaban ragu, JANGAN entry."
+    },
+    {
+     "type": "p",
+     "text": "Physical Pattern Interrupt Saat emosi memuncak: berdiri, jauhi layar minimal 2 meter, minum air putih, cuci muka dengan air dingin, dan kembali ke kursi setelah 5 menit."
+    },
+    {
+     "type": "p",
+     "text": "Journaling Emosi Catat setiap emosi kuat: waktu, jenis emosi, pemicu, intensitas, tindakan yang ingin dilakukan, dan tindakan yang seharusnya."
+    },
+    {
+     "type": "p",
+     "text": "Accountability Partner Cari sesama Plan Warrior: bagikan rencana sebelum market buka, laporkan hasil di akhir sesi, saling menegur jika melanggar."
+    },
+    {
+     "type": "p",
+     "text": "Pre-Trade Ritual Sebelum membuka platform: tarik napas dalam 5 kali, baca ulang trading plan hari ini, ingatkan diri bahwa kamu di sini untuk mengeksekusi plan. Lalu nilai kondisi emosimu dengan skala di bawah."
+    },
+    {
+     "type": "p",
+     "text": "Cooling Off Rule Aturan wajib MPT. Setelah kondisi tertentu, kamu berhenti trading selama periode yang ditetapkan (tabel di bawah)."
+    },
+    {
+     "type": "p",
+     "text": "Contoh isian Journaling Emosi. Intensitas memakai skala 1 sampai 10. Kondisi"
+    },
+    {
+     "type": "p",
+     "text": "Beri skor 1 sampai 5 untuk tiap pernyataan (1 = tidak pernah, 5 = selalu). Jujurlah. Tidak ada yang menilai kecuali kamu."
+    },
+    {
+     "type": "p",
+     "text": "Saya menaikkan lot setelah winning streakp Saya merasa profit yang didapat selalu kurang"
+    },
+    {
+     "type": "p",
+     "text": "Skor tertinggi menunjukkan serigala yang paling sering menggigitmu. Mulailah dari penawar serigala itu."
+    },
+    {
+     "type": "bullet",
+     "text": "Mengira emosi harus dihapus. Tujuannya mengenali dan mengelola, bukan menjadi robot. ✗ Berhenti total setelah loss, lalu kembali dengan lot besar untuk \"mengejar\". Ikuti aturan Cooling Off, lalu lanjut sesuai RPT."
+    },
+    {
+     "type": "bullet",
+     "text": "Menganggap perasaan \"yakin\" sama dengan analisis. Keyakinan tanpa checklist hanyalah emosi. Cek Pemahaman"
+    },
+    {
+     "type": "p",
+     "text": "1. Kamu menahan posisi yang sudah profit 80 pips karena \"sedikit lagi\", lalu harga berbalik dan kamu menunggu \"pasti balik\". Serigala mana yang bekerja?"
+    },
+    {
+     "type": "p",
+     "text": "Greed membuat profit tidak diambil, lalu Hope menahan posisi rugi. Fear ikut menahan di tengahnya. Ini rantai klasik."
+    },
+    {
+     "type": "p",
+     "text": "2. Mengapa SL disebut kontrak dan tidak boleh digeser menjauh?"
+    },
+    {
+     "type": "p",
+     "text": "SL dihitung saat kamu tenang sebagai batas loss 1%. Menggesernya berarti mengganti angka yang sudah dihitung dengan harapan, sehingga risiko menjadi tak terbatas."
+    },
+    {
+     "type": "p",
+     "text": "3. Dua loss berturut-turut dan kamu ingin segera membalas. Apa langkahmu?"
+    },
+    {
+     "type": "p",
+     "text": "Cooling Off 2 jam. Berdiri, jauhi layar, catat emosimu di jurnal. Keputusan saat emosi memuncak hampir selalu buruk."
+    }
+   ],
+   "key_points": [
+    "Greed, Fear, dan Hope adalah tiga emosi yang paling merusak keputusan trading.",
+    "Ketiganya sering bekerja berantai. Memutus satu mata rantai menyelamatkan akun.",
+    "Netralisasi emosi dilakukan sebelum, saat, dan setelah trading: ritual, 10-second rule, jeda fisik, jurnal, partner, dan Cooling Off.",
+    "Stop loss tidak bisa dinegosiasi, dan 2 loss berturut-turut berarti istirahat."
+   ],
+   "briefing": "Cooling Off bukan hukuman. Itu tombol jeda supaya otak rasionalmu kembali memegang kendali. Profit besar pun butuh jeda, karena euforia sama berbahayanya dengan panik. Self-Assessment: profil emosi tradingmu"
+  },
+  {
+   "code": "1.3",
+   "title": "Hukum Probabilitas: Salah Bukan Gagal",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dua trader memakai setup yang sama persis. Satu profit, satu loss. Siapa yang salah? Bisa jadi keduanya benar. Kesalahan terbesar trader pemula: menilai kualitas keputusan dari hasil satu trade. Profit dianggap benar, loss dianggap salah. Itu cara berpikir yang fatal. Trading adalah permainan probabilitas, bukan kepastian. Sistem yang bagus pun tetap loss di sebagian trade."
+    },
+    {
+     "type": "p",
+     "text": "Jika sistemmu punya win rate 60%, artinya dalam jangka panjang:"
+    },
+    {
+     "type": "p",
+     "text": "Tetapi probabilitas tidak menjamin urutan. Kamu bisa mengalami 4 loss berturut-turut lalu 6 win, atau win-loss bergantian, atau 3 loss dulu baru 7 win."
+    },
+    {
+     "type": "p",
+     "text": "Koin dilempar dan keluar kepala 5 kali berturut-turut. Peluang lemparan berikutnya tetap 50%. Begitu juga trading: setelah 5 loss, trade ke-6 BUKAN pasti win. Setelah 5 win, trade ke-6 BUKAN pasti loss. Setiap trade adalah event baru."
+    },
+    {
+     "type": "p",
+     "text": "Losing streak: pasti terjadi Peluang mengalami sekian loss berturut-turut pada satu rangkaian trade, menurut win rate: Win rate"
+    },
+    {
+     "type": "p",
+     "text": "Rumus: peluang N loss berturut-turut = (1 − win rate) pangkat N. Contoh win rate 60%: 0.4 × 0.4 × 0.4 = 6.4% (dibulatkan 6%). KENAPA TETAP \"PASTI TERJADI\"?"
+    },
+    {
+     "type": "p",
+     "text": "Angka di tabel berlaku untuk satu rangkaian N trade. Kamu akan trading ratusan kali, jadi rangkaian seperti itu pasti muncul di suatu titik. Bahkan dengan win rate 60% yang sudah bagus, 2 sampai 4 loss berturut-turut adalah bagian normal dari bisnis."
+    },
+    {
+     "type": "p",
+     "text": "Akun $1,000. Pada RPT 1%, 10 loss beruntun menyisakan sekitar $904 ($1,000 × 0.99 pangkat 10), turun 9.6%. Akun bertahan dan sistem masih bisa pulih."
+    },
+    {
+     "type": "p",
+     "text": "Jika risiko per trade 10%, 10 loss beruntun menyisakan sekitar $349 ($1,000 × 0.9 pangkat 10), turun 65%. Itu sebabnya RPT dibatasi 1%."
+    },
+    {
+     "type": "p",
+     "text": "Banyak trader terobsesi pada win rate tinggi. Padahal yang menentukan profit adalah kombinasi win rate dan Risk-Reward Ratio (RRR). EXPECTANCY (HARAPAN PROFIT)"
+    },
+    {
+     "type": "p",
+     "text": "Expectancy = (Win Rate × Avg Win) − (Loss Rate × Avg Loss) Hasil rata-rata per trade, atau total per sekian trade, bila dijalankan konsisten."
+    },
+    {
+     "type": "p",
+     "text": "Anggap expectancy sebagai rata-rata omzet per pelanggan: bukan soal berapa pelanggan membeli, tetapi berapa rata-rata uang masuk setelah semua dihitung."
+    },
+    {
+     "type": "p",
+     "text": "Simulasi 100 trade dengan risiko $100 per trade (RRR 1:2 berarti reward dua kali risiko): Trader"
+    },
+    {
+     "type": "p",
+     "text": "Trader C dengan win rate terendah (40%) justru paling profitable, karena RRR 1:3 menutup win rate yang rendah. Perhatikan juga Trader A: RRR 1:0.5 berada di bawah standar MPT (minimal 1:2), dan profitnya paling kecil meski win rate-nya tertinggi."
+    },
+    {
+     "type": "p",
+     "text": "Break-even win rate Berapa win rate minimal agar tidak rugi? Rumusnya: 1 ÷ (1 + RRR)."
+    },
+    {
+     "type": "p",
+     "text": "Dengan RRR 1:2, kamu hanya butuh win rate di atas 33.3% untuk impas. Pada win rate 50% dan RRR 1:2, expectancy = (0.5 × 2) − (0.5 × 1) = +0.5R per trade. Secara matematis itu unggul, selama eksekusi konsisten. Biaya seperti spread dan slippage tetap perlu diperhitungkan."
+    },
+    {
+     "type": "p",
+     "text": "Probabilitas hanya bekerja dalam jangka panjang. Semakin banyak trade, semakin dekat hasilmu ke angka teori."
+    },
+    {
+     "type": "p",
+     "text": "Keputusan besar (ganti sistem, scale up) diambil setelah minimal 100 trade."
+    },
+    {
+     "type": "p",
+     "text": "Simulasi: 100 trade, win rate 50%, RRR 1:2 Modal $1,000, risiko tetap 1% = $10 per trade. Win = +$20, loss = −$10. Tabel merangkum 100 trade per blok 10 trade (ilustrasi, tanpa biaya spread dan komisi). Trade"
+    },
+    {
+     "type": "p",
+     "text": "Blok pertama hanya 3 win dari 10 trade dan akun sedikit turun ($990). Trader yang menilai sistem dari 10 trade pertama akan menyerah, padahal 100 trade kemudian akun tumbuh +$500 (+50%). Meski 50 trade loss, akun tetap profit signifikan."
+    },
+    {
+     "type": "p",
+     "text": "\"Saya loss, tetapi eksekusi saya benar. Ini bagian dari probabilitas.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Trader pro loss, tetapi tetap profit karena RRR dan risk management.\""
+    },
+    {
+     "type": "p",
+     "text": "\"3 loss berturut itu normal. Statistik akan seimbang seiring waktu.\""
+    },
+    {
+     "type": "p",
+     "text": "Jangan menilai keputusan dari hasilnya. Nilailah dari prosesnya. Keputusan yang"
+    },
+    {
+     "type": "p",
+     "text": "benar bisa menghasilkan loss, dan keputusan yang salah bisa menghasilkan profit. Dalam jangka panjang, proses yang benar menghasilkan hasil yang benar. — Mindset Plan Trader"
+    },
+    {
+     "type": "bullet",
+     "text": "Menilai atau mengganti sistem setelah 5 sampai 10 trade."
+    },
+    {
+     "type": "bullet",
+     "text": "Mengejar win rate tinggi dengan TP kecil, lalu SL tetap lebar (RRR rusak)."
+    },
+    {
+     "type": "bullet",
+     "text": "Menaikkan lot setelah win atau loss beruntun karena merasa \"giliran berikutnya pasti begini\". Koin tidak punya memori. ✗ Lupa bahwa spread dan komisi mengurangi hasil nyata. Cek Pemahaman"
+    },
+    {
+     "type": "p",
+     "text": "1. Sistem win rate 50% dengan RRR 1:2 baru 10 trade dan akunmu turun. Apakah sistemnya gagal?"
+    },
+    {
+     "type": "p",
+     "text": "Belum bisa disimpulkan. 10 trade sangat acak. Evaluasi setelah 30 sampai 50 trade, keputusan besar setelah 100."
+    },
+    {
+     "type": "p",
+     "text": "t Setiap trade berdiri sendiri seperti lemparan koin. 2. Temanmu: \"Sudah loss 4 kali, berikutnya pasti win,p Menaikkan lot juga melanggar RPT 1% dan membuat loss naikkan lot!\" Apa salahnya? berikutnya jauh lebih mahal."
+    },
+    {
+     "type": "p",
+     "text": "3. Mengapa win rate 40% dengan RRR 1:3 bisa mengalahkan win rate 80% dengan RRR 1:0.5?"
+    },
+    {
+     "type": "p",
+     "text": "Yang menentukan adalah besar rata-rata menang dibanding kalah. Expectancy +$6,000 lawan +$2,000. Break-even RRR 1:3 hanya 25%, sedangkan RRR 1:0.5 butuh sekitar 67%."
+    }
+   ],
+   "key_points": [
+    "Kualitas keputusan tidak diukur dari hasil satu trade.",
+    "Losing streak adalah normal dan pasti terjadi. Itu sebabnya RPT dibatasi 1%.",
+    "Win rate saja tidak cukup. Expectancy ditentukan win rate dan RRR. Break-even win rate = 1 ÷ (1 + RRR).",
+    "Evaluasi sistem setelah minimal 30 sampai 50 trade, keputusan besar setelah 100 trade."
+   ],
+   "briefing": "Satu trade tidak membuktikan apa pun. Kerjakan prosesnya, kumpulkan datanya, dan biarkan angka besar bekerja untukmu."
+  },
+  {
+   "code": "1.4",
+   "title": "Disiplin sebagai Mata Uang",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Kamu tahu SL itu wajib. Tapi pernahkah kamu menggesernya \"cuma sekali ini\"? Trader hebat adalah yang mampu mengikuti rencananya sendiri tanpa pengecualian. Tanpa disiplin, semua ilmu hanya teori. Disiplin adalah jembatan antara pengetahuan dan hasil."
+    },
+    {
+     "type": "p",
+     "text": "Tidak ada bos yang mengawasi Di kantor ada atasan. Di trading, kamu adalah bos sekaligus karyawan. Tidak ada yang menegur saat kamu melanggar SL."
+    },
+    {
+     "type": "p",
+     "text": "Hasil tidak langsung terlihat Sekali tidak olahraga, tubuh tidak langsung gemuk. Sekali melanggar SL, akun tidak langsung MC. Ini menciptakan ilusi \"sekali-sekali tidak apa-apa\"."
+    },
+    {
+     "type": "p",
+     "text": "Tidak disiplin kadang \"berhasil\" Pernah geser SL lalu profit? Otak merekam \"ternyata bisa\". Padahal itu keberuntungan yang tidak bisa diulang."
+    },
+    {
+     "type": "p",
+     "text": "Emosi sangat kuat Saat floating loss besar, otak primitif mengambil alih dan logika risk management tiba-tiba hilang."
+    },
+    {
+     "type": "p",
+     "text": "m\"Saya patuh SL 10 kali berturut-turut tanpa pengecualian.\" Sukses versi Plan Warrior"
+    },
+    {
+     "type": "p",
+     "text": "Mengapa disiplin lebih penting dari hasil? Skenario A: profit dari ketidakdisiplinan"
+    },
+    {
+     "type": "p",
+     "text": "Entry tanpa plan, tanpa SL, lot besar. Kebetulan market searah. Profit 200 pips. Sukses? Bukan. Hasil tidak bisa direplikasi, kamu tidak tahu kenapa profit, habit buruk terbentuk, dan suatu saat strategi yang sama akan menghancurkan akun."
+    },
+    {
+     "type": "p",
+     "text": "Entry sesuai plan, SL terpasang, lot sesuai kalkulasi. Market berlawanan, SL kena. Loss 50 pips (1% equity). Gagal? Bukan. Eksekusi benar, akun terlindungi untuk trade berikutnya, habit baik menguat, dan datanya berguna untuk evaluasi."
+    },
+    {
+     "type": "p",
+     "text": "Rina (akun $1,000, risiko $10 per trade) menggeser SL, dan kebetulan harga berbalik: profit +$20. Otaknya merekam \"ternyata tidak apa-apa\"."
+    },
+    {
+     "type": "p",
+     "text": "Dua minggu kemudian ia menggeser SL lagi, tetapi harga menembus. Loss −$90 (9% equity, level Warning), sembilan kali lipat dari rencana loss $10."
+    },
+    {
+     "type": "p",
+     "text": "Satu \"keberhasilan\" +$20 dihapus kerugian $90. Sanksi di aturan R4: stop trading 2 hari."
+    },
+    {
+     "type": "p",
+     "text": "Analogi: pilot paling senior pun tetap membaca checklist sebelum terbang. Bukan karena lupa, tetapi karena rutinitas melindungi dari keputusan impulsif."
+    },
+    {
+     "type": "bullet",
+     "text": "Review kalender ekonomi"
+    },
+    {
+     "type": "bullet",
+     "text": "Entry hanya jika setup valid"
+    },
+    {
+     "type": "bullet",
+     "text": "Review semua trade hari ini"
+    },
+    {
+     "type": "bullet",
+     "text": "Analisis H4 dan H1"
+    },
+    {
+     "type": "bullet",
+     "text": "Cek ulang lot sebelum klik"
+    },
+    {
+     "type": "bullet",
+     "text": "Lengkapi jurnal"
+    },
+    {
+     "type": "bullet",
+     "text": "Tulis trading plan harian"
+    },
+    {
+     "type": "bullet",
+     "text": "Screenshot setiap entry"
+    },
+    {
+     "type": "bullet",
+     "text": "Catat pelajaran hari ini"
+    },
+    {
+     "type": "bullet",
+     "text": "Tentukan level kunci (Pivot, S/R)"
+    },
+    {
+     "type": "bullet",
+     "text": "Catat alasan entry di jurnal"
+    },
+    {
+     "type": "bullet",
+     "text": "Evaluasi: apakah saya disiplin?"
+    },
+    {
+     "type": "bullet",
+     "text": "Pasang alert di level penting"
+    },
+    {
+     "type": "p",
+     "text": "R2 Rules: aturan spesifik, tidak bisa dinegosiasi Aturan tidak efektif"
+    },
+    {
+     "type": "p",
+     "text": "\"Setiap posisi WAJIB memiliki SL sebelum entry. Tanpa pengecualian.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Setelah 2 loss berturut-turut, saya WAJIB istirahat 2 jam. Tanpa pengecualian.\""
+    },
+    {
+     "type": "p",
+     "text": "Stop trading 1 minggu + evaluasi (48 jam pertama adalah Cooling Off)"
+    },
+    {
+     "type": "p",
+     "text": "Cooling Off dan sanksi R4: apa bedanya? Cooling Off adalah jeda otomatis saat kondisi tertentu terjadi: 2 loss berturut-turut = istirahat 2 jam, loss besar (lebih dari 3% equity) = stop 24 jam. Sanksi R4 adalah konsekuensi saat kamu melanggar aturan. Keduanya bisa berlaku bersamaan. Contoh: setelah revenge trading, 48 jam pertama adalah Cooling Off, lalu sanksi stop trading 1 minggu + evaluasi berjalan sampai selesai."
+    },
+    {
+     "type": "p",
+     "text": "Sistem akuntabilitas Disiplin lebih mudah dijaga dengan pengawasan dari luar. Pilih satu atau gabungkan:"
+    },
+    {
+     "type": "p",
+     "text": "Accountability partner: sesama Plan Warrior. Bagikan plan tiap pagi, lapor hasil tiap malam, saling menegur, check-in mingguan."
+    },
+    {
+     "type": "p",
+     "text": "Komitmen terbuka: tulis komitmenmu di grup komunitas MPT, di catatan HP yang terlihat tiap hari, atau di sticky note pada monitor."
+    },
+    {
+     "type": "p",
+     "text": "Tracking system: spreadsheet skor disiplin harian seperti contoh di bawah."
+    },
+    {
+     "type": "p",
+     "text": "Setiap kolom bernilai 25%. Target: rata-rata disiplin 90% atau lebih per bulan."
+    },
+    {
+     "type": "p",
+     "text": "Tidak ada \"sekali ini saja\". Setiap pelanggaran membentuk kebiasaan baru yang makin sulit dihentikan."
+    },
+    {
+     "type": "p",
+     "text": "Aturan dibuat untuk semua kondisi. Jika memang berbeda, evaluasi SETELAH market tutup, bukan saat posisi floating."
+    },
+    {
+     "type": "p",
+     "text": "pjika Loss makin besar tidak di-cut. Cut sekarang berarti kehilangan sedikit. Tidak cut m kehilangan berarti berisiko semua. Tidak ada kepastian 100%. Keyakinan tinggi mendorong overleveraging, jadi patuhi risk management TERUTAMA saat yakin."
+    },
+    {
+     "type": "p",
+     "text": "Isi setiap hari. Beri centang pada yang kamu lakukan, jumlahkan poinnya. Tahap"
+    },
+    {
+     "type": "bullet",
+     "text": "Membuat aturan samar (\"usahakan\", \"coba\") yang bisa dinegosiasikan saat emosi. ✗ Memberi reward saat profit, bukan saat patuh. Itu melatih kamu mengejar hasil."
+    },
+    {
+     "type": "bullet",
+     "text": "Membuat konsekuensi tetapi tidak menegakkannya. Aturan tanpa sanksi hanyalah saran. ✗ Membuat terlalu banyak aturan sekaligus. Mulai dari 5 aturan inti, patuhi 100%, baru tambah."
+    },
+    {
+     "type": "p",
+     "text": "t Hasilnya kebetulan dan tidak bisa diulang, sedangkan 1. Kamu menggeser SL dan akhirnya profit. Mengapap habit buruk terekam. Di kesempatan lain, loss bisa jauh tetap dihitung pelanggaran, bukan keberhasilan? melewati 1%. Cek Pemahaman"
+    },
+    {
+     "type": "p",
+     "text": "2. Ubah \"Saya akan berusaha tidak overtrading\" menjadi aturan efektif."
+    },
+    {
+     "type": "p",
+     "text": "\"Maksimal 3 trade per hari. Setelah trade ke-3, saya tutup platform.\" Aturan efektif spesifik, terukur, dan tanpa pengecualian."
+    },
+    {
+     "type": "p",
+     "text": "Profit sebagian ditentukan probabilitas, sedangkan disiplin sepenuhnya kendalimu. Hadiah untuk profit mendorong mengejar hasil, hadiah untuk disiplin memperkuat proses."
+    }
+   ],
+   "key_points": [
+    "Disiplin sulit karena tidak ada pengawas, hasilnya tertunda, pelanggaran kadang \"berhasil\", dan emosi kuat.",
+    "Sukses diukur dari eksekusi sesuai plan, bukan dari profit satu hari.",
+    "Kerangka 4R: Ritual, Rules, Reward, Repercussion. Hargai disiplin, beri konsekuensi nyata pada pelanggaran.",
+    "Akuntabilitas eksternal dan scorecard harian menjaga disiplin tetap hidup."
+   ],
+   "briefing": "Mata uang sejatimu bukan dolar. Disiplin adalah yang kamu tabung setiap hari. Hasil hanyalah bunganya. CONTOH: KASUS: \"SEKALI INI SAJA\" YANG MAHAL Aturan paling berguna adalah yang kamu patuhi saat sedang ingin melanggarnya. Pegang plan, Warrior. Focus on the Plan, Not the Panic."
+  }
+ ],
+ "m2": [
+  {
+   "code": "2.1",
+   "title": "Aturan Emas RPT 1%",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Bayangkan kamu kalah 10 kali berturut-turut. Seberapa besar perisai yang masih tersisa? Jawabannya ditentukan oleh satu angka yang kamu pilih sebelum trading: RPT."
+    },
+    {
+     "type": "p",
+     "text": "Risk Per Trade (RPT) adalah persentase maksimal equity yang bersedia kamu risikokan dalam SATU posisi. Inilah pondasi seluruh sistem risk management MPT, dan aturannya tidak bisa ditawar:"
+    },
+    {
+     "type": "p",
+     "text": "Risiko per trade maksimal 1% dari EQUITY. Tanpa pengecualian."
+    },
+    {
+     "type": "p",
+     "text": "Itu batas kerugian jika stop loss terkena, bukan target profit."
+    },
+    {
+     "type": "p",
+     "text": "Mengapa 1%, bukan 2%, 5%, atau 10%? Kita simulasikan 10 loss berturut-turut pada akun $1,000. Setiap loss memotong persentase tertentu dari equity yang tersisa saat itu (karena RPT dihitung dari equity terbaru)."
+    },
+    {
+     "type": "p",
+     "text": "Equity setelah n loss berturut-turut (modal awal $1,000) — RPT 1%"
+    },
+    {
+     "type": "p",
+     "text": "Sumbu bawah: jumlah loss berturut-turut. Garis pt RPT 1% nyaris datar; garis RPT 10% jatuh tajam."
+    },
+    {
+     "type": "p",
+     "text": "Dengan RPT 1%, 10 loss berturut-turut hanya menggerus sekitar 9.56% equity. Bahkan setelah 100 loss berturut-turut, akunmu masih menyisakan sekitar $366 (0.99 pangkat 100 = 36.6%)."
+    },
+    {
+     "type": "p",
+     "text": "Dengan RPT 10%, 10 loss berturut-turut menghapus 65% equity, dan untuk kembali impas kamu butuh naik hampir +187%."
+    },
+    {
+     "type": "p",
+     "text": "Maksimal 3 trade per hari. Jika semuanya kena SL pada RPT 1%, kerugian terburuk hari itu sekitar 3% equity. Dan setelah 2 loss berturut-turut kamu sudah masuk Cooling Off, jadi skenario terburuk jarang sampai ke sana."
+    },
+    {
+     "type": "p",
+     "text": "Matematika Pemulihan: Jatuh Itu Mudah, Bangkit Itu Mahal Kerugian dan keuntungan tidak simetris. Loss 50% tidak dipulihkan dengan profit 50%. Setelah equity turun, persentase kenaikan dihitung dari angka yang sudah kecil."
+    },
+    {
+     "type": "p",
+     "text": "RECOVERY = DD% ÷ (100% - DD%) Contoh: DD 20% → 20 ÷ 80 = 25%"
+    },
+    {
+     "type": "p",
+     "text": "Semakin dalam penurunan, kenaikan yang dibutuhkan untuk impas tumbuh jauh lebih cepat. Turun"
+    },
+    {
+     "type": "p",
+     "text": "Akun $1,000 yang turun ke $500 butuh profit +100% hanya untuk kembali ke titik nol. Turun ke $200? Butuh +400%, hampir mustahil dengan trading yang sehat. Kesimpulannya: melindungi modal dari drawdown besar jauh lebih mudah daripada memulihkannya."
+    },
+    {
+     "type": "p",
+     "text": "Jatuh ke lubang 1 meter bisa kamu panjat dengan satu langkah. Jatuh ke lubang 10 meter butuh tangga yang jauh lebih panjang dari kedalamannya, karena kamu memanjat dari dasar. Drawdown bekerja seperti itu: makin dalam, makin mahal naiknya."
+    },
+    {
+     "type": "p",
+     "text": "RPT di atas 2% tidak pernah direkomendasikan, bahkan untuk trader berpengalaman. Risiko drawdown terlalu tinggi dan pemulihannya terlalu mahal."
+    },
+    {
+     "type": "p",
+     "text": "Balance adalah total uang di akun tanpa floating profit/loss. Equity adalah balance ditambah floating profit/loss. MPT memakai EQUITY, karena equity mencerminkan kondisi nyata akunmu saat ini."
+    },
+    {
+     "type": "p",
+     "text": "Losing streak berlanjut (3+ loss berturut-turut lintas hari)"
+    },
+    {
+     "type": "p",
+     "text": "Catatan: dalam satu hari, 2 loss berturut-turut sudah memicu Cooling Off. Baris pertama berlaku untuk rangkaian loss yang berlanjut antar hari."
+    },
+    {
+     "type": "p",
+     "text": "Lot sama dengan jarak SL berbeda = risiko berbeda. Lot 0.10 pada XAUUSD dengan SL 30 pips berisiko $30; dengan SL 100 pips berisiko $100."
+    },
+    {
+     "type": "p",
+     "text": "Kepastian tidak ada di trading. Lima loss berturut-turut pada 5% menggerus sekitar 23% equity."
+    },
+    {
+     "type": "p",
+     "text": "Jika floating loss -$200, equity tinggal $800 dan RPT seharusnya $8."
+    },
+    {
+     "type": "p",
+     "text": "CONTOH: KASUS: ANDI DAN BUDI, SAMA-SAMA $1,000, SAMA-SAMA 5 LOSS BERTURUT-TURUT"
+    },
+    {
+     "type": "p",
+     "text": "Andi (RPT 1%): $1,000 × 0.99 pangkat 5 ≈ $950.99. Turun 4.9%, masih level Normal. Untuk impas ia hanya perlu naik +5.15%."
+    },
+    {
+     "type": "p",
+     "text": "Budi (RPT 10%, \"yakin sama setup-nya\"): $1,000 × 0.90 pangkat 5 ≈ $590.49. Turun 40.95%. Untuk impas ia perlu naik +69.35%. Strateginya sama, rangkaian lossnya sama. Yang berbeda hanya satu angka yang dipilih sebelum trading. Cek Pemahaman"
+    },
+    {
+     "type": "p",
+     "text": "2. Balance $1,000 dengan floating loss -$200. Berapa risiko maksimalnya?"
+    },
+    {
+     "type": "p",
+     "text": "oSetelah turun 50%, $1,000 menjadi $500. Profit 50% dari 3. Mengapa loss 50% tidak bisa dipulihkan dengan profitt hanya $250, jadi total $750. Butuh +100% ($500) p $500 50%? untuk kembali ke $1,000."
+    }
+   ],
+   "key_points": [
+    "RPT maksimal 1% dari equity. Risiko dihitung dalam dolar sebelum entry.",
+    "Dengan RPT 1%, rangkaian loss tidak menghancurkan akun; dengan RPT besar, satu rangkaian loss bisa merusak segalanya.",
+    "Recovery = DD ÷ (100% - DD). Turun 50% butuh +100%.",
+    "Turunkan RPT saat drawdown, kondisi mental buruk, atau pasar sangat volatil."
+   ],
+   "briefing": "Satu loss kecil bisa kita tanggung. Satu loss besar mengubah seluruh medan perang. Karena itu perisai dipasang SEBELUM peluru datang. RPT Berdasarkan Level Trader RPT 1% adalah batas atas, bukan target yang harus dikejar. Rekomendasi berdasarkan pengalaman: Level Perisai 1% bukan tanda takut. Ia alasan kamu masih berdiri besok pagi, lengkap dengan kepala dingin untuk menjalankan plan."
+  },
+  {
+   "code": "2.2",
+   "title": "Margin dan Leverage",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Leverage itu seperti menyetir mobil sport dengan harga sewa motor. Bisa ngebut, tetapi tidak membuat jalannya lebih aman. Leverage adalah \"pinjaman\" kapasitas dari broker agar kamu bisa membuka posisi lebih besar dari modalmu. Banyak trader menekan pedal gas tanpa tahu kapasitas kendaraannya. Leverage"
+    },
+    {
+     "type": "p",
+     "text": "Analogi: margin itu uang jaminan sewa rumah. Uangnya tidak hilang, hanya ditahan selama kamu menyewa. Ia tidak sama dengan uang yang akan kamu bayar jika ada kerusakan, yaitu risiko."
+    },
+    {
+     "type": "p",
+     "text": "FREE MARGIN = ptEQUITY - USED MARGIN MARGIN LEVEL = m (EQUITY ÷ USED MARGIN) × 100% TIGA ISTILAH PENTING"
+    },
+    {
+     "type": "p",
+     "text": "Margin = jaminan yang ditahan broker. Free margin = ruang untuk posisi baru dan floating loss."
+    },
+    {
+     "type": "p",
+     "text": "EURUSD 0.10 lot (10,000 unit), harga 1.10, leverage 1:100. Margin = 0.10 × 100,000 × 1.10 ÷ 100 = $110 Dengan equity $1,000: free margin = $890, margin level = 1,000 ÷ 110 × 100% ≈ 909%. Margin level"
+    },
+    {
+     "type": "p",
+     "text": "Batas margin call dan stop out berbeda tiap broker. Cek ketentuan broker kamu."
+    },
+    {
+     "type": "p",
+     "text": "Leverage: Pedang Bermata Dua Lihat apa yang terjadi pada akun $1,000 saat EURUSD bergerak 50 pips, dengan lot berbeda. Margin dihitung pada leverage 1:500 dan harga 1.10."
+    },
+    {
+     "type": "p",
+     "text": "Leverage hanya menentukan berapa MARGIN yang dibutuhkan. Yang menentukan RISIKO adalah LOT dan JARAK STOP LOSS."
+    },
+    {
+     "type": "p",
+     "text": "Leverage tinggi membuatmu bisa membuka lot raksasa. Bisa, bukan harus. Pada lot 1.00, pergerakan 100 pips melawan = -$1,000, habis seluruh akun."
+    },
+    {
+     "type": "p",
+     "text": "Margin vs Risk: Dua Hal yang Berbeda CONTOH: XAUUSD 0.10 LOT, AKUN $1,000, LEVERAGE 1:100"
+    },
+    {
+     "type": "p",
+     "text": "Entry 2000, SL 1990 (10 point = 100 pips). Margin = 0.10 lot × 100 oz × 2000 ÷ 100 = $200 (20% equity) Risiko = 100 pips × $1 per pip (0.10 lot) = $100 (10% equity)"
+    },
+    {
+     "type": "p",
+     "text": "Margin hanyalah jaminan yang ditahan. Risiko adalah uang yang benar-benar hilang saat SL kena. Fokuskan matamu pada RISIKO, bukan margin."
+    },
+    {
+     "type": "p",
+     "text": "Dua Gaya Trader, Satu Akun $500 Harga acuan: XAUUSD 2000, EURUSD 1.10, GBPUSD 1.30. Margin = lot × ukuran kontrak × harga ÷ leverage. Trader Buruk (1:500)"
+    },
+    {
+     "type": "p",
+     "text": "Akun $1,000, leverage 1:500. Rani buka EURUSD Buy 0.50 lot di 1.10, SL 40 pips."
+    },
+    {
+     "type": "p",
+     "text": "Margin = 0.50 × 100,000 × 1.10 ÷ 500 = $110. Margin level = 1,000 ÷ 110 ≈ 909%. \"Aman sekali,\" pikirnya. Risikonya: 0.50 lot = $5 per pip, jadi 40 pips × $5 = $200 = 20% equity. Jika lot dihitung dengan rumus MPT: $10 ÷ (40 × $10) = 0.025 → 0.02 lot, risiko 40 × $0.20 = $8. Margin level tinggi tidak melindunginya."
+    },
+    {
+     "type": "bullet",
+     "text": "Mengira leverage tinggi otomatis berisiko tinggi. Risiko ditentukan lot dan jarak SL. ✗ Mengira margin level tinggi berarti aman. Margin level 500% dengan risiko 10% per trade tetap berbahaya. ✗ Membuka posisi sampai free margin hampir habis. Tanpa buffer, floating loss kecil cepat menjadi margin call."
+    },
+    {
+     "type": "p",
+     "text": "Pakai maksimal sekitar 30% equity sebagai margin (margin level di atas sekitar 333%). Sisakan 70% sebagai buffer."
+    },
+    {
+     "type": "bullet",
+     "text": "Berapa margin yang dibutuhkan posisi ini? ☐ Setelah entry, berapa margin level saya? Masih di atas 300%? ☐ Apakah free margin cukup sebagai buffer? ☐ Berapa RISIKO (bukan margin) dari posisi ini?"
+    },
+    {
+     "type": "p",
+     "text": "1. Leverage dinaikkan dari 1:100 ke 1:500 dengan lot dan SL yang sama. Apa yang berubah pada margin dan risiko?"
+    },
+    {
+     "type": "p",
+     "text": "Margin turun menjadi seperlimanya, tetapi risiko tidak berubah sama sekali. Risiko hanya bergantung pada lot dan jarak SL."
+    },
+    {
+     "type": "p",
+     "text": "Tidak. Margin level tidak menunjukkan risiko per trade. Cek dulu berapa dolar yang hilang jika SL kena."
+    },
+    {
+     "type": "p",
+     "text": "3. XAUUSD 0.02 lot, harga 2000, leverage 1:100, SL 100 pips. Hitung margin dan risiko."
+    },
+    {
+     "type": "p",
+     "text": "Margin = 0.02 × 100 × 2000 ÷ 100 = $40. Risiko = 100 pips × $0.20 = $20."
+    }
+   ],
+   "key_points": [
+    "Leverage menentukan margin; lot dan jarak SL menentukan risiko.",
+    "Margin Level = Equity ÷ Used Margin × 100%. Jaga di atas 300%.",
+    "Pakai maksimal sekitar 30% equity untuk margin.",
+    "Selalu tanyakan risikonya dalam dolar, bukan hanya margin yang ditahan."
+   ],
+   "briefing": "Leverage itu api. Berguna saat dikendalikan, membakar saat dibiarkan liar. Kamu yang memegang pemantiknya, bukan broker."
+  },
+  {
+   "code": "2.3",
+   "title": "Kalkulasi Lot Presisi",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Inilah sub-bab paling penting di Modul 2. Aturan RPT 1% hanyalah janji sampai kamu bisa mengubahnya menjadi satu angka: lot."
+    },
+    {
+     "type": "p",
+     "text": "Banyak trader tahu harus risiko 1%, tetapi memakai lot yang sama untuk semua trade. Padahal jarak stop loss tiap trade berbeda. Rumus MPT memperbaikinya: SL mengikuti analisis, lot mengikuti SL. Kamu tidak pernah mengubah SL demi lot yang diinginkan."
+    },
+    {
+     "type": "p",
+     "text": "LOT = RISIKO ($) ÷ (JARAK SL pips × NILAI PER PIP) RISIKO ($) = EQUITY × RPT% Nilai per pip pada lot 1.00 = $10 Hasil dibulatkan KE BAWAH ke kelipatan 0.01."
+    },
+    {
+     "type": "p",
+     "text": "Analogi: dosis obat dihitung dari berat badan pasien. Di sini, \"berat badan\" adalah jarak stop loss: makin jauh SL, makin kecil dosis (lot) yang aman. Tentukan Entry dan SL"
+    },
+    {
+     "type": "p",
+     "text": "1 pip = 0.1 point. Jadi 10 pips = 1 point (contoh: 4100 ke 4101 = 10 pips)."
+    },
+    {
+     "type": "p",
+     "text": "Konversi cepat: point × 10 = pips. Beberapa broker memakai definisi berbeda, cek dengan brokermu. Pada EURUSD, 1 pip = 0.0001 (contoh: 1.10500 ke 1.10200 = 30 pips)."
+    },
+    {
+     "type": "p",
+     "text": "Jika SL kena: 100 pips × $0.10 (nilai per pip lot 0.01) = $10 = 1% equity ✓"
+    },
+    {
+     "type": "p",
+     "text": "Contoh 2: EURUSD Equity $2,000, RPT 1%, entry 1.10500, stop loss 1.10200. CONTOH: PERHITUNGAN"
+    },
+    {
+     "type": "p",
+     "text": "Risiko = $2,000 × 1% = $20 Jarak SL = 1.10500 - 1.10200 = 0.00300 = 30 pips Lot = $20 ÷ (30 × $10) = $20 ÷ $300 = 0.0667 → dibulatkan ke bawah = 0.06 lot Verifikasi: 30 pips × $0.60 (lot 0.06) = $18 = 0.9% equity ✓"
+    },
+    {
+     "type": "p",
+     "text": "Contoh 3: Stop Loss Jauh Equity $5,000, RPT 1%, XAUUSD entry 2600.00, stop loss 2580.00 (20 point = 200 pips). CONTOH: PERHITUNGAN"
+    },
+    {
+     "type": "p",
+     "text": "Risiko = $5,000 × 1% = $50 Lot = $50 ÷ (200 × $10) = $50 ÷ $2,000 = 0.025 → dibulatkan ke bawah = 0.02 lot Verifikasi: 200 pips × $0.20 = $40 = 0.8% equity ✓"
+    },
+    {
+     "type": "p",
+     "text": "Ini bukan kelemahan, ini proteksi. Jarak SL yang lebar otomatis memperkecil lot supaya risiko tetap 1%."
+    },
+    {
+     "type": "p",
+     "text": "CONTOH: KASUS: LOT TETAP 0.05 VS LOT YANG DIHITUNG (EQUITY $1,000, RISIKO $10)"
+    },
+    {
+     "type": "p",
+     "text": "Lot tetap 0.05 ($0.50 per pip): A berisiko 25 × $0.50 = $12.50 (1.25%). B berisiko 100 × $0.50 = $50 (5%)."
+    },
+    {
+     "type": "p",
+     "text": "Lot dihitung: A = $10 ÷ (25 × $10) = 0.04 → risiko $10. B = $10 ÷ (100 × $10) = 0.01 → risiko $10. Risiko sama, lot berbeda."
+    },
+    {
+     "type": "bullet",
+     "text": "Salah baca satuan XAUUSD. SL 2620 ke 2610 adalah 10 point = 100 pips, bukan 10 pips. Jika dikira 10 pips, lot = $10 ÷ (10 × $10) = 0.10, dan risiko sebenarnya 100 pips × $1 = $100 = 10% equity. ✗ Membulatkan lot ke atas, atau memaksa lot 0.01 saat hasil hitungan lebih kecil."
+    },
+    {
+     "type": "bullet",
+     "text": "Menggeser SL lebih jauh setelah lot dihitung, tanpa menghitung ulang lot."
+    },
+    {
+     "type": "bullet",
+     "text": "Memakai equity lama. Hitung dari equity saat ini."
+    },
+    {
+     "type": "p",
+     "text": "Equity $1,000, RPT 1%, risiko $10. Berlaku untuk XAUUSD dan EURUSD (nilai per pip sama, $10 per lot)."
+    },
+    {
+     "type": "p",
+     "text": "Risiko aktual selalu sama dengan atau di bawah $10 karena lot dibulatkan ke bawah."
+    },
+    {
+     "type": "p",
+     "text": "\"Skip\" berarti hasil hitungan di bawah 0.01. Jangan paksa lot 0.01 karena risikonya akan melebihi 1%."
+    },
+    {
+     "type": "p",
+     "text": "Dibulatkan ke atas, risikomu melewati 1%. Dibulatkan ke bawah, risikomu sedikit di bawah 1%, dan itu lebih aman."
+    },
+    {
+     "type": "p",
+     "text": "RPT 1% = $2, SL 200 pips. Lot ideal = $2 ÷ $2,000 = 0.001. Jika dipaksa 0.01: risiko = 200 pips × $0.10 = $20 = 10% equity."
+    },
+    {
+     "type": "p",
+     "text": "Jika hasil hitungan lot di bawah 0.01, JANGAN paksa lot minimum. Lebih baik tidak entry daripada over-risk."
+    },
+    {
+     "type": "p",
+     "text": "Cari setup dengan SL lebih dekat Hanya jika memang valid secara teknikal."
+    },
+    {
+     "type": "p",
+     "text": "Pakai broker dengan lot minimum lebih kecil Beberapa broker menyediakan 0.001 lot. Cek ketentuannya dulu."
+    },
+    {
+     "type": "p",
+     "text": "Tunggu equity naik, atau tambah deposit Modal tumbuh dari konsistensi. Menambah deposit hanya dengan uang dingin, bukan demi memaksa trade."
+    },
+    {
+     "type": "p",
+     "text": "Skip trade ini Tidak ada kewajiban entry. Pilihan terbaik sering kali adalah menunggu."
+    },
+    {
+     "type": "p",
+     "text": "Kalkulator Lot Pribadi Buat spreadsheet sederhana dengan input Equity, RPT (%), Entry, Stop Loss. Outputnya: risiko ($), jarak SL (pips), lot, dan loss jika SL kena. RUMUS EXCEL"
+    },
+    {
+     "type": "p",
+     "text": "Risiko ($) = Equity × (RPT/100) Pips XAUUSD = ABS(Entry - SL) × 10 Pips EURUSD = ABS(Entry - SL) × 10000"
+    },
+    {
+     "type": "bullet",
+     "text": "Entry dan stop loss sudah ditentukan."
+    },
+    {
+     "type": "bullet",
+     "text": "Jarak SL sudah dihitung dalam pips. ☐ Risiko dalam dolar sudah dihitung."
+    },
+    {
+     "type": "bullet",
+     "text": "Lot dihitung dengan formula dan dibulatkan ke bawah. ☐ Risiko aktual tidak lebih dari 1% equity."
+    },
+    {
+     "type": "p",
+     "text": "3. Hasil hitungan 0.004, dan kamu \"hanya\" memakai 0.01. Mengapa itu melanggar aturan?"
+    },
+    {
+     "type": "p",
+     "text": "0.04. Selalu dibulatkan ke bawah agar risiko tidak melewati 1%. Lot 0.01 berarti sekitar 2.5 kali risiko yang diizinkan. Aturan MPT: jangan paksa lot minimum, skip atau cari SL lebih dekat."
+    }
+   ],
+   "key_points": [
+    "LOT = Risiko ($) ÷ (SL pips × $10 per lot).",
+    "XAUUSD: 10 pips = 1 point. EURUSD: 1 pip = 0.0001.",
+    "Selalu bulatkan ke bawah. Hasil di bawah 0.01 berarti skip atau cari SL lebih dekat.",
+    "SL ditentukan analisis, lot mengikuti SL."
+   ],
+   "briefing": "Hitung lot lebih dulu, baru tekan tombol. Kalau angkanya tidak cocok dengan plan, bukan angkanya yang kita ubah. Kita tunggu setup berikutnya."
+  },
+  {
+   "code": "2.4",
+   "title": "Risk to Reward Ratio (RRR)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Bisakah trader dengan win rate 40% lebih untung daripada trader dengan win rate 70%? Bisa, jika RRR-nya lebih baik. RRR membandingkan potensi kerugian (risk) dengan potensi keuntungan (reward) dalam satu trade. Ditulis \"1:X\": 1 unit risiko untuk X unit reward. RUMUS RRR"
+    },
+    {
+     "type": "p",
+     "text": "RRR = JARAK TAKE PROFIT ÷ JARAK STOP LOSS Atau: potensi reward ÷ potensi risk."
+    },
+    {
+     "type": "p",
+     "text": "Analogi: RRR seperti harga dan keuntungan di toko. Jika setiap barang kamu jual dengan untung dua kali lipat dari risiko rugi, tokomu tetap hidup walau sebagian barang tidak laku. Take Profit 2020"
+    },
+    {
+     "type": "p",
+     "text": "RRR minimal 1:2. Untuk setiap $1 yang kamu risikokan, potensi profit minimal $2."
+    },
+    {
+     "type": "p",
+     "text": "Entry 2000, SL 1990 (risk 100 pips), TP 2020 (reward 200 pips): RRR 1:2."
+    },
+    {
+     "type": "p",
+     "text": "Asumsi risiko per trade $10 dan win rate 50% untuk ketiga trader."
+    },
+    {
+     "type": "p",
+     "text": "Dengan win rate yang sama, hanya RRR yang berbeda. Trader A impas; Trader B menghasilkan 50% dari total risiko ($500 dari $1,000 risiko)."
+    },
+    {
+     "type": "p",
+     "text": "Break-Even Win Rate (BEWR) BEWR adalah win rate minimal agar tidak rugi pada RRR tertentu. BREAK-EVEN WIN RATE"
+    },
+    {
+     "type": "p",
+     "text": "Semakin tinggi RRR, semakin kecil win rate yang dibutuhkan untuk tidak rugi."
+    },
+    {
+     "type": "p",
+     "text": "Pada RRR 1:2, win rate impas adalah 33.3%, yaitu 1 menang dari 3 trade. Dari 10 trade, 4 menang dan 6 kalah sudah untung: 4 × 2R - 6 × 1R = +2R. Sedangkan 3 menang dan 7 kalah masih rugi: 6R - 7R = -1R."
+    },
+    {
+     "type": "p",
+     "text": "Margin of Safety: RRR + Win Rate Tabel ini memperlihatkan hasil rata-rata dari 100 trade, dalam persen dari total risiko yang dikeluarkan. Rumusnya: WR × RRR - (1 - WR)."
+    },
+    {
+     "type": "p",
+     "text": "Total risiko 100 trade = $1,000, maka hasil rata-rata = +$500. Cocok dengan Trader B di atas. Perhatikan: RRR 1:2 dengan WR 30% masih rugi (-10%), karena di bawah BEWR 33.3%."
+    },
+    {
+     "type": "p",
+     "text": "Dani, RRR 1:0.5, menang 6 kalah 4: 6 × $5 - 4 × $10 = $30 - $40 = -$10. Sering menang, tetapi akunnya turun. Sari, RRR 1:2, menang 4 kalah 6: 4 × $20 - 6 × $10 = $80 - $60 = +$20. Lebih banyak kalah, tetapi akunnya naik."
+    },
+    {
+     "type": "p",
+     "text": "Cek apakah TP realistis Ada level teknikal yang mendukung? Jika TP tidak realistis, SKIP Jangan memaksa angka."
+    },
+    {
+     "type": "p",
+     "text": "Entry BUY 2605, SL di bawah support = 2595 → jarak 10 point = 100 pips. TP minimum (1:2) = 200 pips = 20 point → 2605 + 20 = 2625. Cek: ada resistance kuat di 2615? Pertimbangkan ulang. Level 2625 tanpa hambatan? Trade valid ✓"
+    },
+    {
+     "type": "p",
+     "text": "Trade-Off: Risk vs Probabilitas Semakin tinggi RRR, TP makin jauh dan makin jarang tercapai. Gambaran umumnya (bukan angka pasti):"
+    },
+    {
+     "type": "p",
+     "text": "Bagi kebanyakan trader, RRR 1:2 sampai 1:3 adalah sweet spot: cukup realistis untuk tercapai dan cukup menguntungkan untuk konsisten."
+    },
+    {
+     "type": "p",
+     "text": "TP awal sudah berdasarkan level teknikal. Menggeser tanpa alasan = berjudi."
+    },
+    {
+     "type": "p",
+     "text": "Butuh win rate di atas 66.7% hanya untuk impas. Sulit dicapai konsisten."
+    },
+    {
+     "type": "p",
+     "text": "Template Evaluasi RRR (Isi: Entry, SL,m TP, jarak pips, RRR) Mengabaikan level teknikal"
+    },
+    {
+     "type": "p",
+     "text": "TP 200 pips tetap dipasang meski resistance ada di 150 pips; kemungkinan besar tidak tercapai."
+    },
+    {
+     "type": "bullet",
+     "text": "RRR minimal 1:2?"
+    },
+    {
+     "type": "bullet",
+     "text": "TP berdasarkan level teknikal?"
+    },
+    {
+     "type": "bullet",
+     "text": "Adakah hambatan sebelum TP? ☐ Semua jawaban mendukung → VALID. Jika tidak → SKIP. Cek Pemahaman"
+    },
+    {
+     "type": "p",
+     "text": "Jarak SL 40 pips, jarak TP 80 pips ke bawah: 1.2000 0.0080 = 1.1920."
+    },
+    {
+     "type": "p",
+     "text": "2. SL 100 pips, TP 50 pips. Berapa win rate minimal agar impas?"
+    },
+    {
+     "type": "p",
+     "text": "RRR 1:0.5, BEWR = 1 ÷ 1.5 = 66.7%. Terlalu tinggi untuk dicapai konsisten."
+    },
+    {
+     "type": "p",
+     "text": "0.35 × 2 - 0.65 = +0.05R per trade. Untung tipis, hanya sedikit di atas BEWR 33.3%, jadi tidak ada ruang untuk melanggar plan."
+    }
+   ],
+   "key_points": [
+    "RRR = jarak TP ÷ jarak SL. Standar MPT minimal 1:2.",
+    "BEWR = 1 ÷ (1 + RRR). RRR 1:2 butuh win rate minimal 33.3%.",
+    "TP harus punya dasar teknikal. Jika tidak realistis, skip.",
+    "Jangan menggeser TP tanpa alasan."
+   ],
+   "briefing": "Win rate bisa kecil, asal setiap kemenangan membayar lebih dari satu kekalahan. Itu esensi 1:2. CONTOH: KASUS: WIN RATE 60% TETAPI RUGI, WIN RATE 40% TETAPI UNTUNG (RISIKO $10 PER TRADE, 10 TRADE) RRR bukan sihir. Ia hanya bekerja bila SL dan TP datang dari level yang masuk akal dan kamu patuh pada plan."
+  },
+  {
+   "code": "2.5",
+   "title": "Drawdown Management",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Setiap trader pasti mengalami drawdown. Pertanyaannya bukan \"apakah\", tetapi \"kapan\" dan \"seberapa dalam\". Yang membedakan adalah bagaimana kamu mengelolanya."
+    },
+    {
+     "type": "p",
+     "text": "Drawdown adalah penurunan equity dari titik tertinggi (peak) ke titik terendah (trough) dalam periode tertentu. Ini metrik kritis yang harus dipantau setiap hari."
+    },
+    {
+     "type": "p",
+     "text": "DD = (PEAK EQUITY - EQUITY SAAT INI) ÷ PEAK EQUITY Dinyatakan dalam persen."
+    },
+    {
+     "type": "p",
+     "text": "Equity tertinggi $1,200, equity saat ini $1,000. DD =t($1,200 - $1,000) ÷ $1,200 = 16.67%, masuk level Critical. CONTOH: MENGHITUNG DRAWDOWN"
+    },
+    {
+     "type": "p",
+     "text": "Penurunan terbesar peak ke trough dalam periode tertentu. Metrik terpenting untuk menilai sistem."
+    },
+    {
+     "type": "p",
+     "text": "Analogi: bayangkan mendaki gunung. Peak adalah puncak tertinggi yang pernah kamu capai, drawdown adalah seberapa jauh kamu turun dari puncak itu, dan bukan seberapa jauh dari kaki gunung. CONTOH: KASUS: JOKO, PEAK $2,400, SEKARANG $2,100"
+    },
+    {
+     "type": "p",
+     "text": "DD = (2,400 - 2,100) ÷ 2,400 = 12.5% → level Danger: stop trading live 1 minggu, audit jurnal, buat action plan tertulis. Pulih ke $2,400 butuh +$300 dari $2,100 = +14.29%, bukan +12.5%. Dengan RPT 1% yang baru sekitar $21 per trade, ia tidak perlu mengejar. Cukup disiplin dan sabar."
+    },
+    {
+     "type": "bullet",
+     "text": "Menghitung drawdown dari modal awal, padahal patokannya equity tertinggi (peak). ✗ Memantau balance dan mengabaikan floating loss. Pantau equity. ✗ Menunda protokol dengan \"nanti juga pulih sendiri\". Level ditentukan angka, bukan perasaan."
+    },
+    {
+     "type": "p",
+     "text": "Lima Level Drawdown MPT Semakin ke kanan, semakin dalam drawdown"
+    },
+    {
+     "type": "p",
+     "text": "Trading seperti biasa dengan RPT 1%. Pantau jurnal. Fluktuasi normal, tidak perlu panik."
+    },
+    {
+     "type": "p",
+     "text": "Turunkan RPT ke 0.5%. Review 10 trade terakhir. Kurangi frekuensi, fokus hanya setup A-grade. Target kembali ke DD di bawah 5% sebelum menaikkan RPT."
+    },
+    {
+     "type": "p",
+     "text": "STOP trading live 1 minggu. Audit jurnal, kondisi psikologis, dan kondisi market. Pakai akun demo, konsultasi mentor atau accountability partner, dan tulis action plan sebelum kembali."
+    },
+    {
+     "type": "p",
+     "text": "STOP trading live minimal 1 bulan. Cari masalah fundamental (sistem tidak cocok, revenge trading, overtrading, tidak mengikuti plan). Wajib konsultasi mentor senior, review ulang modul MPT, praktik demo hingga 3 minggu konsisten. Kembali dengan RPT 0.25%."
+    },
+    {
+     "type": "p",
+     "text": "STOP semua aktivitas trading tanpa batas waktu. Evaluasi apakah trading cocok untukmu. Jika lanjut: pelajari ulang Modul 1-6, demo minimal 2 bulan, deposit ulang dengan modal KECIL, mulai dari nol dengan rendah hati."
+    },
+    {
+     "type": "p",
+     "text": "Return 5% per bulan secara majemuk hanya asumsi untuk menghitung, bukan target dan bukan janji. Pada drawdown 50%, bahkan dengan asumsi sebaik itu kamu butuh sekitar 14 bulan hanya untuk kembali ke modal awal. Mencegah jauh lebih penting daripada menyembuhkan."
+    },
+    {
+     "type": "p",
+     "text": "\"Sekali lagi profit, saya janji disiplin. Saya double lot supaya cepat pulih.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Saya membuat kesalahan, saya bertanggung jawab, saya evaluasi.\""
+    },
+    {
+     "type": "p",
+     "text": "Tujuanmu: sampai di Fase 5 secepat mungkin, karena dari sanalah pemulihan yang benar dimulai."
+    },
+    {
+     "type": "p",
+     "text": "Journaling drawdown Tulis: berapa % drawdown saya? Apa penyebab utamanya (losing streak normal, melanggar rule, market berubah, masalah psikologis)? Apa yang saya rasakan? Apa yang INGIN saya lakukan, dan apa yang SEHARUSNYA saya lakukan menurut protokol MPT?"
+    },
+    {
+     "type": "p",
+     "text": "Zoom out Lihat equity curve 3 bulan, bukan 3 hari. Hitung berapa persen kamu masih di atas modal awal."
+    },
+    {
+     "type": "p",
+     "text": "Skenario terburuk Jika drawdown berlanjut, bisakah kamu bertahan secara finansial? Apakah ini uang yang siap hilang? Jika jawabannya \"tidak\", kamu trading dengan uang yang salah."
+    },
+    {
+     "type": "p",
+     "text": "Proses di atas hasil Ganti \"saya harus profit untuk pulih\" menjadi \"saya harus eksekusi dengan disiplin\"."
+    },
+    {
+     "type": "p",
+     "text": "Double lot = double risk. Loss berikutnya 2 kali lebih besar."
+    },
+    {
+     "type": "p",
+     "text": "Setiap sistem mengalami drawdown. Ganti-ganti sistem = tidak pernah menguasai satu pun."
+    },
+    {
+     "type": "p",
+     "text": "Tandai penyebab Losing streak normal, melanggar SL rule, melanggar lot rule, overtrading, revenge trading, atau market tidak cocok dengan sistem. Tulis detail kesalahannya."
+    },
+    {
+     "type": "p",
+     "text": "Tetapkan tindakan RPT yang dipakai, maksimal trade per hari, dan setup yang diambil (hanya Grade A atau A dan B)."
+    },
+    {
+     "type": "p",
+     "text": "Buat milestone Target kembali ke DD tertentu dalam sekian minggu, sampai akhirnya kembali impas."
+    },
+    {
+     "type": "bullet",
+     "text": "Saya tidak akan revenge trading."
+    },
+    {
+     "type": "bullet",
+     "text": "Saya mengikuti protokol ini tanpa pengecualian."
+    },
+    {
+     "type": "bullet",
+     "text": "Saya tidak akan menaikkan lot untuk pulih. ☐ Saya mengisi jurnal setiap hari."
+    },
+    {
+     "type": "p",
+     "text": "Drawdown = (Peak - Equity) ÷ Peak. Contoh 05 Jan: (1,030 - 960) ÷ 1,030 = 6.8%."
+    },
+    {
+     "type": "p",
+     "text": "1. Peak $5,000, equity sekarang $4,300. Level dan tindakannya?"
+    },
+    {
+     "type": "p",
+     "text": "DD = 700 ÷ 5,000 = 14% → Danger. Stop trading live 1 minggu, audit, demo, action plan."
+    },
+    {
+     "type": "p",
+     "text": "3. Setelah 2 loss, temanmu menggandakan lot \"supaya cepat pulih\". Mengapa berbahaya?"
+    },
+    {
+     "type": "p",
+     "text": "Risiko ikut berlipat. Satu loss lagi memperdalam lubang dua kali lebih cepat, dan itu pola yang membawa ke level Critical atau Emergency."
+    }
+   ],
+   "key_points": [
+    "DD = (Peak - Equity saat ini) ÷ Peak. Pantau setiap hari.",
+    "Lima level: Normal, Warning (RPT 0.5%), Danger (stop 1 minggu), Critical (stop 1 bulan), Emergency (stop total).",
+    "Hindari revenge trading, martingale, overtrading, dan menghapus SL.",
+    "Fokus pada proses eksekusi yang disiplin, bukan pada profit untuk menebus loss."
+   ],
+   "briefing": "Saat tanah bergetar, jangan menambah pasukan di tempat yang salah. Mundur, rapikan barisan, evaluasi, lalu kembali dengan RPT yang lebih kecil. Catat kondisi Tanggal, peak equity, equity sekarang, persen drawdown, dan levelnya (Normal / Warning / Danger / Critical / Emergency)."
+  }
+ ],
+ "m3": [
+  {
+   "code": "3.1",
+   "title": "Market Structure: Membaca Arah",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Sebelum bertanya \"entry di mana?\", tanyakan dulu \"market sedang ke mana?\". Berenang searah arus itu hemat tenaga. Melawan arus itu mahal."
+    },
+    {
+     "type": "p",
+     "text": "Market hanya berada dalam salah satu dari tiga kondisi: uptrend (naik dominan), downtrend (turun dominan), atau sideways (bergerak di range horizontal). Kuncinya adalah membaca pola puncak dan lembah."
+    },
+    {
+     "type": "p",
+     "text": "Tiga kondisi market. Garis putus-putus menghubungkan lembah (uptrend) atau puncak (downtrend). Ilustrasi, bukan data pasar."
+    },
+    {
+     "type": "p",
+     "text": "Uptrend: HH dan HL Harga membentuk rangkaian Higher High (puncak makin tinggi) dan Higher Low (lembah makin tinggi). Buyer mendominasi. Cara cek: hubungkan lembah-lembahnya. Kalau garisnya miring ke atas dan setiap high baru melewati high sebelumnya, itu uptrend."
+    },
+    {
+     "type": "p",
+     "text": "Bias utama: BUY. Strategi: entry di area pullback (Higher Low)."
+    },
+    {
+     "type": "p",
+     "text": "Hindari SELL melawan trend, kecuali scalping di resistance yang sangat kuat."
+    },
+    {
+     "type": "p",
+     "text": "Downtrend: LH dan LL Cerminnya: Lower High dan Lower Low. Seller mendominasi. Hubungkan puncak-puncaknya; garis miring ke bawah dan setiap low baru lebih rendah dari sebelumnya berarti downtrend."
+    },
+    {
+     "type": "p",
+     "text": "Bias utama: SELL. Strategi: entry di area pullback (Lower High)."
+    },
+    {
+     "type": "p",
+     "text": "Hindari BUY melawan trend, kecuali scalping di support yang sangat kuat."
+    },
+    {
+     "type": "p",
+     "text": "Harga memantul antara support dan resistance yang relatif sejajar, tanpa HH/HL maupun LH/LL yang jelas. Volume biasanya lebih rendah. Sideways sering muncul setelah trend kuat (konsolidasi, seperti pelari yang mengatur napas) dan sebelum breakout besar. Struktur"
+    },
+    {
+     "type": "p",
+     "text": "Di tengah range, jarak ke support dan resistance sama-sama jauh. Stop loss lebar, reward sempit. Tunggu harga mendekati tepi range, atau tunggu breakout yang terkonfirmasi."
+    },
+    {
+     "type": "p",
+     "text": "Struktur dibaca dari titik-titik balik. Swing High adalah candle dengan high tertinggi yang diapit minimal 2 candle ber-high lebih rendah di kiri dan kanan. Swing Low adalah kebalikannya."
+    },
+    {
+     "type": "p",
+     "text": "SWING LOW high tertinggi, diapit 2 candle yang lebih rendah di kiri dan kanan"
+    },
+    {
+     "type": "p",
+     "text": "low terendah, diapit 2 candle yang lebih tinggi di kiri dan kanan"
+    },
+    {
+     "type": "p",
+     "text": "Swing High dan Swing Low: titik balik yang menjadi \"tulang\" struktur market."
+    },
+    {
+     "type": "p",
+     "text": "BOS dan CHoCH: kapan arah berubah Break of Structure (BOS) terjadi ketika harga menembus titik penting struktur. Pada uptrend, BOS berarti harga membuat Lower Low (menembus di bawah HL terakhir). Pada downtrend, BOS berarti harga membuat Higher High (menembus di atas LH terakhir). BOS adalah sinyal awal bahwa trend mungkin berakhir, bukan jaminan."
+    },
+    {
+     "type": "p",
+     "text": "Change of Character (CHoCH) adalah konfirmasi yang lebih kuat. Urutannya: Langkah"
+    },
+    {
+     "type": "p",
+     "text": "Dari BOS ke CHoCH: struktur uptrend patah, pullback gagal membuat high baru, lalu low baru terbentuk. Swing berurutan: low 2600, high 2640, low 2620p (HL), high 2660 (HH). Itu uptrend. mdi bawah HL 2620. Itu BOS: sinyal awal, belum konfirmasi. Harga turun dan sebuah candle close di 2615,"
+    },
+    {
+     "type": "p",
+     "text": "Konfirmasi (CHoCH) baru ada jika pullback gagal menembus 2660 (misal berhenti di 2640, sebuah LH) lalu harga membuat low baru di bawah 2615. Sebelum itu, kemungkinan hanya koreksi. Tunggu, jangan menebak."
+    },
+    {
+     "type": "p",
+     "text": "Tentukan trend di H4 atau Daily untuk bias utama. Entry di H1 atau M15 untuk presisi. Jangan trading melawan trend H4."
+    },
+    {
+     "type": "p",
+     "text": "Strategi trending di market sideways berujung loss berulang."
+    },
+    {
+     "type": "p",
+     "text": "Jika Daily dan H4 downtrend, uptrend H1 kemungkinan hanya pullback."
+    },
+    {
+     "type": "bullet",
+     "text": "Pair dan tanggal sudah dicatat. ☐ Daily dan H4: uptrend, downtrend, atau sideways? m Catat swing high dan swing low terakhir."
+    },
+    {
+     "type": "bullet",
+     "text": "H1: struktur apa?"
+    },
+    {
+     "type": "bullet",
+     "text": "Alignment: semua TF searah = STRONG TREND; besar vs kecil berbeda = POTENTIAL REVERSAL; semua"
+    },
+    {
+     "type": "bullet",
+     "text": "Bias hari ini: BUY, SELL, atau WAIT (tidak ada trend jelas). Cek Pemahaman"
+    },
+    {
+     "type": "p",
+     "text": "1. Harga membuat HH 2660 lalu HL 2640 setelah HL sebelumnya 2620. Struktur apa?"
+    },
+    {
+     "type": "p",
+     "text": "Uptrend: high dan low sama-sama makin tinggi (2620 ke 2640, high naik ke 2660)."
+    },
+    {
+     "type": "p",
+     "text": "BOS = struktur patah (sinyal awal). CHoCH = konfirmasi: BOS, pullback gagal, lalu high/low baru ke arah baru."
+    },
+    {
+     "type": "p",
+     "text": "Ikuti H4: SELL atau WAIT. Uptrend M5 kemungkinan hanya pullback."
+    }
+   ],
+   "key_points": [
+    "Tiga kondisi: uptrend (HH+HL), downtrend (LH+LL), sideways (range).",
+    "Swing High/Low adalah titik balik yang diapit minimal 2 candle di kiri dan kanan.",
+    "BOS = sinyal awal. CHoCH = konfirmasi (BOS, pullback, lalu high/low baru).",
+    "Bias dari H4 atau Daily. Jangan lawan trend H4."
+   ],
+   "briefing": "Latihan harian: buka H4, tandai 5 swing high dan 5 swing low terakhir, hubungkan, lalu putuskan: naik, turun, atau sideways. Lima menit, setiap hari. Mata yang terlatih itulah senjatamu. Analogi: swing point adalah tulang, struktur adalah kerangkanya. Kamu tidak perlu menebak bentuk tubuh kalau kerangkanya terlihat."
+  },
+  {
+   "code": "3.2",
+   "title": "Pivot Point: Pusat Gravitasi",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Sebelum komputer ada, para floor trader di bursa sudah menghitung level ini dengan pensil. Alasan Pivot bertahan puluhan tahun sederhana: banyak orang melihat level yang sama."
+    },
+    {
+     "type": "p",
+     "text": "Pivot Point adalah level matematis yang dihitung dari High, Low, dan Close periode sebelumnya. Di MPT, Pivot dipakai sebagai \"pusat gravitasi\" tempat harga cenderung tertarik dan bereaksi. Fungsinya ada tiga:"
+    },
+    {
+     "type": "p",
+     "text": "Indikator bias: di atas pivot = bullish, di bawah pivot = bearish."
+    },
+    {
+     "type": "p",
+     "text": "Support/Resistance: level turunannya (R1-R3, S1-S3) menjadi area reaksi."
+    },
+    {
+     "type": "p",
+     "text": "pt + LOW + CLOSE) ÷ 3 PIVOT (P) = (HIGH R1 = (2 × P) - LOW S1 = (2 × P) - HIGH RUMUS PIVOT POINT KLASIK"
+    },
+    {
+     "type": "p",
+     "text": "R3 = HIGH + 2 × (P - LOW) S3 = LOW - 2 × (HIGH - P) Data diambil dari periode sebelumnya (kemarin untuk Daily Pivot)."
+    },
+    {
+     "type": "p",
+     "text": "P = (2650 + 2620 + 2640) ÷ 3 = 7910 ÷ 3 = 2636.67 R1 = (2 × 2636.67) - 2620 = 5273.34 - 2620 = 2653.34 R2 = 2636.67 + (2650 - 2620) = 2636.67 + 30 = 2666.67 R3 = 2650 + 2 × (2636.67 - 2620) = 2650 + 33.34 = 2683.34 S1 = 5273.34 - 2650 = 2623.34; S2 = 2636.67 - 30 = 2606.67 S3 = 2620 - 2 × (2650 - 2636.67) = 2620 - 26.66 = 2593.34"
+    },
+    {
+     "type": "p",
+     "text": "Level Pivot Klasik dari contoh XAUUSD (H 2650, L 2620, C 2640). Pivot membagi peta menjadi wilayah bullish dan bearish. ANALOGI JUNGKAT-JUNGKIT"
+    },
+    {
+     "type": "p",
+     "text": "Pivot adalah titik tumpunya. Selama harga di atas tumpu, sisi buyer lebih berat. Di bawahnya, sisi seller. R dan S hanyalah titik-titik di sepanjang papan."
+    },
+    {
+     "type": "p",
+     "text": "Menentukan bias harian Harga di atas pivot: bias bullish, cari peluang BUY. Harga di bawah pivot: bias bearish, cari peluang SELL."
+    },
+    {
+     "type": "p",
+     "text": "Level entry dan target Area entry (buy di S1/S2, sell di R1/R2), target profit (TP di level berikutnya), dan area stop loss (di balik level)."
+    },
+    {
+     "type": "p",
+     "text": "Mengukur kekuatan trend Lihat bagaimana harga bereaksi di R1/S1, seperti tabel berikut."
+    },
+    {
+     "type": "p",
+     "text": "CONTOH: KASUS: MEMAKAI PIVOT CONTOH DI ATAS (P 2636.67, R1 2653.34, R2 2666.67, S1 2623.34)"
+    },
+    {
+     "type": "p",
+     "text": "Harga pagi di 2645, di atas pivot: bias bullish. H4 juga uptrend, jadi plan hanya BUY. Harga turun mendekati pivot, muncul pin bar bullish. Entry BUY 2637.00, SL 2627.00 (10 point = 100 pips), lot 0.01 untuk risiko $10 (equity $1,000). TP di R1 2653.34 = 163.4 pips, RRR hanya 1 : 1.6. Belum memenuhi 1:2. TP di R2 2666.67 = 296.7 pips, RRR 1 : 2.97 (sekitar 1:3). Maka TP dipasang di R2, atau TP1 di R1 dengan sisanya ke R2."
+    },
+    {
+     "type": "p",
+     "text": "Gunakan Pivot Klasik. Ini paling banyak dipakai trader, sehingga levelnya lebih sering dihormati market. Pivot"
+    },
+    {
+     "type": "p",
+     "text": "Untuk day trading, pakai Daily Pivot. Plot juga Weekly Pivot sebagai level \"super\" support/resistance, dan Monthly Pivot untuk gambaran besar."
+    },
+    {
+     "type": "p",
+     "text": "Harga mendekati Pivot/S1/R1, ada rejection candle (pin bar, engulfing), searah trend H4."
+    },
+    {
+     "type": "p",
+     "text": "Harga menembus level dengan candle body kuat, searah momentum (volume naik jika ada indikator volume)."
+    },
+    {
+     "type": "p",
+     "text": "Confluence: saat level saling menguatkan Pivot menjadi SANGAT KUAT ketika bertepatan dengan level teknikal lain. Aturan MPT: semakin banyak confluence, semakin valid level itu untuk entry. Confluence"
+    },
+    {
+     "type": "p",
+     "text": "CPR (Central Pivot Range) adalah area di sekitar pivot yang menunjukkan zona \"keseimbangan\" market. RUMUS CPR"
+    },
+    {
+     "type": "p",
+     "text": "TC (Top Central) = (PIVOT - BC) + PIVOT Contoh data tadi: BC = 2635.00, TC = (2636.67 - 2635.00) + 2636.67 = 2638.34"
+    },
+    {
+     "type": "p",
+     "text": "Market siap breakout, volatilitas tinggi diperkirakan Market m ranging, volatilitas rendah Interpretasi"
+    },
+    {
+     "type": "p",
+     "text": "MetaTrader 4/5: cari indikator \"Pivot Points\" di Navigator, drag ke chart, pilih Classic dan Daily."
+    },
+    {
+     "type": "p",
+     "text": "TradingView: Indicators, Built-in, \"Pivot Points Standard\", pilih Traditional dan Daily. Aktifkan \"Show historical pivots\" untuk melihat akurasinya."
+    },
+    {
+     "type": "p",
+     "text": "Di bawah pivot: bias bearish, cari peluang SELL (searah trend H4)."
+    },
+    {
+     "type": "p",
+     "text": "Paling banyak dipakai, sehingga levelnya lebih sering dihormati market."
+    },
+    {
+     "type": "p",
+     "text": "Ketika bingung harus ke mana, lihat di mana pivot berada. Itu kompasmu. Tapi ingat: kompas menunjukkan arah, bukan menggantikan stop loss. BRIEFING ARKA"
+    }
+   ],
+   "key_points": [
+    "P = (H + L + C) ÷ 3. R1/S1, R2/S2, R3/S3 diturunkan dari P.",
+    "Di atas pivot = bias bullish; di bawah pivot = bias bearish.",
+    "Pakai Pivot Klasik, Daily untuk intraday, Weekly sebagai level \"super\".",
+    "Confluence (round number, Fibonacci, S/R, trendline, MA) membuat level lebih valid."
+   ],
+   "briefing": ""
+  },
+  {
+   "code": "3.3",
+   "title": "Support & Resistance: Zona Perang Buyer dan",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Bayangkan medan perang. Ada bukit tempat pasukan pembeli bertahan dan bukit tempat pasukan penjual bertahan. Support dan Resistance adalah bukit-bukit itu. SUPPORT (zona demand)"
+    },
+    {
+     "type": "p",
+     "text": "Mengapa S/R bekerja: psikologi massa Support bekerja karena..."
+    },
+    {
+     "type": "p",
+     "text": "Trader yang sudah SELL memasang stop loss di atas resistance"
+    },
+    {
+     "type": "p",
+     "text": "Resistance dengan 3 touch: harga bereaksi di sekitar area, bukan tepat di satu angka."
+    },
+    {
+     "type": "p",
+     "text": "Lihat S/R sebagai ZONA, bukan garis tipis. Beri buffer 5-15 pips dari level untuk mengantisipasi overshoot. Contoh: level 2650.00 dengan buffer 15 pips (1.5 point) menjadi zona 2648.50 - 2651.50."
+    },
+    {
+     "type": "p",
+     "text": "Support itu lantai: harga jatuh lalu berhenti di atasnya. Resistance itu plafon: harga naik lalu terbentur. Semakin sering lantai atau plafon \"diuji\" tanpa jebol, semakin orang percaya ia kokoh. Tapi kalau akhirnya jebol, plafon itu menjadi lantai bagi lantai di atasnya."
+    },
+    {
+     "type": "p",
+     "text": "Lima kriteria level yang valid 1. Historical touch Jumlah touch"
+    },
+    {
+     "type": "p",
+     "text": "3. Confluence: S/R + Pivot, Fibonacci, Round Number, atau MA = lebih kuat."
+    },
+    {
+     "type": "p",
+     "text": "4. Volume (jika tersedia): area volume tinggi berarti banyak transaksi, level lebih signifikan."
+    },
+    {
+     "type": "p",
+     "text": "5. Kekuatan pantulan: makin kuat harga memantul dari level, makin valid level itu."
+    },
+    {
+     "type": "p",
+     "text": "Konsep kritis: ketika support ditembus, ia berubah menjadi resistance (SBR, Support Become Resistance). Ketika resistance ditembus, ia berubah menjadi support (RBS, Resistance Become Support). Ini disebut role reversal atau polaritas."
+    },
+    {
+     "type": "p",
+     "text": "Role reversal (polaritas): level yang berhasil ditembus berganti peran saat di-retest."
+    },
+    {
+     "type": "p",
+     "text": "CONTOH: KASUS: RESISTANCE 2650 YANG DITEMBUS (XAUUSD, EQUITY $1,000)"
+    },
+    {
+     "type": "p",
+     "text": "Resistance 2650 ditolak 3 kali (zona 2648.50 - 2651.50). Lalu candle H4 close di 2654: resistance ditembus. Harga kembali ke 2651 dan muncul pin bar bullish. Ini RBS: zona 2650 kini menjadi support. Entry BUY 2651.00, SL 2647.50 di bawah zona (3.5 point = 35 pips). TP 2660.00 = 90 pips, RRR 1 : 2.6. Lot = $10 ÷ (35 × $10) = 0.028, dibulatkan ke bawah menjadi 0.02; risiko 35 × $0.20 = $7."
+    },
+    {
+     "type": "p",
+     "text": "Cara menandai S/R di chart Mulai dari timeframe besar Buka Daily atau H4, cari swing high dan swing low yang jelas."
+    },
+    {
+     "type": "p",
+     "text": "Tarik garis horizontal Pakai warna berbeda: hijau/biru untuk support, merah untuk resistance. Tandai di area body candle, bukan ujung wick."
+    },
+    {
+     "type": "p",
+     "text": "Verifikasi dengan touch Pastikan minimal 2 touch. Hapus level yang tidak pernah di-retest."
+    },
+    {
+     "type": "p",
+     "text": "Ubah jadi zona Pakai rectangle tool. Zona lebih akurat daripada garis tipis."
+    },
+    {
+     "type": "p",
+     "text": "Supply dan Demand adalah evolusi S/R yang berfokus pada asal (origin) pergerakan. Caranya sama untuk keduanya:"
+    },
+    {
+     "type": "p",
+     "text": "Prioritaskan zona FRESH untuk entry. Zona yang sudah di-test 3x atau lebih kemungkinan besar akan ditembus."
+    },
+    {
+     "type": "bullet",
+     "text": "Resistance zone: batas bawah-atas, TF, jumlah touch, fresh/tested (3 zona terdekat dari atas). ☐ Support zone: batas bawah-atas, TF, jumlah touch, fresh/tested (3 zona terdekat dari bawah)."
+    },
+    {
+     "type": "bullet",
+     "text": "Confluence check: apakah S/R sejajar dengan Pivot, Round Number, Fibonacci?"
+    },
+    {
+     "type": "bullet",
+     "text": "Prioritas hari ini: tentukan satu Buy Zone dan satu Sell Zone. Cek Pemahaman"
+    },
+    {
+     "type": "p",
+     "text": "menumpuk di area itu, sehingga tekanan beli coprofit muncul di sana."
+    },
+    {
+     "type": "p",
+     "text": "3. Zona yang sudah di-test 4 kali dan zona fresh. Mana diprioritaskan?"
+    }
+   ],
+   "key_points": [
+    "S/R lahir dari psikologi massa: order menumpuk di area yang sama.",
+    "Kekuatan zona ditentukan oleh touch, timeframe, confluence, volume, dan kekuatan pantulan.",
+    "Support yang ditembus jadi resistance, dan sebaliknya (role reversal).",
+    "Prioritaskan zona fresh; zona yang sudah di-test 3x+ cenderung ditembus."
+   ],
+   "briefing": "Garis yang terlalu banyak membuat peta tak terbaca. Tiga sampai lima zona kunci sudah cukup untuk memimpin pasukan."
+  },
+  {
+   "code": "3.4",
+   "title": "Kunci Atas & Kunci Bawah: Filter Momentum",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Sesi Setiap pagi, sesi Asia diam-diam menggambar sebuah kotak di chart-mu. Tugasmu: tandai kotak itu, lalu tunggu London membukanya. Kunci Atas dan Kunci Bawah adalah teknik MPT untuk memfilter momentum berdasarkan sesi. Sesi Asia biasanya ranging, sesi London biasanya trending. Dengan memahami dinamika antar-sesi, kamu bisa menghindari false breakout dan masuk dengan konfirmasi lebih kuat."
+    },
+    {
+     "type": "p",
+     "text": "Overlap London + New York (19:00 - 22:00 WIB) adalah periode dengan volatilitas tertinggi. Jam sesi dapat bergeser mengikuti zona waktu dan jam broker, jadi sesuaikan dengan platform yang kamu pakai."
+    },
+    {
+     "type": "p",
+     "text": "Range Asia membentuk \"kotak\" yang biasanya ditembus saat sesi London dimulai."
+    },
+    {
+     "type": "p",
+     "text": "Asia adalah jam tenang saat pasar \"menggambar kotak\". London adalah jam pintu dibuka: harga sering keluar dari kotak dengan tenaga. Tugasmu bukan menebak ke mana, tetapi menunggu pintu benar-benar terbuka ANALOGI KOTAK DAN PINTU"
+    },
+    {
+     "type": "p",
+     "text": "Berita ekonomi Eropa dan UK dirilis; breakout dari range Asia sering terjadi"
+    },
+    {
+     "type": "p",
+     "text": "Identifikasi range Asia Waktu 04:00 - 14:00 WIB (boleh disesuaikan 05:00 - 13:00 sebagai buffer)."
+    },
+    {
+     "type": "p",
+     "text": "Tandai High dan Low Kunci Atas = high tertinggi sesi Asia. Kunci Bawah = low terendah sesi Asia."
+    },
+    {
+     "type": "p",
+     "text": "Tunggu sesi London London mulai sekitar 14:00 WIB. Jangan bertindak sebelum itu."
+    },
+    {
+     "type": "p",
+     "text": "Perhatikan breakout Break di atas Kunci Atas = bias BULLISH. Break di bawah Kunci Bawah = bias BEARISH."
+    },
+    {
+     "type": "p",
+     "text": "Kunci Atas dan Kunci Bawah dari range Asia, lalu breakout bullish di awal sesi London searah trend H4."
+    },
+    {
+     "type": "p",
+     "text": "1. Harga break dan CLOSE di atas Kunci Atas. 2. Body candle solid (bukan wick panjang). 3. Di jam awal London (14:00 - 16:00 WIB). 4. Searah trend"
+    },
+    {
+     "type": "p",
+     "text": "1. Harga break dan CLOSE di bawah Kunci Bawah. 2. Body candle solid. 3. Di jam awal London. 4. Searah trend H4."
+    },
+    {
+     "type": "p",
+     "text": "Setelah candle breakout close, atau tunggu retest ke Kunci Atas (kini jadi support)."
+    },
+    {
+     "type": "p",
+     "text": "Setelah candle breakdown close, atau tunggu retest ke Kunci Bawah (kini jadi resistance)."
+    },
+    {
+     "type": "p",
+     "text": "Di bawah Kunci Bawah, atau di bawah low candle breakout + buffer."
+    },
+    {
+     "type": "p",
+     "text": "Di atas Kunci Atas, atau di atas high candle breakdown + buffer."
+    },
+    {
+     "type": "p",
+     "text": "Strategi 2: Rejection di Kunci Kalau harga gagal menembus dan justru ditolak, itu juga peluang. BUY (rejection di Kunci Bawah)"
+    },
+    {
+     "type": "p",
+     "text": "1. Harga turun mendekati Kunci Bawah di sesi London. 2. Muncul rejection candle (pin bar atau engulfing bullish). 3. Kunci Bawah bertepatan dengan support H4/Daily. 4. Trend H4 bullish."
+    },
+    {
+     "type": "p",
+     "text": "1. Harga naik mendekati Kunci Atas di sesi London. 2. Muncul rejection candle (pin bar atau engulfing bearish). 3. Kunci Atas bertepatan dengan resistance H4/Daily. 4. Trend H4 bearish."
+    },
+    {
+     "type": "p",
+     "text": "Candle breakout besar dengan momentum Candle breakout kecil, ragu-ragu"
+    },
+    {
+     "type": "p",
+     "text": "WAIT atau INVALID VALID ✓ (probabilitas tinggi) CAUTION (probabilitas lebih rendah) WAIT, jangan entry Proceed"
+    },
+    {
+     "type": "p",
+     "text": "Contoh setup (hipotetis) XAUUSD, sesi Asia: High (Kunci Atas) 2665.00, Low (Kunci Bawah) 2650.00. Range = 15 point = 150 pips. Trend H4 bullish (HH + HL). Pukul 14:30 WIB harga break di atas 2665.00 dengan candle bodi penuh, tanpa news dalam 1 jam. Parameter"
+    },
+    {
+     "type": "p",
+     "text": "2656.00 di bawah low candle breakout (100 pips; angka asumsi)"
+    },
+    {
+     "type": "p",
+     "text": "Setup awal tidak memenuhi RRR minimal 1:2. Lot-nya pun bermasalah: risiko $10 ÷ (180 pips × $10) = sekitar 0.0056 lot, di bawah minimum 0.01. Jangan dipaksa. Pilihan: entry di retest (harga lebih baik), SL lebih ketat di bawah low candle breakout, atau SKIP. Dengan SL 100 pips, risiko $10 menghasilkan lot 0.01 (100 × $0.10 = $10)."
+    },
+    {
+     "type": "p",
+     "text": "Kunci Atas 2658, Kunci Bawah 2645, tetapi trend H4 bearish. Pukul 10:00 WIB wick menembus 2658 lalu kembali masuk: false breakout sesi Asia."
+    },
+    {
+     "type": "p",
+     "text": "Pukul 15:00 candle close di atas 2658, tetapi melawan H4 dan ada news high impact pukul 15:30. Filter trend gagal dan news dalam 30 menit: WAIT."
+    },
+    {
+     "type": "p",
+     "text": "Harga kembali ke dalam kotak sore harinya. Tidak entry berarti tidak ada loss. Itu hasil yang sah."
+    },
+    {
+     "type": "p",
+     "text": "Jika H4 bullish kuat, breakdown itu mungkin false atau hanya pullback."
+    },
+    {
+     "type": "p",
+     "text": "Breakout di sesi Asia sering palsu. Tunggu konfirmasi London."
+    },
+    {
+     "type": "bullet",
+     "text": "Tanggal dan pair dicatat. Kunci Atas, Kunci Bawah, dan ukuran range (pips) dihitung. ☐ Bias trend H4: bullish, bearish, atau sideways."
+    },
+    {
+     "type": "bullet",
+     "text": "Skenario A: break dan close di atas Kunci Atas, lalu BUY (breakout/retest) dengan SL dan TP tertulis. ☐ Skenario B: break dan close di bawah Kunci Bawah, lalu SELL dengan SL dan TP tertulis. ☐ Skenario C: rejection di kunci dengan konfirmasi, lalu entry sesuai arah trend H4. ☐ News check: ada news high impact hari ini? Jam berapa? Cek Pemahaman"
+    },
+    {
+     "type": "p",
+     "text": "2. Candle H1 hanya wick menembus Kunci Atas, body close di dalam. Valid?"
+    },
+    {
+     "type": "p",
+     "text": "Tidak. Hanya wick yang menembus berarti INVALID; tunggu close di luar."
+    },
+    {
+     "type": "p",
+     "text": "Itu masih sesi Asia yang ranging, sering false breakout. Tunggu London (14:00 WIB ke atas)."
+    }
+   ],
+   "key_points": [
+    "Kunci Atas = high Asia, Kunci Bawah = low Asia. Tandai sebelum London.",
+    "Entry hanya setelah CLOSE di luar kunci, searah trend H4, di awal London (14:00 - 16:00 WIB).",
+    "Empat filter: body vs wick, momentum, trend H4, news.",
+    "Hitung RRR dan lot sebelum entry. Jika RRR di bawah 1:2, perbaiki atau skip."
+   ],
+   "briefing": "Sesi Asia memberi kita peta, sesi London memberi kita arah. Tandai kotaknya, tunggu close-nya, dan jangan mengejar candle yang sudah lari."
+  },
+  {
+   "code": "3.5",
+   "title": "Analisis Multi-Timeframe",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Melihat satu timeframe saja seperti melihat pohon tanpa hutan. Kamu mungkin menemukan setup indah di M15, padahal H4 sedang berjalan ke arah sebaliknya."
+    },
+    {
+     "type": "p",
+     "text": "Multi-Timeframe Analysis (MTA) adalah menganalisis market dari beberapa ketinggian, seperti melihat peta dari udara: makin tinggi, makin luas; makin rendah, makin detail. NAVIGASI: arah utama"
+    },
+    {
+     "type": "p",
+     "text": "Alur MTA: H4 menentukan arah, H1 mencari area, M15 memberi timing entry. Ilustrasi, bukan data pasar."
+    },
+    {
+     "type": "p",
+     "text": "CONTOH: KASUS: MTA XAUUSD DUA HARI (ANGKA HIPOTETIS, EQUITY $1,000)"
+    },
+    {
+     "type": "p",
+     "text": "Hari 1. H4 uptrend (HH + HL). H1 turun ke zona support H1 2625 - 2630. M15 membentuk pin bar bullish, close 2631. Tiga TF mendukung BUY."
+    },
+    {
+     "type": "p",
+     "text": "Entry 2631, SL 2623 (80 pips), TP 2655 (240 pips) = RRR 1 : 3. Lot = $10 ÷ (80 × $10) = 0.0125, jadi 0.01 (risiko $8)."
+    },
+    {
+     "type": "p",
+     "text": "Hari 2. H4 uptrend, H1 masih turun, M15 muncul pin bar bullish. Hanya M15 yang bullish: H1 belum selesai pullback. WAIT sampai H1 berbalik."
+    },
+    {
+     "type": "p",
+     "text": "Menentukan ARAH trend utama (primary bias), mengidentifikasi struktur HH/HL atau LH/LL, menentukan S/R MAJOR."
+    },
+    {
+     "type": "p",
+     "text": "Konfirmasi momentum searah H4, mengidentifikasi area entry (pullback zone), dan S/R MINOR."
+    },
+    {
+     "type": "p",
+     "text": "Timing entry presisi, konfirmasi price action (pola candle), serta penentuan SL dan TP."
+    },
+    {
+     "type": "p",
+     "text": "Entry hanya jika MINIMAL 2 dari 3 TF searah IDEAL: H4 + H1 + M15 semuanya searah"
+    },
+    {
+     "type": "p",
+     "text": "Dua yang searah harus mencakup H4, karena H4 adalah kompasnya."
+    },
+    {
+     "type": "p",
+     "text": "H1 adalah pullback. Tunggu H1 berbalik M15 mulai berbalik. Monitor H1"
+    },
+    {
+     "type": "p",
+     "text": "Analisis H4 (5 menit) Struktur apa? Di mana swing high dan swing low terakhir? Di mana S/R major? Bias utama: BUY, SELL, atau WAIT? Jika H4 sideways, pertimbangkan tidak trading atau gunakan strategi range. Analisis H1 (5 menit) Searah dengan H4? Jika H4 uptrend, apakah H1 sedang pullback (area BUY)? Di mana S/R minor? Sudah di area entry? Jika belum, tunggu dan pasang alert."
+    },
+    {
+     "type": "p",
+     "text": "Analisis M15 (saat harga di area) Ada konfirmasi price action (pin bar, engulfing)? Ada BOS atau CHoCH pendukung? Di mana SL logis dan TP berdasarkan level H1/H4? Apakah RRR minimal 1:2? Ada konfirmasi = ENTRY. Tidak ada = WAIT atau SKIP."
+    },
+    {
+     "type": "p",
+     "text": "Fase (trending, pullback, ranging), S/R minor, posisi terhadap H4"
+    },
+    {
+     "type": "p",
+     "text": "Harga saat ini, area entry, konfirmasi (pin bar, engulfing, BOS, CHoCH)"
+    },
+    {
+     "type": "p",
+     "text": "3/3 = confidence tinggi; 2/3 = sedang; 1/3 atau kurang = NO ENTRY"
+    },
+    {
+     "type": "p",
+     "text": "Entry, SL (pips), TP1-TP3 (pips), RRR 1 : __, lot dari kalkulasi RPT"
+    },
+    {
+     "type": "p",
+     "text": "H4 clear trend, H1 di area entry, M15 belum konfirmasi H4 sideways H4 clear trend, H1 belum di area entry"
+    },
+    {
+     "type": "p",
+     "text": "ENTRY ✓ WAIT, pasang alert WAIT, monitor M15 WAIT atau skip pair ini WAIT, tunggu alignment NO TRADE, cari pair lain"
+    },
+    {
+     "type": "p",
+     "text": "Terlalu banyak informasi bikin bingung. Cukup 3 TF: H4, H1, M15."
+    },
+    {
+     "type": "p",
+     "text": "Terlalu banyak TF memicu bingung dan analysis paralysis. Cukup H4, H1, M15."
+    }
+   ],
+   "key_points": [
+    "H4 = navigasi (arah), H1 = konfirmasi (area), M15 = eksekusi (timing).",
+    "Entry hanya jika minimal 2 dari 3 TF searah, dan H4 termasuk di dalamnya.",
+    "Pakai hanya 3 timeframe. Jika konflik, tidak ada trade.",
+    "Tidak ada konfirmasi di M15 berarti WAIT atau SKIP."
+   ],
+   "briefing": "Lihat hutan sebelum melihat pohon. H4 dulu, baru M15. Dan kalau petamu saling bertentangan, mundur dulu. Medan perang tidak ke mana-mana."
+  }
+ ],
+ "m4": [
+  {
+   "code": "4.1",
+   "title": "SOP Pre-Market Ritual",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pilot dengan ribuan jam terbang tetap membaca checklist sebelum lepas landas. Bukan karena lupa cara terbang, tetapi karena satu langkah yang terlewat di ketinggian bisa fatal."
+    },
+    {
+     "type": "p",
+     "text": "Pre-Market Ritual adalah checklist lepas landasmu. Ia memastikan kamu masuk market dengan mental siap, analisis lengkap, dan risiko terkontrol."
+    },
+    {
+     "type": "p",
+     "text": "Menghapus keputusan impulsif Trader tanpa ritual membuka platform lalu mencari \"sesuatu yang bergerak\". Trader dengan ritual datang membawa daftar level dan skenario. Yang pertama bereaksi, yang kedua mengeksekusi."
+    },
+    {
+     "type": "p",
+     "text": "Membangun konsistensi Konsistensi hasil lahir dari konsistensi proses. Ritual yang sama tiap hari menjaga kualitas analisismu stabil, tidak naik-turun mengikuti mood. Menyaring emosi Kurang tidur, kesal, atau terburu-buru adalah hari berbahaya. Ritual membuatmu menyadarinya sebelum uang hilang."
+    },
+    {
+     "type": "p",
+     "text": "Jadwal Ritual: 40 Menit Sebelum London Contoh jadwal (WIB) untuk sesi London yang mulai sekitar 14:00. Jika kamu trading di sesi lain, geser jamnya, urutannya tidak boleh berubah. Tahap 3 memakai Kunci Atas dan Kunci Bawah dari Modul 3. Waktu (WIB)"
+    },
+    {
+     "type": "p",
+     "text": "Pakai Pre-Trade Ritual Modul 1 (sub-bab 1.2): tarik napas dalam 5 kali, baca ulang aturan wajib (RPT 1%, SL wajib, maksimal 3 trade per hari), ingatkan diri \"saya di sini untuk mengeksekusi plan, bukan untuk kaya hari ini\", lalu beri nilai emosi 1-10. Skor"
+    },
+    {
+     "type": "p",
+     "text": "Ada tekanan finansial yang membuatmu ingin cepat profit? Tidak trading."
+    },
+    {
+     "type": "p",
+     "text": "Tahap 2: Cek News dan Kalender Ekonomi News high impact bisa menggerakkan harga puluhan hingga ratusan pips dalam hitungan menit dan membuat analisis teknikal sementara tidak berlaku. Buka kalender, filter hanya high impact, catat jam rilis (USD hampir selalu relevan untuk XAUUSD), dan tandai zona terlarang: 30 menit sebelum sampai 30 menit sesudah rilis. Perhatikan juga pidato bank sentral dan data kunci (NFP, CPI, keputusan suku bunga)."
+    },
+    {
+     "type": "p",
+     "text": "Struktur: uptrend, downtrend, atau sideways. Tandai swing high/low dan zona S/R major. Putuskan BIAS: BUY / SELL / WAIT."
+    },
+    {
+     "type": "p",
+     "text": "Hitung Pivot klasik (P, R1, R2, S1, S2). Tandai Kunci Atas (high Asia) dan Kunci Bawah (low Asia). Cari confluence dengan S/R H4."
+    },
+    {
+     "type": "p",
+     "text": "H1: apakah sedang pullback ke area entry searah H4? Tandai calon lokasi Setup A atau B dan zona yang akan dipantau di M15."
+    },
+    {
+     "type": "p",
+     "text": "Ingat aturan alignment MPT: entry hanya jika minimal 2 dari 3 timeframe (H4, H1, M15) searah."
+    },
+    {
+     "type": "p",
+     "text": "Skenario mengubah analisis menjadi instruksi. Tulis minimal dua: skenario utama dan alternatif. FORMAT SKENARIO"
+    },
+    {
+     "type": "p",
+     "text": "MAKA [BUY/SELL] dengan SL di [level], TP di [level] JIKA TIDAK, saya tidak melakukan apa-apa."
+    },
+    {
+     "type": "p",
+     "text": "Skenario A: JIKA harga naik ke resistance 2650-2656 DAN muncul bearish pin bar di M15, MAKA SELL dengan SL di atas high pin bar + buffer, TP1 di Pivot, TP2 di S1."
+    },
+    {
+     "type": "p",
+     "text": "Skenario B (pembatalan): JIKA harga close di atas 2656 dengan body solid dan struktur H4 berubah, MAKA bias SELL batal, WAIT sampai ada struktur baru."
+    },
+    {
+     "type": "p",
+     "text": "Skenario tanpa kondisi pembatalan adalah harapan, bukan rencana. Selalu tulis: \"Kapan skenarioku salah?\""
+    },
+    {
+     "type": "p",
+     "text": "Sesuai tabel drawdown Modul 2 (Normal 0-5%, Warning 5-10%, Danger 10-15%, Critical 15-20%, Emergency di atas 20%)"
+    },
+    {
+     "type": "p",
+     "text": "Pasang alert di level kunci, tidak perlu menatap layar terus-menerus"
+    },
+    {
+     "type": "p",
+     "text": "Menatap chart berjam-jam adalah resep overtrading dan kelelahan mental. Pasang alert di level kunci, lakukan hal lain, dan kembali ke layar hanya ketika harga mendatangi level yang sudah kamu rencanakan."
+    },
+    {
+     "type": "p",
+     "text": "Template Daily Trading Plan Salin ke buku catatan atau spreadsheet dan isi setiap pagi, tanpa kecuali. Bagian"
+    },
+    {
+     "type": "bullet",
+     "text": "Skor emosi dicek dan minimal 6; tidak sedang ingin \"balas dendam\" ☐ Kalender dicek, zona terlarang dicatat"
+    },
+    {
+     "type": "bullet",
+     "text": "H4 dianalisis: struktur dan bias jelas; Pivot, Kunci Atas dan Bawah ditandai ☐ Minimal dua skenario IF-THEN ditulis, lengkap dengan pembatalan ☐ RPT dan batas trade harian ditetapkan; alert aktif ☐ Daily Trading Plan tertulis (bukan hanya di kepala)"
+    },
+    {
+     "type": "p",
+     "text": "Ingatan bisa dibengkokkan emosi saat harga bergerak. Tulisan tidak bisa berbohong."
+    },
+    {
+     "type": "p",
+     "text": "Terburu-buru adalah kondisi paling berbahaya. Tidak sempat ritual = tidak sempat trading."
+    },
+    {
+     "type": "p",
+     "text": "Plan hanya sah berubah jika kondisi pembatalan yang sudah kamu tulis benar-benar terjadi."
+    },
+    {
+     "type": "p",
+     "text": "CONTOH: SATU PAGI, SATU PLAN (KITA IKUTI TRADE INI SAMPAI 4.5)"
+    },
+    {
+     "type": "p",
+     "text": "Equity $1,000. Skor emosi 8, tidur cukup: TRADE, RPT 1% = $10. Kalender: tidak ada news high impact sampai malam. H4 downtrend, bias SELL. Resistance H4 2650-2656, R1 2652, Kunci Atas 2652.50, Pivot 2644, S1 2636. Skenario A (SELL di pin bar M15 di zona resistance), Skenario B (close di atas 2656 = bias batal). Alert dipasang di 2650. Setelah itu kamu pergi minum kopi."
+    },
+    {
+     "type": "p",
+     "text": "Koki profesional menyiapkan semua bahan (mise en place) sebelum restoran buka. Saat pesanan datang, ia tinggal memasak, bukan mencari garam. Ritual pagi adalah mise en place-mu."
+    },
+    {
+     "type": "p",
+     "text": "1. Skor emosimu 7, tetapi kemarin loss besar dan kamu ingin \"balas\". Boleh trading?"
+    },
+    {
+     "type": "p",
+     "text": "Tidak. Ingin membalas = tidak trading, apa pun skornya. Skor 6-7 saja berarti RPT 0.5%."
+    },
+    {
+     "type": "p",
+     "text": "Skenario punya kondisi pembatalan (\"kapan aku salah?\"). Harapan tidak."
+    },
+    {
+     "type": "p",
+     "text": "30 menit sebelum sampai 30 menit sesudah: 19:00 - 20:00 WIB."
+    },
+    {
+     "type": "p",
+     "text": "Latihan 4.1: (1) Jalankan ritual penuh 5 hari kerja berturut-turut tanpa membuka posisi, lalu catat apakah market bergerak sesuai skenariomu. (2) Buat plan untuk hari 1-2 hari lalu tanpa melihat kelanjutannya, lalu bandingkan. (3) Catat durasi tiap tahap; targetkan di bawah 45 menit."
+    },
+    {
+     "type": "p",
+     "text": "Trader amatir bertanya: apa yang akan dilakukan market hari ini? Trader"
+    },
+    {
+     "type": "p",
+     "text": "profesional bertanya: apa yang akan saya lakukan jika market melakukan ini atau itu? — Mindset Plan Trader"
+    }
+   ],
+   "key_points": [
+    "Tidak ada ritual = tidak ada trade; selesaikan sebelum London.",
+    "Lima tahap berurutan: mental, news, analisis, skenario, risk + alert (sekitar 40 menit).",
+    "Skor emosi 1-5 stop, 6-7 RPT 0.5%, 8-10 normal.",
+    "Skenario wajib punya pembatalan; Daily Trading Plan wajib tertulis."
+   ],
+   "briefing": "Ritual selesai, plan tertulis, alert menyala. Setelah itu kamu boleh berdiri dari layar. Pedang tidak perlu diayun terus-menerus."
+  },
+  {
+   "code": "4.2",
+   "title": "Setup A: Rejection",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Lemparkan bola ke tembok. Kamu tidak menebak di mana bola memantul: kamu menunggu bola menyentuh tembok, melihatnya memantul, baru bergerak. SETUP A"
+    },
+    {
+     "type": "p",
+     "text": "LEVEL KUNCI + REJECTION CANDLE + SEARAH TREND H4 Tidak ada ketiganya sekaligus = tidak ada entry."
+    },
+    {
+     "type": "p",
+     "text": "Level S/R, Pivot, dan Kunci adalah titik tempat banyak order menumpuk (Modul 3). Saat harga sampai di sana lalu ditolak, ada pihak kuat yang sedang bertahan. Candle penolakan, misalnya pin bar, adalah jejak pertarungan itu: harga sempat menembus, lalu ditarik kembali dengan keras."
+    },
+    {
+     "type": "p",
+     "text": "Konteks H4 punya bias jelas: uptrend cari BUY, downtrend cari SELL. Lokasi Harga masuk zona level kunci yang sudah ditandai saat ritual."
+    },
+    {
+     "type": "p",
+     "text": "Rejection Terbentuk candle penolakan di M15 (pin bar, engulfing)."
+    },
+    {
+     "type": "p",
+     "text": "Setup A (SELL): harga naik ke zona resistance, terbentuk pin bar, entry setelah close, SL di atas high + buffer. Ilustrasi, bukan data pasar. Komponen"
+    },
+    {
+     "type": "p",
+     "text": "Di atas high candle + buffer Level terdekat searah (P atau S1) / S1-S2"
+    },
+    {
+     "type": "p",
+     "text": "Buffer SL: beri jarak kecil di luar ujung wick agar tidak tersapu spread atau noise. Pada XAUUSD, buffer 1.00-2.00 point (10-20 pips) umum dipakai; sesuaikan dengan volatilitas dan spread brokermu."
+    },
+    {
+     "type": "p",
+     "text": "Skor Kualitas Setup A (7 poin) Beri 1 poin untuk setiap kriteria yang terpenuhi, sebelum entry."
+    },
+    {
+     "type": "p",
+     "text": "Kriteria 1 (searah H4) dan 7 (RRR ke TP2 minimal 1:2) bersifat WAJIB. Total poin cukup pun, jika salah satunya gagal, setup tetap dibatalkan."
+    },
+    {
+     "type": "p",
+     "text": "Hasil ritual pagi: H4 downtrend (bias SELL); zona resistance H4 2650.00-2655.00; Pivot P 2644.00, R1 2652.00, S1 2636.00, S2 2628.00; Kunci Atas 2652.50. Zona H4, R1, dan Kunci Atas bertumpuk di area yang sama (confluence). Pukul 15:10 WIB harga naik ke 2654.50 lalu ditolak keras; M15 membentuk bearish pin bar (high 2654.50, close 2651.00), tanpa news dalam 1 jam. Komponen"
+    },
+    {
+     "type": "p",
+     "text": "Risiko 1% = $10. SL 50 pips. Lot = $10 ÷ (50 × $10) = 0.02 lot. Verifikasi: 50 pips × $0.20 (nilai per pip 0.02 lot) = $10. Jika grade B (RPT 0.5% = $5): lot = $5 ÷ (50 × $10) = 0.01 lot (50 × $0.10 = $5). Kriteria"
+    },
+    {
+     "type": "p",
+     "text": "Catatan: contoh ini untuk memahami logika. Pasar nyata tidak serapi ini, dan setup grade A pun bisa berakhir loss. Itulah alasan RPT 1% dan SL wajib ada."
+    },
+    {
+     "type": "p",
+     "text": "Level tidak pernah teruji, atau sudah disentuh berkali-kali (melemah)"
+    },
+    {
+     "type": "p",
+     "text": "RRR ke TP terdekat kurang dari 1:2 tanpa ruang yang masuk akal"
+    },
+    {
+     "type": "p",
+     "text": "1. H4 downtrend, muncul bullish pin bar sangat cantik di support. Entry BUY?"
+    },
+    {
+     "type": "p",
+     "text": "Tidak. Kriteria 1 (searah H4) wajib. Pola tanpa konteks adalah noise."
+    },
+    {
+     "type": "p",
+     "text": "ototalnya. Risiko $15. Lot = $15 ÷ (30 × $10) = 0.05. Verifikasi: 30 × 3. Equity $1,500, RPT 1%, SL 30 pips. Berapa lot? $0.50 = $15. 2. Total skor 6, tetapi RRR ke TP2 hanya 1:1.5. Keputusan?"
+    },
+    {
+     "type": "p",
+     "text": "Latihan 4.2: (1) Cari 10 Setup A di chart historis (5 BUY, 5 SELL): gambar level, candle rejection, entry, SL, TP1, TP2. (2) Beri skor 0-7; apakah grade A hasilnya lebih baik dari grade C? (3) Forward test demo 2 minggu hanya grade A dan B; catat pair, jam, grade, entry, SL, TP, hasil, dan emosi."
+    }
+   ],
+   "key_points": [
+    "Setup A = level kunci + rejection candle + searah H4.",
+    "Entry hanya setelah candle rejection CLOSE; SL di luar wick + buffer.",
+    "Grade A (6-7) RPT 1%, grade B (5) RPT 0.5%, grade C skip; kriteria 1 dan 7 wajib.",
+    "Lot dihitung dari jarak SL, bukan dari perasaan."
+   ],
+   "briefing": "Melewatkan sepuluh setup biasa jauh lebih murah daripada mengambil satu setup buruk. Sabar itu strategi."
+  },
+  {
+   "code": "4.3",
+   "title": "Setup B: Breakout + Retest",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Breakout itu menggoda sekaligus berbahaya: harga tampak menembus, kamu masuk, lalu harga berbalik menyapu SL. Setup B menjinakkannya dengan filter dan satu kata kunci: retest. SETUP B"
+    },
+    {
+     "type": "p",
+     "text": "BREAKOUT VALID + RETEST + KONFIRMASI + SEARAH H4 Breakout tanpa filter = judi."
+    },
+    {
+     "type": "p",
+     "text": "Di Setup A kamu bertaruh level akan bertahan. Di Setup B kamu bertaruh level akan jebol dan harga melanjutkan perjalanan. Pendekatan"
+    },
+    {
+     "type": "p",
+     "text": "Prioritaskan B2. B1 hanya untuk trader berpengalaman, dan hanya jika seluruh filter terpenuhi sangat kuat."
+    },
+    {
+     "type": "p",
+     "text": "MINIMAL 5 DARI 6 FILTER TERPENUHI Filter 1 (body vs wick) dan 3 (trend H4) wajib."
+    },
+    {
+     "type": "p",
+     "text": "Tepat di depan harga ada level S/R besar yang belum ditembus"
+    },
+    {
+     "type": "p",
+     "text": "Jika dua ciri atau lebih muncul, anggap breakout sebagai jebakan sampai terbukti sebaliknya."
+    },
+    {
+     "type": "p",
+     "text": "Level Kunci Atas/Bawah, Pivot, atau zona S/R yang sudah ditandai."
+    },
+    {
+     "type": "p",
+     "text": "Retest Harga kembali menguji level: resistance berubah jadi support (atau sebaliknya)."
+    },
+    {
+     "type": "p",
+     "text": "Trigger Candle konfirmasi di area retest (pin bar, engulfing)."
+    },
+    {
+     "type": "p",
+     "text": "2 Retest + pin bar Range Asia (120 pips) 1 Breakout (body solid)"
+    },
+    {
+     "type": "p",
+     "text": "Setup B (BUY): breakout, harga kembali menguji Kunci Atas (kini jadi support), entry setelah pin bar close. Ilustrasi, bukan data pasar."
+    },
+    {
+     "type": "p",
+     "text": "Pagi hari: H4 uptrend (bias BUY). Range Asia: Kunci Atas 2642.00, Kunci Bawah 2630.00 (12 point = 120 pips). Pivot P 2640.00, R1 2650.00, R2 2658.00. Tidak ada news high impact sampai 19:30 WIB."
+    },
+    {
+     "type": "p",
+     "text": "Candle M15 close di 2644.50, body besar, menembus Kunci Atas 2642.00. Kamu tidak mengejar."
+    },
+    {
+     "type": "p",
+     "text": "Menunggu retest sesuai SOP. Harga turun ke 2641.50 (menguji Kunci Atas yang kini jadi support), terbentuk bullish pin bar"
+    },
+    {
+     "type": "p",
+     "text": "Risiko 1% = $10. SL 33 pips. Lot = $10 ÷ (33 × $10) = 0.0303, dibulatkan KE BAWAH = 0.03 lot. Verifikasi: 33 pips × $0.30 = $9.90, di bawah $10."
+    },
+    {
+     "type": "bullet",
+     "text": "$9.90 (sekitar -1R)"
+    },
+    {
+     "type": "p",
+     "text": "Lot 0.03 tidak bisa dibagi 50%, jadi contoh ini memakai satu TP. Lihat catatan lot di 4.5. RETEST = RISIKO LEBIH KECIL"
+    },
+    {
+     "type": "p",
+     "text": "Entry langsung di 2644.50 dengan SL di bawah Kunci Bawah 2630.00 berarti SL 145 pips. Lot = $10 ÷ (145 × $10) = 0.0069, di bawah minimum 0.01. Dengan 0.01 lot, risikonya 145 × $0.10 = $14.50 (1.45%), melebihi RPT. Entry di retest memangkas SL dari 145 jadi 33 pips: lot yang diizinkan lebih besar untuk risiko yang sama."
+    },
+    {
+     "type": "p",
+     "text": "Kadang harga menembus lalu langsung berlari. Itu wajar. Untuk pendekatan B2, aturannya tegas: tidak ada retest, tidak ada entry. Market selalu menyediakan setup baru; mengejar harga yang sudah lari hanya merusak RRR."
+    },
+    {
+     "type": "p",
+     "text": "Breakout melawan trend H4, atau hanya wick (body kembali ke dalam)"
+    },
+    {
+     "type": "p",
+     "text": "Breakout melawan trend kuat sering hanya pullback sementara."
+    },
+    {
+     "type": "p",
+     "text": "Kamu membeli di harga termahal dengan SL jauh. Greed dan FOMO adalah musuh (Modul 1)."
+    },
+    {
+     "type": "p",
+     "text": "Keduanya saling melengkapi. Satu level bisa menghasilkan keduanya: ditolak berarti Setup A, jebol lalu retest berarti Setup B. Skenario IF-THEN pagimu idealnya mencakup keduanya. ANALOGI MENYEBERANGI SUNGAI"
+    },
+    {
+     "type": "p",
+     "text": "Sebelum menaruh seluruh berat badan, kamu menginjak batu pijakan dulu. Breakout adalah kamu melihat batunya; retest adalah menguji batu itu kokoh atau tidak. Batu yang goyah (false breakout) lebih murah ketahuan sebelum kamu melangkah penuh. Cek Pemahaman"
+    },
+    {
+     "type": "p",
+     "text": "1. Candle M15 menembus resistance dengan wick panjang, tetapi close kembali di bawah level. Valid?"
+    },
+    {
+     "type": "p",
+     "text": "Tidak. Filter 1 (body di luar level) wajib. Itu ciri false breakout."
+    },
+    {
+     "type": "p",
+     "text": "2. Harga tembus lalu lari 80 pips tanpa retest. Apa yang kamu lakukan?"
+    },
+    {
+     "type": "p",
+     "text": "Tidak entry (B2). Tidak ada retest = tidak ada entry. Tunggu setup berikutnya."
+    },
+    {
+     "type": "p",
+     "text": "SL hanya di bawah low retest (33 pips), bukan jauh di bawah range (145 pips). Risiko $10 sama, jarak SL pendek = lot boleh lebih besar."
+    },
+    {
+     "type": "p",
+     "text": "Latihan 4.3: (1) Dari 10 hari terakhir, tandai Kunci Atas/Bawah, catat apakah ada breakout London, apakah valid (6 filter), dan apakah ada retest. (2) Klasifikasikan valid vs false; filter mana yang paling sering membedakan? (3) Untuk tiap breakout valid, bandingkan RRR dan jarak SL entry langsung (B1) dengan entry di retest (B2). POIN KUNCI"
+    }
+   ],
+   "key_points": [
+    "Dua ciri false breakout atau lebih = anggap jebakan.",
+    "Tidak ada retest = tidak ada entry. Retest juga memperpendek SL.",
+    "Prioritaskan B2: breakout valid, tunggu retest, entry setelah konfirmasi.",
+    "Minimal 5 dari 6 filter; body vs wick dan trend H4 wajib."
+   ],
+   "briefing": "Breakout memberi tahu ke mana harga ingin pergi. Retest memberi tahu apakah ia sungguh-sungguh. Tunggu jawabannya."
+  },
+  {
+   "code": "4.4",
+   "title": "Trigger Konfirmasi: Membaca Price Action",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Level sudah ditandai, bias jelas. Satu pertanyaan tersisa sebelum menekan tombol: KAPAN tepatnya masuk? Jawabannya ada pada trigger. Candlestick adalah catatan pertarungan pembeli dan penjual dalam satu periode. Dari bentuknya kita membaca siapa yang menang. Trigger adalah sinyal price action bahwa pihak yang kamu dukung benar-benar mengambil kendali di level itu."
+    },
+    {
+     "type": "p",
+     "text": "Pola tanpa konteks = noise Trigger hanya mengonfirmasi bahwa skenario yang sudah kamu tulis sedang terjadi."
+    },
+    {
+     "type": "p",
+     "text": "Hierarki keputusan entry. Trigger di urutan terakhir: pola secantik apa pun di tempat salah diabaikan."
+    },
+    {
+     "type": "p",
+     "text": "WICK: ujung High/Low = penolakan harga CLOSE: informasi terpenting"
+    },
+    {
+     "type": "p",
+     "text": "Galeri pola trigger MPT. Bentuk sama di tempat yang salah tetap diabaikan."
+    },
+    {
+     "type": "p",
+     "text": "Wick sangat panjang (minimal 2x body), body kecil di sepertiga ujung. Bullish: wick bawah; bearish: wick atas. Valid di support/S1/Kunci Bawah atau resistance/R1/Kunci Atas."
+    },
+    {
+     "type": "p",
+     "text": "Body candle 2 menelan seluruh body candle 1 (yang dibandingkan BODY, bukan wick). Valid di support/demand (bullish) atau resistance/supply (bearish)."
+    },
+    {
+     "type": "p",
+     "text": "Entry setelah candle 2 close. SL di luar low/high pola + buffer."
+    },
+    {
+     "type": "p",
+     "text": "Seluruh range candle berada di dalam candle sebelumnya (mother bar): konsolidasi sesaat. Paling efektif dekat level kunci atau setelah gerak impulsif."
+    },
+    {
+     "type": "p",
+     "text": "BUY: close di atas high mother bar (bias bullish). SELL: close di bawah low mother bar. SL di sisi berlawanan mother bar, atau tengah range jika terlalu lebar."
+    },
+    {
+     "type": "p",
+     "text": "Body sangat besar, wick nyaris tidak ada: satu pihak mendominasi. Candle breakout ideal untuk Setup B."
+    },
+    {
+     "type": "p",
+     "text": "Konfirmasi breakout, BUKAN alasan entry di puncak. Tunggu retest."
+    },
+    {
+     "type": "p",
+     "text": "Open dan Close hampir sama: keraguan. Di level kunci, tanda momentum melemah."
+    },
+    {
+     "type": "p",
+     "text": "Konteks H4 adalah jalan yang benar, lokasi adalah t ppersimpangan yang benar, trigger adalah lampu hijau. Lampu hijau di tengah jalan tol tidak menyuruhmu berbelok. Lampu hijau tanpa persimpangan = pola tanpa lokasi. ANALOGI LAMPU LALU LINTAS"
+    },
+    {
+     "type": "p",
+     "text": "Apakah pola terbentuk di level kunci yang sudah kutandai? Apakah pola searah dengan bias H4?"
+    },
+    {
+     "type": "p",
+     "text": "Apakah bentuknya jelas (wick 2x body, body menelan, dan seterusnya)?"
+    },
+    {
+     "type": "p",
+     "text": "Apakah SL logis (di luar pola) dan RRR minimal 1:2? CONTOH: PIN BAR DARI TRADE 4.2 DIUJI LIMA PERTANYAAN"
+    },
+    {
+     "type": "p",
+     "text": "Candle M15: open 2652.00, high 2654.50, low 2650.50, close 2651.00. Body 1.00, wick atas 2.50 = 2.5 × body. 1 Di zona resistance yang ditandai? Ya. 2 Searah H4 downtrend? Ya. 3 Sudah close? Ya. 4 Wick lebih dari 2× body? Ya (2.5×). 5 SL 2656.00 di luar wick dan RRR TP2 1:3? Ya. Lima ya = entry SELL 2651.00."
+    },
+    {
+     "type": "p",
+     "text": "Saat jarimu sudah menunjuk tombol BUY/SELL, hitung mundur 10 detik dan ulangi lima pertanyaan di atas. Jika ragu, itu bukan pola. Kesalahan umum"
+    },
+    {
+     "type": "p",
+     "text": "Candle masih berjalan dan bisa berubah total di detik terakhir."
+    },
+    {
+     "type": "p",
+     "text": "Setelah lama menunggu, otak \"melihat\" pola yang tidak ada: efek Hope dan FOMO."
+    },
+    {
+     "type": "p",
+     "text": "1. Doji muncul di resistance setelah harga naik panjang. Entry SELL?"
+    },
+    {
+     "type": "p",
+     "text": "Belum. Doji hanya peringatan (keraguan). Tunggu candle berikutnya yang jelas."
+    },
+    {
+     "type": "p",
+     "text": "Pola yang sama berarti beda di tempat berbeda. Konteks H4 dan lokasi dulu; pola di tempat salah = noise."
+    },
+    {
+     "type": "p",
+     "text": "Engulfing: BODY candle 2 menelan seluruh body candle 1 dan terjadi di level yang tepat. Yang dibandingkan body, bukan wick."
+    },
+    {
+     "type": "p",
+     "text": "Latihan 4.4: (1) Kumpulkan 5 contoh tiap pola (pin bar, engulfing, inside bar) di chart historis; screenshot dan catat valid atau tidak, dan mengapa. (2) Cari 5 pin bar yang TIDAK di level kunci; apa yang terjadi setelahnya? (3) Tanpa catatan, sebutkan 5 pertanyaan kualitas trigger dan jelaskan mengapa trigger ada di prioritas ketiga. POIN KUNCI"
+    }
+   ],
+   "key_points": [
+    "Urutan prioritas: konteks H4, lokasi level, baru trigger.",
+    "Pin bar, engulfing, inside bar adalah trigger; marubozu mengonfirmasi breakout; doji hanya peringatan.",
+    "Selalu tunggu CLOSE; standar trigger di M15.",
+    "Lima pertanyaan kualitas + aturan 10 detik sebelum klik."
+   ],
+   "briefing": "Candle tidak berbohong, tetapi ia hanya berbicara jelas di tempat yang tepat. Tentukan tempatnya dulu, baru dengarkan."
+  },
+  {
+   "code": "4.5",
+   "title": "Trade Management: BEP dan Partial TP",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Entry hanyalah separuh eksekusi. Separuh lainnya terjadi setelah posisi terbuka, saat takut kehilangan profit, serakah, dan berharap bekerja paling keras. Trade Management adalah aturan yang ditetapkan sebelumnya untuk melindungi modal, mengamankan sebagian profit, dan tetap memberi ruang trade berkembang. ATURAN EMAS MPT"
+    },
+    {
+     "type": "p",
+     "text": "Manajemen ditentukan SEBELUM entry, bukan saat posisi berjalan"
+    },
+    {
+     "type": "p",
+     "text": "SL TIDAK PERNAH digeser menjauh dari entry (melonggarkan risiko)"
+    },
+    {
+     "type": "p",
+     "text": "Tidak menambah posisi untuk \"menyelamatkan\" posisi yang loss (averaging down)"
+    },
+    {
+     "type": "p",
+     "text": "Tidak menutup posisi lebih awal hanya karena takut, tanpa alasan di plan"
+    },
+    {
+     "type": "p",
+     "text": "Setiap perubahan posisi mengikuti tabel manajemen di Daily Trading Plan"
+    },
+    {
+     "type": "p",
+     "text": "BEP berarti menggeser SL ke harga entry (atau sedikit melewatinya) sehingga jika harga berbalik, posisi tertutup tanpa rugi, selain biaya kecil seperti spread dan komisi. Trade yang tadinya berisiko 1% menjadi berisiko 0%."
+    },
+    {
+     "type": "p",
+     "text": "Setelah M15/H1 membentuk Higher Low (BUY) atau Lower High (SELL) yang jelas"
+    },
+    {
+     "type": "p",
+     "text": "Menggeser SL ke BEP di +0.2R atau +0.3R membuat trade tersapu pullback normal, lalu harga lanjut sesuai analisismu tanpa kamu. Pakai patokan +1R atau TP1."
+    },
+    {
+     "type": "p",
+     "text": "Letakkan SL sedikit melewati entry (di atas untuk SELL, di bawah untuk BUY) untuk menutup spread dan komisi."
+    },
+    {
+     "type": "p",
+     "text": "Jangan geser SL berulang tiap beberapa pips: itu tanda cemas."
+    },
+    {
+     "type": "p",
+     "text": "Partial Take Profit Tutup sebagian posisi di TP1, biarkan sisanya berjalan ke TP2. Kamu mengunci profit nyata sambil tetap memberi peluang pada trade yang berkembang besar. Tahap"
+    },
+    {
+     "type": "p",
+     "text": "Alur manajemen: (1) entry 0.02 lot, (2) TP1 tutup 0.01 lot lalu SL ke BEP, (3) TP2 tutup sisa 0.01 lot."
+    },
+    {
+     "type": "p",
+     "text": "Entry 2651.00, SL 2656.00 (50 pips), equity $1,000, RPT 1% = $10 (1R), lot 0.02 (0.02 lot = $0.20 per pip). Tahap"
+    },
+    {
+     "type": "p",
+     "text": "Partial 50% butuh minimal 0.02 lot (0.01 + 0.01). Dengan lot 0.01 atau lot ganjil seperti 0.03, pembagian tidak pas 50%. Pada lot 0.01, pilih satu TP (TP2) dengan BEP di +1R, atau tunggu equity cukup. Jangan memaksa lot lebih besar demi partial."
+    },
+    {
+     "type": "p",
+     "text": "Skor emosi 8, bias SELL, skenario A dan B tertulis, RPT $10, alert 2650."
+    },
+    {
+     "type": "p",
+     "text": "Pin bar M15 di zona resistance, lima pertanyaan lolos, grade A (7/7)."
+    },
+    {
+     "type": "p",
+     "text": "SELL 0.02 lot di 2651.00, SL 2656.00, TP1 2644.00, TP2 2636.00 (risiko $10)."
+    },
+    {
+     "type": "p",
+     "text": "Catat pair, setup, grade A, entry, SL, TP, hasil, emosi, dan: apakah plan dipatuhi?"
+    },
+    {
+     "type": "p",
+     "text": "Partial TP seperti memanen sebagian hasil kebun hari ini, sementara sisanya dibiarkan tumbuh. BEP adalah pagar yang memastikan sisa kebun tidak bisa merugikanmu lagi. Kamu tidak harus memilih antara serakah dan takut."
+    },
+    {
+     "type": "p",
+     "text": "Simulasi: Mengapa Partial + BEP Layak t Dipertimbangkan Simulasi ilustratif 100 trade, risiko $10 per trade (1R), TP1 di 1R, TP2 di 3R. Anggap 35 trade kena SL sebelum TP1; 65 mencapai TP1; dari 65 itu, 30 lanjut ke TP2 dan 35 kembali ke BEP. Ini ilustrasi, bukan jaminan hasil."
+    },
+    {
+     "type": "bullet",
+     "text": "35 × $10 + 65 × $5 + 30 × $15 + 35 × $0 = -350 + 325 + 450"
+    },
+    {
+     "type": "p",
+     "text": "Partial + BEP tidak selalu menang di setiap kondisi pasar, tetapi ia memperhalus kurva ekuitas, meredam tekanan psikologis, dan membantumu tetap disiplin. Di dunia nyata, slippage, spread, dan komisi mengurangi hasil: uji di akun demo dulu."
+    },
+    {
+     "type": "p",
+     "text": "Setelah TP1 dan BEP, sisa posisi boleh dikelola dengan struktur: BUY, geser SL ke bawah Higher Low terbaru di M15/H1 yang sudah terkonfirmasi; SELL, ke atas Lower High terbaru. Geser hanya setelah struktur baru TERBENTUK dan candle CLOSE, dan jangan terlalu rapat: beri ruang di bawah atau atas swing."
+    },
+    {
+     "type": "p",
+     "text": "News high impact akan rilis dan kamu tidak mau menanggung volatilitasnya"
+    },
+    {
+     "type": "p",
+     "text": "Akhir sesi trading yang sudah ditetapkan di plant \"Perasaan tidak enak\" bukan alasan objektif.m Jika kamu sering ingin menutup karena takut, kecilkan lot di"
+    },
+    {
+     "type": "p",
+     "text": "Itu Hope. Satu kali melonggarkan SL bisa menghapus puluhan trade disiplin."
+    },
+    {
+     "type": "p",
+     "text": "1. Posisi SELL 2651.00, SL 2656.00. Harga naik ke 2654 dan kamu ingin geser SL ke 2658 \"biar aman\". Boleh?"
+    },
+    {
+     "type": "p",
+     "text": "Tidak. SL tidak pernah digeser menjauh dari entry. Itu Hope."
+    },
+    {
+     "type": "p",
+     "text": "Tidak (0.015). Partial 50% butuh minimal 0.02 lot. Pakai satu TP dengan BEP di +1R, atau tunggu equity cukup."
+    },
+    {
+     "type": "p",
+     "text": "3. Setelah TP1 (+$7) SL sisa di BEP. Harga berbalik menyentuh 2651.00. Hasil trade?"
+    },
+    {
+     "type": "p",
+     "text": "Latihan 4.5: (1) Untuk tiap setup di Latihan 4.2 dan 4.3, tulis tabel manajemen: kapan BEP, kapan partial, di mana TP2. (2) Ambil 20 trade demo, hitung hasil (a) semua ke TP1, (b) semua ke TP2, (c) partial 50% + BEP; mana yang cocok dengan datamu? (3) Dua minggu catat setiap keinginan menggeser SL atau menutup di luar plan, beserta emosi pemicunya. POIN KUNCI"
+    }
+   ],
+   "key_points": [
+    "SL tidak pernah digeser menjauh; hanya ke arah profit.",
+    "BEP di +1R atau setelah TP1; jangan terlalu dini.",
+    "Standar MPT: tutup 50% di TP1, SL sisa ke BEP, sisa menuju TP2.",
+    "Partial butuh minimal 0.02 lot; tutup lebih awal hanya dengan alasan objektif."
+   ],
+   "briefing": "Entry membuatmu masuk ke trade. Manajemen membuatmu bertahan di market. Ikuti tabelmu, bukan detak jantungmu."
+  }
+ ],
+ "m5": [
+  {
+   "code": "5.1",
+   "title": "Jurnaling Profesional",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pesawat punya kotak hitam agar setiap kejadian bisa ditelusuri. Jurnal trading adalah kotak hitammu: setiap keputusan, angka, dan emosi tercatat. ATURAN EMAS MPT"
+    },
+    {
+     "type": "p",
+     "text": "Trade yang tidak dijurnal dianggap TIDAK PERNAH TERJADI. Pelanggaran: stop trading sampai jurnal lengkap (Modul 1, R4 Repercussion)."
+    },
+    {
+     "type": "p",
+     "text": "Sub-bab ini menjawab tiga hal: APA yang dicatat, KAPAN dicatat, dan BAGAIMANA mencatatnya agar benar-benar bisa dianalisis."
+    },
+    {
+     "type": "p",
+     "text": "ptdalam $ dan R, durasi Entry, SL, TP, lot, risiko, hasil Alasan entry, kondisi emosi, kepatuhan plan, Contoh"
+    },
+    {
+     "type": "p",
+     "text": "Apakah strategiku menguntungkan? Mengapa hasilnya begitu? Apa yang diubah?"
+    },
+    {
+     "type": "p",
+     "text": "Banyak trader hanya mencatat angka. Padahal penyebab loss berulang hampir selalu ada di data kualitatif: terburu-buru, takut, ragu, atau melanggar aturan."
+    },
+    {
+     "type": "p",
+     "text": "Nilai 8 dari 10 dan 80 dari 100 sama-sama 80%. Dengan cara yang sama, profit $20 dari risiko $10 dan profit $200 dari risiko $100 sama-sama +2R. R mengubah dolar yang berbeda-beda menjadi satu skala."
+    },
+    {
+     "type": "p",
+     "text": "Hasil dalam dolar menyesatkan karena ukuran akun dan lot berubah-ubah. MPT memakai R-multiple: hasil trade dibagi risiko awal. Dengan R, trade dari akun berbeda dan waktu berbeda bisa dibandingkan langsung."
+    },
+    {
+     "type": "p",
+     "text": "R = HASIL TRADE ($) ÷ RISIKO AWAL ($) Risiko awal $10: loss kena SL = -$10 ÷ $10 = -1R."
+    },
+    {
+     "type": "p",
+     "text": "Skala R untuk risiko awal $10: profit $22 = +2.2R, profit $7 = +0.7R. Hasil trade"
+    },
+    {
+     "type": "bullet",
+     "text": "1R adalah loss normal. -2R berarti ada pelanggaran SL."
+    },
+    {
+     "type": "p",
+     "text": "R langsung menunjukkan kualitas trade, dan memudahkan hitungan expectancy serta profit factor di 5.2."
+    },
+    {
+     "type": "p",
+     "text": "Di dolar, Dina menang. Di kualitas trade, Eko dua kali lebih baik: ia hanya mempertaruhkan seperlima dari risiko Dina. Jika Dina juga rugi $50, itu -1R; rugi m$100 dari risiko $50 berarti -2R (SL dilanggar). Dina: profit $50, tetapi risiko awalnya $50. Hasil = 50 ÷ 50 = +1R. Eko: profit $20 dengan risiko awal $10. Hasil = 20 ÷ 10 = +2R."
+    },
+    {
+     "type": "p",
+     "text": "ID trade, tanggal, jam (WIB), pair, arah; setup dan grade; alignment H4 / H1 / M15; entry, SL, TP1, TP2; lot, risiko ($ dan %); skor emosi 1-10"
+    },
+    {
+     "type": "p",
+     "text": "Kepatuhan plan (Ya/Tidak); kode kesalahan; screenshot sebelum/sesudah; catatan dan pelajaran"
+    },
+    {
+     "type": "p",
+     "text": "Alasan entry yang ditulis setelah profit atau loss hampir pasti berubah menjadi cerita yang membenarkan hasil. Tulis alasanmu sebelum hasil diketahui."
+    },
+    {
+     "type": "p",
+     "text": "Setelah exit: screenshot hasil akhir dengan penanda t entry dan exit. Nama file konsisten: [ID]_[pair]_[tanggal]_before / after. Simpan per bulan agar mudah ditinjau. Sebelum entry: screenshot M15 dan H1 yang menunjukkan level, trigger, SL, dan TP."
+    },
+    {
+     "type": "p",
+     "text": "Beri anotasi singkat: apa yang kamu lihat dan mengapa masuk."
+    },
+    {
+     "type": "p",
+     "text": "Jurnal emosi dan perilaku Perluas catatan emosi dari Modul 1 (sub-bab 1.2). Untuk setiap trade, jawab empat pertanyaan:"
+    },
+    {
+     "type": "p",
+     "text": "Apa yang kurasakan sebelum entry? (tenang, takut ketinggalan, ingin balas dendam, bosan)"
+    },
+    {
+     "type": "p",
+     "text": "Apakah aku mengikuti plan 100%? Jika tidak, bagian mana yang kulanggar?"
+    },
+    {
+     "type": "p",
+     "text": "Apa yang kurasakan saat posisi berjalan? (cemas, serakah, yakin)"
+    },
+    {
+     "type": "p",
+     "text": "Jika trade yang sama muncul lagi, apa yang sama dan apa yang berbeda?"
+    },
+    {
+     "type": "p",
+     "text": "Geser SL menjauh, BEP terlalu dini, partial tidak sesuai plan"
+    },
+    {
+     "type": "p",
+     "text": "Loss yang terjadi dengan plan yang dipatuhi bukan kesalahan. Itu bagian dari probabilitas. Kode \"-\" tetap boleh diikuti hasil -1R."
+    },
+    {
+     "type": "p",
+     "text": "Dua entri ilustratif dengan lot sesuai rumus MPT.pPada XAUUSD, 1 pip = 0.1 point, sehingga jarak 5 point = 50 pips. Contoh jurnal terisi"
+    },
+    {
+     "type": "p",
+     "text": "Entry 4150.00 · SL 4155.00 (50 pips) · TP1 4143.00 (70 pips) · TP2 4135.00 (150 pips)"
+    },
+    {
+     "type": "p",
+     "text": "0.01 lot di TP1 = +$7 (+0.7R), SL sisa ke BEP, 0.01 lot di TP2 = +$15 (+1.5R)"
+    },
+    {
+     "type": "p",
+     "text": "Cek hitungan: lot = $10 ÷ (50 × $10) = 0.02. Partial: 70 pips × $0.10 = $7; 150 pips × $0.10 = $15; total $22 ÷ $10 = 2.2R. TRADE #015"
+    },
+    {
+     "type": "p",
+     "text": "Entry sebelum candle close karena ingin \"membalas\" loss sebelumnya."
+    },
+    {
+     "type": "p",
+     "text": "Setelah loss, jeda 30 menit sebelum membuka trade berikutnya."
+    },
+    {
+     "type": "p",
+     "text": "Trade #015 hanya loss -1R, tetapi harga sebenarnya adalah kebiasaan buruknya. Jurnal membuat kebiasaan itu terlihat dan bisa dihitung."
+    },
+    {
+     "type": "p",
+     "text": "Mencatat hanya saat profit: jadinya album foto, bukan alat evaluasi Jurnal terlalu rumit"
+    },
+    {
+     "type": "p",
+     "text": "Catat semua, terutama loss dan trade yang melanggar Mulai sederhana; tambah kolom hanya jika dipakai saat audit"
+    },
+    {
+     "type": "p",
+     "text": "2. Hari ini kamu loss -$10 (risiko $10), tetapi geser SL sehingga harga kena SL lama di -$20. Berapa R dan kodenya?"
+    },
+    {
+     "type": "bullet",
+     "text": "$20 ÷ $10 = -2R. Kode M (Manajemen: SL digeser menjauh), tidak patuh plan."
+    },
+    {
+     "type": "p",
+     "text": "3. Alasan entry baru ditulis setelah trade profit. Apa risikonya?"
+    },
+    {
+     "type": "p",
+     "text": "Hindsight bias: otak menyusun cerita yang membenarkan hasil, sehingga kesalahan tidak terlihat. Tulis alasan SEBELUM hasil diketahui."
+    }
+   ],
+   "key_points": [
+    "Trade tak dijurnal dianggap tidak pernah terjadi.",
+    "Catat angka (kuantitatif) dan konteks (kualitatif); pakai R-multiple: R = hasil ÷ risiko awal.",
+    "Tiga titik waktu: entry (alasan sebelum hasil), exit, akhir hari. Screenshot sebelum dan sesudah.",
+    "Kode kesalahan A / E / M / R / P membuat kesalahan bisa dihitung."
+   ],
+   "briefing": "Loss -1R yang terjadi karena plan dipatuhi bukan dosa. Loss -2R karena SL digeser: itu yang kita buru. Template jurnal trade MPT Kolom wajib dikelompokkan menurut tahap pengisian. Mulai sederhana; template 40 kolom akan ditinggalkan dalam seminggu. Tahap Jurnal tidak menghakimimu. Ia hanya menunjukkan apa yang sebenarnya terjadi. Itu sebabnya ia berharga."
+  },
+  {
+   "code": "5.2",
+   "title": "Audit Jurnal Mingguan",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Mencatat adalah separuh pekerjaan. Separuh lainnya: membaca catatan itu dengan jujur, lalu mengubahnya menjadi satu perbaikan yang spesifik."
+    },
+    {
+     "type": "p",
+     "text": "Weekly Review memperluas Ritual harian (Modul 1, Framework 4R) ke level mingguan, sesuai Aturan Wajib: \"Setiap minggu HARUS ada evaluasi.\" TUJUAN WEEKLY REVIEW"
+    },
+    {
+     "type": "p",
+     "text": "Bukan menghakimi diri sendiri. Tujuannya menemukan SATU hal yang paling layak diperbaiki minggu depan."
+    },
+    {
+     "type": "p",
+     "text": "Motor yang diservis tiap bulan jarang mogok di jalan. Weekly Review adalah servis berkala strategimu: kecil, rutin, dan menemukan baut longgar sebelum jadi kerusakan besar."
+    },
+    {
+     "type": "p",
+     "text": "Lengkapi jurnal (10 menit) Isi sisa kolom dan screenshot yang belum terisi."
+    },
+    {
+     "type": "p",
+     "text": "Hitung metrik inti (10 menit) Win rate, total R, expectancy, profit factor, kepatuhan."
+    },
+    {
+     "type": "p",
+     "text": "Belah data (15 menit) Kelompokkan hasil per setup, grade, jam, dan emosi."
+    },
+    {
+     "type": "p",
+     "text": "Telaah pelanggaran (15 menit) Semua trade berkode kesalahan; hitung biayanya dalam R."
+    },
+    {
+     "type": "p",
+     "text": "Pilih satu fokus (5 menit) Tulis aturan barunya. Rencana minggu depan (5 menit) Beri skor kepatuhan dan tentukan Reward atau Repercussion."
+    },
+    {
+     "type": "p",
+     "text": "Lakukan di hari dan jam yang sama setiap minggu (misalnya Sabtu pagi), saat market tutup dan emosi tenang."
+    },
+    {
+     "type": "p",
+     "text": "Skor Kepatuhan adalah metrik nomor satu. Hasil jangka pendek dipengaruhi probabilitas, tetapi kepatuhan sepenuhnya di bawah kendalimu."
+    },
+    {
+     "type": "p",
+     "text": "Akun $1,000, risiko tetap $10 (1%) per trade, 10 trade dalam seminggu. Semua angka di bawah ini ilustratif."
+    },
+    {
+     "type": "p",
+     "text": "Puncak $1,025 (setelah #3) ke $1,005 (setelah #5): 20 ÷ 1,025"
+    },
+    {
+     "type": "p",
+     "text": "Minggu ini berakhir +2.0R, tetapi lembah di trade #4-#5 dan #8 berasal dari pelanggaran, bukan dari pasar."
+    },
+    {
+     "type": "p",
+     "text": "Profit +2.0R tampak oke, tetapi kepatuhan hanya 70%. Tujuh trade patuh menghasilkan +5.0R; tiga trade melanggar (#4, #5, #8) menghabiskan -3.0R. Tanpa pelanggaran, minggu ini bisa +5.0R."
+    },
+    {
+     "type": "p",
+     "text": "Sepuluh trade terlalu sedikit untuk menyimpulkan strategi. Fokus pada kepatuhan."
+    },
+    {
+     "type": "p",
+     "text": "Minggu X: 10 trade, +2.0R, kepatuhan 70% (contoh di atas). Minggu Y: 10 trade, +2.0R, kepatuhan 100%. Hasil sama, tetapi Minggu Y menang karena prosesnya benar, sehingga bisa diulang. Minggu X menang walau 3 trade melanggar plan: keberuntungan seperti itu tidak bisa diandalkan. Karena itu Reward (R3) diberikan untuk Minggu Y, bukan Minggu X."
+    },
+    {
+     "type": "p",
+     "text": "Audit kesalahan: hitung biayanya dalam R Jangan hanya menulis \"aku sering FOMO\". Hitung berapa mahal kebiasaan itu. Angka membuatmu serius. Dari minggu contoh: Kode"
+    },
+    {
+     "type": "p",
+     "text": "Kebocoran terbesar: kesalahan Eksekusi (E). Total biaya -3.0R sama dengan R trade yang melanggar."
+    },
+    {
+     "type": "p",
+     "text": "Aturan Satu Fokus (Rule of One) t Pilih SATU perbaikan per minggu. Memperbaiki lima hal sekaligus berarti memperbaiki nol. Dari contoh di atas, fokusnya jelas:"
+    },
+    {
+     "type": "p",
+     "text": "Tidak menekan BUY/SELL sebelum candle M15 close. Pasang alarm 1 menit sebelum close."
+    },
+    {
+     "type": "p",
+     "text": "Scorecard mingguan Salin template ini di akhir setiap Weekly Review. Berikut versi yang sudah terisi dari minggu contoh: Item"
+    },
+    {
+     "type": "p",
+     "text": "Template kosong yang sama: minggu ke / periode; jumlah trade; win rate; total R (= $); expectancy; profit factor; kepatuhan (target ≥ 90%); max loss beruntun; drawdown (Normal / Warning / Danger / Critical); kebocoran terbesar; satu fokus; aturan baru; Reward bila kepatuhan ≥ 90%."
+    },
+    {
+     "type": "p",
+     "text": "Total hasil sering menyembunyikan cerita sebenarnya. Belah data menjadi kelompok. Contoh rekap 4 minggu (20 trade, risiko $10 per trade): 8 profit rata-rata +2.0R (+16R), 10 loss rata-rata -1.0R (-10R), 2 BEP (0R). Metrik"
+    },
+    {
+     "type": "p",
+     "text": "Rata-rata win dua kali rata-rata loss. Dengan RRR 1:2, titik impas ada di win rate 1 ÷ (1 + 2) = 33.3% (sebelum biaya trading), jadi 40% sudah di atasnya. Per grade"
+    },
+    {
+     "type": "p",
+     "text": "Grade A menyumbang +7R, lebih besar dari total bersih. Tiga trade Grade C yang seharusnya di-skip menghapus 2R."
+    },
+    {
+     "type": "p",
+     "text": "Setup A lebih konsisten daripada Setup B; mungkin Setup B perlu aturan retest yang lebih ketat."
+    },
+    {
+     "type": "p",
+     "text": "Trade patuh (Grade A + B: 17 trade) menghasilkan +8R; trade yang melanggar (3 trade) -2R."
+    },
+    {
+     "type": "p",
+     "text": "Kapan performaku terbaik atau terburuk? Adakah hari yang konsisten buruk?"
+    },
+    {
+     "type": "p",
+     "text": "Ukuran sampel dan kapan mengubah strategi DATA SEDIKIT MUDAH MENIPU"
+    },
+    {
+     "type": "p",
+     "text": "Sepuluh trade dengan win rate 70% tidak membuktikan apa pun, dan lima loss beruntun belum berarti strategi rusak. Jumlah trade"
+    },
+    {
+     "type": "p",
+     "text": "Terlalu sedikit untuk menyimpulkan strategi. Fokus pada kepatuhan."
+    },
+    {
+     "type": "p",
+     "text": "Indikasi awal. Boleh menyesuaikan aturan kecil, jangan ubah strategi."
+    },
+    {
+     "type": "p",
+     "text": "Ubah strategi hanya jika: (1) sampel cukup besar, (2) kepatuhanmu tinggi, dan (3) expectancy tetap negatif. Jika kepatuhan rendah, masalahnya bukan strategi, melainkan eksekusi. Review bulanan (ringkas) Setiap akhir bulan, gabungkan empat scorecard mingguan dan jawab: Apakah expectancy positif dan tren membaik? Apakah kepatuhan naik dan jenis pelanggaran berkurang? Adakah setup, jam, atau pair yang sebaiknya ditinggalkan atau difokuskan? Apakah aturan baru dari Weekly Review bekerja?"
+    },
+    {
+     "type": "p",
+     "text": "Dani punya 12 trade: 5 loss beruntun lalu 3 profit. Expectancy sementara negatif dan ia ingin ganti strategi. Periksa: sampel 12 (di bawah 20: belum cukup), kepatuhan 100%. Loss yang patuh plan adalah probabilitas. Keputusan: jangan ubah strategi, lanjutkan sampai 50+ trade, lalu nilai lagi. Kesalahan audit"
+    },
+    {
+     "type": "p",
+     "text": "Periksa: loss patuh plan = probabilitas; loss tidak patuh = eksekusi"
+    },
+    {
+     "type": "p",
+     "text": "1. Sepuluh trade: 3 profit rata-rata +3R, 6 loss -1R, 1 BEP. Hitung total R, win rate, expectancy, profit factor."
+    },
+    {
+     "type": "p",
+     "text": "Total = 9 - 6 = +3R. Win rate 3 ÷ 10 = 30%. Expectancy 3 ÷ 10 = +0.30R. Profit factor 9 ÷ 6 = 1.5. Positif walau win rate hanya 30% (titik impas RRR 1:3 adalah 25%)."
+    },
+    {
+     "type": "p",
+     "text": "2. Profit minggu ini +$40, tetapi kepatuhan 60%. Apakah ini minggu yang baik?"
+    },
+    {
+     "type": "p",
+     "text": "3. Kepatuhan 95%, 15 trade, expectancy -0.2R. Ganti strategi?"
+    },
+    {
+     "type": "p",
+     "text": "Belum. Hasil bisa karena keberuntungan; kepatuhan adalah metrik nomor satu. Cari trade yang melanggar, hitung biayanya dalam R, pilih satu fokus. Belum. Sampel di bawah 20 terlalu kecil. Kumpulkan lebih banyak trade; ubah strategi hanya jika sampel cukup, kepatuhan tinggi, dan expectancy tetap negatif."
+    }
+   ],
+   "key_points": [
+    "Weekly Review 60 menit, hari dan jam tetap; tujuannya satu perbaikan, bukan menghakimi.",
+    "Metrik inti: win rate, rata-rata R, expectancy m (harus positif), profit factor (di atas 1.0), kepatuhan (target POIN KUNCI",
+    "Belah data per grade, setup, jam, emosi, dan kode kesalahan; hitung biaya kesalahan dalam R.",
+    "Rule of One: satu fokus per minggu. Ukuran sampel menentukan seberapa jauh kamu boleh menyimpulkan."
+   ],
+   "briefing": "Perhatikan: profitnya hijau, tetapi kepatuhannya merah. Reward diberikan untuk disiplin, bukan untuk keberuntungan. CONTOH: KASUS: DUA MINGGU YANG MIRIP Pasar tidak sedang menghukummu. Cek dulu: apakah loss itu patuh plan? Jika ya, itu probabilitas. Jika tidak, itu pekerjaan rumahmu."
+  },
+  {
+   "code": "5.3",
+   "title": "Scaling Up Plan",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Setelah beberapa minggu profit, bisikan itu datang: \"Aku sudah terbukti. Naikkan modal dan lot.\" Di titik inilah banyak trader yang baru menemukan konsistensi justru kehilangan segalanya. Scaling up bukan hadiah atas profit. Scaling up adalah konsekuensi dari bukti: data jurnal yang menunjukkan kamu menguntungkan DAN disiplin dalam waktu cukup panjang. ATURAN EMAS MPT"
+    },
+    {
+     "type": "p",
+     "text": "Naikkan MODAL secara bertahap berdasarkan BUKTI. Jangan naikkan RPT karena PERASAAN."
+    },
+    {
+     "type": "p",
+     "text": "Euforia: beberapa minggu profit membuat percaya diri berlebihan, lalu RPT dinaikkan diam-diam."
+    },
+    {
+     "type": "p",
+     "text": "Tekanan nominal: 1% dari $1,000 adalah $10, tetapi 1% dari $10,000 adalah $100. Persentasenya sama, rasanya sangat berbeda."
+    },
+    {
+     "type": "p",
+     "text": "Kebutuhan uang: menaikkan modal karena butuh penghasilan mendorong keputusan emosional."
+    },
+    {
+     "type": "p",
+     "text": "Sampel kecil: profit 3 minggu bisa jadi keberuntungan, bukan edge."
+    },
+    {
+     "type": "p",
+     "text": "Ingat tabel Modul 2: loss 50% membutuhkan profit 100% untuk kembali impas. Risiko kehilangan lebih besar daripada peluang mempercepat."
+    },
+    {
+     "type": "p",
+     "text": "Pendaki tidak langsung dari kaki gunung ke puncak; ia berhenti di pos untuk menyesuaikan tubuh dengan ketinggian. Level scaling adalah pos pendakian, dan masa adaptasi RPT 0.5% adalah waktu menyesuaikan diri dengan \"udara tipis\" nominal yang lebih besar."
+    },
+    {
+     "type": "p",
+     "text": "RPT tetap maksimal 1%. Yang bertambah modal, sehingga risiko nominal naik proporsional dan tetap terkendali."
+    },
+    {
+     "type": "p",
+     "text": "Jika masuk zona drawdown tertentu, turun satu level tanpa rasa malu."
+    },
+    {
+     "type": "p",
+     "text": "Positif (rata-rata R per trade di atas 0; contoh target 0.2R atau lebih)"
+    },
+    {
+     "type": "p",
+     "text": "Tidak pernah masuk zona Danger (di atas 10%) selama periode itu"
+    },
+    {
+     "type": "p",
+     "text": "Itu bukan kegagalan. Itu hanya berarti kamu perlu waktu lebih banyak untuk membuktikan."
+    },
+    {
+     "type": "p",
+     "text": "Dito: 4 bulan di level 1, 80 trade lengkap, expectancy +0.30R, kepatuhan 94%, drawdown terdalam 8%, Weekly Review lengkap, emosi stabil. Rencana modal tambahan: dari uang cicilan bulanan. Periksa gate: durasi, trade, expectancy, kepatuhan, drawdown (8% adalah Warning, bukan Danger: lolos), jurnal, mental: semua lolos. Syarat 8 gagal: modal tambahan bukan dana siap hilang."
+    },
+    {
+     "type": "p",
+     "text": "Jawabannya: BELUM. Dito boleh naik setelah memakai dana yang memang siap hilang."
+    },
+    {
+     "type": "p",
+     "text": "Naik satu tangga setelah gate lulus. Turun satu tangga jika drawdown masuk Danger (di atas 10%)."
+    },
+    {
+     "type": "p",
+     "text": "Contoh dengan M = $1,000 (RPT 1%, maksimal 3 trade per hari, XAUUSD, SL 50 pips; lot = risiko ÷ (50 × $10), dibulatkan ke bawah): Level"
+    },
+    {
+     "type": "p",
+     "text": "Cek: $15 ÷ 500 = 0.03 lot (50 × $0.30 = $15); $20 ÷ 500 = 0.04 lot (50 × $0.40 = $20). Tercepat, level 3 tercapai setelah 3 + 3 bulan di akun live, di luar masa demo. PERSENTASE TIDAK BERUBAH"
+    },
+    {
+     "type": "p",
+     "text": "Hanya nominalnya yang naik. Yang kamu uji di setiap level adalah apakah disiplinmu bertahan saat angka di layar bertambah besar."
+    },
+    {
+     "type": "p",
+     "text": "Scale down dan masa adaptasipt Scaling bukan jalan satu arah. Hubungkan dengan m batas drawdown MPT (Modul 2, sub-bab 2.5):"
+    },
+    {
+     "type": "p",
+     "text": "RPT turun menjadi 0.5%, hanya setup Grade A, scaling ditahan"
+    },
+    {
+     "type": "p",
+     "text": "Stop trading 1 bulan, konsultasi mentor, kembali ke level 0 (demo) bila perlu"
+    },
+    {
+     "type": "p",
+     "text": "Equity puncak $1,200 turun ke $1,050. Penurunan = ($1,200 - $1,050) ÷ $1,200 = 150 ÷ 1,200 = 12.5%: zona Danger. Stop trading 1 minggu, audit, lalu turun satu level."
+    },
+    {
+     "type": "p",
+     "text": "Menurunkan level bukan kemunduran. Itu manajemen risiko tingkat lanjut: melindungi modal agar kamu tetap bisa bermain jangka panjang. Masa adaptasi setelah naik level"
+    },
+    {
+     "type": "p",
+     "text": "Minggu 1-2: RPT 0.5%. Contoh di level 2 ($1,500): risiko $7.50. Pada SL 50 pips, lot = 7.5 ÷ 500 = 0.015, dibulatkan ke bawah menjadi 0.01 (risiko nyata 50 × $0.10 = $5)."
+    },
+    {
+     "type": "p",
+     "text": "Pantau skor emosi harian; jika di bawah 7, kembali ke lot lebih kecil."
+    },
+    {
+     "type": "p",
+     "text": "Isi jurnal emosi tambahan: apa yang berubah saat angka menjadi lebih besar?"
+    },
+    {
+     "type": "p",
+     "text": "Kembali ke RPT 1% hanya jika kepatuhan tetap 90% atau lebih."
+    },
+    {
+     "type": "p",
+     "text": "Memutar seluruh profit tampak menarik di atas kertas, tetapi menarik sebagian secara berkala memberi bukti bahwa trading menghasilkan uang nyata, dan itu bagian dari Reward (R3). Opsi"
+    },
+    {
+     "type": "p",
+     "text": "Tarik persentase tetap dari profit tiap bulan (misalnya sepertiga)"
+    },
+    {
+     "type": "p",
+     "text": "Trader dengan penghasilan lain yang stabil Kebanyakan Plan Warrior"
+    },
+    {
+     "type": "p",
+     "text": "Tentukan kebijakan ini SEBELUM profit datang dan tulis dip Trading Plan. Keputusan yang dibuat saat euforia biasanya buruk."
+    },
+    {
+     "type": "p",
+     "text": "Profit bulan ini $120. Kebijakanmu: tarik sepertiga = 120 ÷ 3 = $40; sisa $80 tetap di akun untuk menuju gate level berikutnya."
+    },
+    {
+     "type": "p",
+     "text": "Contoh angka dan persentase di sub-bab ini bersifat ILUSTRATIF. Sesuaikan dengan kondisi keuangan pribadimu. MPT bukan penasihat keuangan dan tidak menjamin hasil trading. Trading mengandung risiko kehilangan modal."
+    },
+    {
+     "type": "p",
+     "text": "Menaikkan RPT setelah winning streak (\"sedang hot, jadi 3%\")"
+    },
+    {
+     "type": "p",
+     "text": "Awal kejatuhan: satu rangkaian loss menghapus profit berminggu-minggu"
+    },
+    {
+     "type": "bullet",
+     "text": "Sudah trading di level ini minimal 3 bulan ☐ Minimal 60 trade tercatat lengkap ☐ Expectancy positif dan stabil ☐ Kepatuhan rata-rata 90% atau lebih ☐ Tidak pernah masuk drawdown Danger (di atas 10%) ☐ Seluruh Weekly Review dilakukan ☐ Skor emosi stabil, tidak ada revenge trading ☐ Modal tambahan adalah dana yang siap hilang ☐ Rencana masa adaptasi tertulis (RPT 0.5% selama 2 minggu) ☐ Kebijakan penarikan profit tertulis"
+    },
+    {
+     "type": "p",
+     "text": "1. M = $3,000. Berapa modal level 3, risiko per trade 1%, maksimal risiko harian, dan lot pada SL 100 pips?"
+    },
+    {
+     "type": "p",
+     "text": "Level 3 = 2 × 3,000 = $6,000. Risiko $60; harian 3 × 60 = $180. Lot = 60 ÷ (100 × $10) = 0.06 (cek: 100 × $0.60 = $60)."
+    },
+    {
+     "type": "p",
+     "text": "2. Equity puncak $2,000 turun ke $1,660. Drawdown dan tindakannya?"
+    },
+    {
+     "type": "p",
+     "text": "3. Profit 3 minggu berturut-turut, kamu ingin RPT jadi 2% karena \"sedang hot\". Apa jawabannya?"
+    },
+    {
+     "type": "p",
+     "text": "(2,000 - 1,660) ÷ 2,000 = 17%: Critical. Stop trading 1 bulan, konsultasi mentor, kembali ke demo bila perlu. Tidak. Yang boleh naik hanya modal, lewat gate 8 syarat dan minimal 3 bulan; RPT tetap maksimal 1%. Tiga minggu adalah sampel kecil."
+    }
+   ],
+   "key_points": [
+    "Scale MODAL, bukan RPT: RPT tetap maksimal 1%.",
+    "Naik hanya jika 8 syarat gate lengkap; satu syarat kurang berarti BELUM.",
+    "Naik satu tingkat setiap kali, lalu 2 minggu pertama dengan RPT 0.5%.",
+    "Turun satu level jika drawdown masuk Danger; kepatuhan di bawah 80% selama 2 minggu menahan scaling."
+   ],
+   "briefing": "Gerbang tidak peduli seberapa besar keinginanmu. Delapan lampu hijau, baru melangkah. Satu merah, kita tunggu. Tangga Scaling MPT Angka modal bersifat relatif terhadap modal awal (M), agar bisa disesuaikan dengan kemampuanmu. LEVEL 4 Lanjut Pertumbuhan yang sehat dibangun anak tangga demi anak tangga. Yang melompat biasanya jatuh. Naik, Warrior, tetapi dengan bukti."
+  }
+ ],
+ "m6": [
+  {
+   "code": "6.1",
+   "title": "Protokol Pasca-Margin Call",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Layar merah, notifikasi stop out, jantung berdebar. Di detik itu ada dorongan kuat untuk setor lagi dan \"membalas\". Hampir semua kerusakan terparah terjadi setelah margin call, bukan karena margin call itu sendiri. Margin call terjadi ketika ekuitas tidak lagi cukup menopang posisi terbuka. Menurut tabel Level Margin di Modul 2, di bawah 100% broker mulai memperingatkan atau menutup posisi, dan di bawah 50% terjadi Stop Out: semua posisi ditutup paksa. Angka ini berbeda tiap broker, jadi selalu cek ketentuan brokermu. ATURAN EMAS MPT PASCA-MC"
+    },
+    {
+     "type": "p",
+     "text": "KEPUTUSAN PERTAMA = TIDAK MEMBUAT KEPUTUSAN TRADING Berhenti dulu. Pulihkan dulu. Baru analisis."
+    },
+    {
+     "type": "p",
+     "text": "Hampir semua margin call lahir dari beberapa pelanggaran prinsip yang sudah kamu pelajari. Kabar baiknya: semuanya bisa diperbaiki. Penyebab umum"
+    },
+    {
+     "type": "p",
+     "text": "Tanpa Stop Loss, berharap harga kembali Lot terlalu besar, RPT jauh di atas 1%"
+    },
+    {
+     "type": "p",
+     "text": "Dengan RPT 1% dan SL aktif, 10 loss beruntun hanya menurunkan akun sekitar 9,6% (0,99 pangkat 10 = 0,904). Itu masih level Warning, jauh dari margin call. Margin call hampir selalu butuh pelanggaran aturan."
+    },
+    {
+     "type": "p",
+     "text": "Equity $1,000, XAUUSD, SL seharusnya 100 pips. Lot sesuai aturan: $10 ÷ (100 × $10) = 0.01. Pelanggar memakai 0.10 lot (nilai $1 per pip) dan mencabut SL. Harga bergerak melawan 600 pips (60 point). Rugi 0.10 lot: 600 × $1 = $600, equity tinggal $400 (-60%), butuh +150% untuk kembali. Dengan lot 0.01: 600 × $0.10 = $60 (-6%, hanya Warning) dan SL sudah menutup posisi jauh lebih awal."
+    },
+    {
+     "type": "p",
+     "text": "Protokol 72 Jam MPT Pemulihan awal dibagi tiga fase. Ikuti urutannya, jangan dipercepat. Fase 1 | Jam 0-1: Hentikan pendarahan"
+    },
+    {
+     "type": "p",
+     "text": "Cek akun, bukan ingatan Pastikan tidak ada posisi atau order pending yang tidak kamu inginkan."
+    },
+    {
+     "type": "p",
+     "text": "Tarik napas 5 menit Pakai teknik pernapasan 4-6 di sub-bab 6.2."
+    },
+    {
+     "type": "p",
+     "text": "Tahan dompet Jangan setor dana tambahan. Jangan meminjam untuk trading."
+    },
+    {
+     "type": "p",
+     "text": "Hubungi satu orang tepercaya Cukup katakan apa yang terjadi. Tidak perlu solusi."
+    },
+    {
+     "type": "p",
+     "text": "Dokumentasikan fakta: screenshot riwayat transaksi, saldo, dan catatan jurnal. Tanpa opini, tanpa hukuman."
+    },
+    {
+     "type": "p",
+     "text": "Istirahat fisik: makan, minum, tidur. Keputusan saat kurang tidur hampir selalu buruk."
+    },
+    {
+     "type": "p",
+     "text": "Tunda keputusan besar: ganti broker, ganti strategi, berhenti total, atau setor ulang."
+    },
+    {
+     "type": "p",
+     "text": "Fase 3 | Jam 24-72: Autopsi Lakukan Autopsi Trading terstruktur (template m di bawah)."
+    },
+    {
+     "type": "p",
+     "text": "Hitung dampak keuangan secara jujur: sisa dana, kewajiban, dan apakah dana yang hilang memang dana siap hilang."
+    },
+    {
+     "type": "p",
+     "text": "Putuskan sementara: istirahat penuh minimal 2 minggu sebelum masuk Fase Rekonstruksi (6.3)."
+    },
+    {
+     "type": "p",
+     "text": "Tulis pelajaran utama dalam satu kalimat dan kirim ke accountability partner."
+    },
+    {
+     "type": "p",
+     "text": "Dokter UGD tidak bertanya \"siapa yang salah\" sebelum menghentikan pendarahan. Urutannya: hentikan, stabilkan, baru cari penyebab. Autopsi di jam 24-72 bekerja sama: kepala dingin dulu, baru analisis."
+    },
+    {
+     "type": "p",
+     "text": "Autopsi trading: cari akar, bukan tersangka Autopsi bukan untuk menghakimi, tetapi untuk memahami. Gunakan 5 Whys: tanyakan \"mengapa\" berulang sampai menemukan akar."
+    },
+    {
+     "type": "p",
+     "text": "1. Mengapa? Posisi BUY XAUUSD floating loss besar. 2. Mengapa? Tidak ada Stop Loss. 3. Mengapa? Saya mencabut SL karena yakin harga akan balik. 4. Mengapa? Saya tidak mau mengakui analisis saya salah. 5. Mengapa? Takut loss pertama terasa seperti gagal. Akar: ego dan takut pada loss kecil. Perbaikan: SL otomatis yang tidak boleh dicabut (aturan tertulis) dan latihan menerima -1R sebagai biaya."
+    },
+    {
+     "type": "p",
+     "text": "Berapa RPT sebenarnya per trade? Apakah ada SL? Berapa total risiko terbuka?"
+    },
+    {
+     "type": "p",
+     "text": "Berapa margin terpakai? Berapa free margin sebelum kejadian?"
+    },
+    {
+     "type": "p",
+     "text": "Adakah setup valid dengan alignment H4/H1/M15, atau entry karena dorongan?"
+    },
+    {
+     "type": "p",
+     "text": "Apakah SL pernah digeser menjauh atau dicabut? Adakah averaging down?"
+    },
+    {
+     "type": "p",
+     "text": "Emosi apa yang dominan sebelum keputusan fatal? Adakah tekanan di luar trading?"
+    },
+    {
+     "type": "bullet",
+     "text": "RPT 1% ☐ Stop Loss ☐ Maks 3 trade ☐ Cooling Off ☐ Pre-Market Ritual ☐ Margin"
+    },
+    {
+     "type": "p",
+     "text": "Kalau uang yang hilang adalah uang hidup Jika dana yang hilang adalah dana siap hilang (Modul 2), fokusmu adalah pemulihan trading dan mental. Tetapi jika berasal dari kebutuhan hidup, tabungan penting, atau pinjaman, prioritasmu berubah: stabilkan keuangan dulu."
+    },
+    {
+     "type": "p",
+     "text": "Susun anggaran darurat dan bicarakan dengan keluarga atau orang tepercaya."
+    },
+    {
+     "type": "p",
+     "text": "Bila ada utang atau kewajiban mendesak, pertimbangkan berkonsultasi dengan penasihat keuangan atau lembaga yang berwenang."
+    },
+    {
+     "type": "p",
+     "text": "MPT bukan penasihat keuangan. Bagian ini hanya prinsip umum agar keputusan trading tidak lahir dari keputusasaan."
+    },
+    {
+     "type": "p",
+     "text": "Masalah jarang di strategi, lebih sering di eksekusi dan risiko"
+    },
+    {
+     "type": "p",
+     "text": "Langsung mencoba \"balik modal\". Keinginan cepat pulih mendorong risiko lebih besar, dan kerugian kedua biasanya lebih parah dari yang pertama (lihat Recovery Math di 6.3)."
+    },
+    {
+     "type": "p",
+     "text": "Menganggap MC sebagai kesialan murni. Kejadian ekstrem memang ada, tetapi dengan RPT 1% dan SL aktif hasilnya loss kecil, bukan margin call."
+    },
+    {
+     "type": "p",
+     "text": "Menghukum diri berlebihan. Rasa bersalah tidak membuatmu disiplin, justru membuatmu impulsif atau menghindar. Tujuannya akuntabilitas, bukan hukuman."
+    },
+    {
+     "type": "p",
+     "text": "Jangan. Setor impulsif adalah revenge trading dengan modal lebih besar. Jalankan Fase 1 dulu."
+    },
+    {
+     "type": "p",
+     "text": "2. Mengapa autopsi memakai 5 Whys, bukan berhenti di \"tidak pakai SL\"?"
+    },
+    {
+     "type": "p",
+     "text": "Itu baru gejala. Akar (ego, takut loss kecil) menentukan aturan pencegah yang benar-benar efektif."
+    },
+    {
+     "type": "p",
+     "text": "3. Kerugianmu berasal dari uang kebutuhan hidup. Apa yang berubah?"
+    },
+    {
+     "type": "p",
+     "text": "Prioritas bergeser ke stabilisasi keuangan. Jangan menutup kerugian lewat trading, jangan meminjam, bicarakan dengan orang tepercaya atau penasihat keuangan."
+    }
+   ],
+   "key_points": [
+    "Keputusan pertama pasca-MC: tidak membuat keputusan trading.",
+    "Protokol 72 Jam: hentikan pendarahan (0-1 jam), stabilisasi (1-24 jam), autopsi (24-72 jam).",
+    "Autopsi memakai 5 Whys dan mencari akar yang bisa dikendalikan.",
+    "Jika uang yang hilang adalah uang hidup, stabilkan keuangan lebih dulu. Jangan setor atau meminjam."
+   ],
+   "briefing": "Margin call adalah alarm yang terlambat. Ritual, jurnal, dan aturanmu adalah alarm yang datang lebih awal. Jam pertama: tangan lepas dari mouse. 1. Akunmu baru terkena stop out dan kamu ingin setor $500 untuk \"menyelamatkan\" akun. Apa yang MPT sarankan?"
+  },
+  {
+   "code": "6.2",
+   "title": "Mengatasi Trauma Loss",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Angka di akun bisa dipulihkan. Rasa takut menekan tombol entry setelahnya sering kali jauh lebih lama bertahan."
+    },
+    {
+     "type": "p",
+     "text": "Kerugian besar bukan hanya peristiwa keuangan, tetapi juga peristiwa emosional yang nyata. Kamu mungkin terkejut, malu, marah, bersalah, takut, atau justru mati rasa. Semua itu reaksi manusiawi, bukan kelemahan. Riset psikologi perilaku menunjukkan kerugian umumnya terasa lebih menyakitkan daripada keuntungan senilai terasa menyenangkan. Itu sebabnya loss besar bisa memengaruhi keputusanmu lama setelah saldo berubah. PRINSIP MPT"
+    },
+    {
+     "type": "p",
+     "text": "Mengelola emosi bukan menekannya, melainkan mengenalinya lalu memilih tindakan."
+    },
+    {
+     "type": "p",
+     "text": "Equity $1,000, RPT 1% = $10. Dua loss beruntun: -$20, equity $980 (-2%). Aturan: Cooling Off."
+    },
+    {
+     "type": "p",
+     "text": "Jika kena SL: equity $950, drawdown 5%, tepat di batas pt Warning, hanya dalam satu hari. Jeda 10-30-60 memutus rantai ini sebelum entry."
+    },
+    {
+     "type": "p",
+     "text": "Dorongan \"membalas\": entry 0.03 lot, SL 100 pips. Risikonya 100 × $0.30 = $30 (3%), tiga kali lipat plan."
+    },
+    {
+     "type": "p",
+     "text": "Polanya sering mirip proses berduka. Tidak selalu berurutan, dan setiap orang berbeda. Reaksi"
+    },
+    {
+     "type": "p",
+     "text": "Tanda trauma trading Jika setelah loss besar kamu mengalami hal berikut, itu sinyal bahwa sisi mentalmu perlu ditangani, bukan hanya strategimu. Gejala"
+    },
+    {
+     "type": "p",
+     "text": "Sederhana dan bisa dilakukan siapa saja. Pilih 2-3 yang paling cocok dan jadikan kebiasaan. 1. Pernapasan 4-6 (5 menit)"
+    },
+    {
+     "type": "p",
+     "text": "Napas lambat menenangkan respons tubuh terhadap stres. Duduk nyaman, bahu rileks. Tarik napas lewat hidung 4 hitungan, buang perlahan lewat mulut 6 hitungan, ulangi 10-15 kali. Pakai sebelum membuka platform, setelah loss, dan saat dorongan impulsif muncul."
+    },
+    {
+     "type": "p",
+     "text": "2. Grounding 5-4-3-2-1 Bawa perhatian ke saat ini ketika pikiran berputar: 5 hal yang kamu lihat, 4 yang sentuh, 3 yang dengar, 2 yang cium, 1 yang rasakan di mulut (atau satu napas dalam)."
+    },
+    {
+     "type": "p",
+     "text": "Kencangkan lalu lepaskan kelompok otot satu per satu: 5 detik tegang, 10 detik rileks. Urutannya tangan, lengan, bahu, wajah, perut, kaki. Cocok menjelang tidur. 4. Journaling ekspresif Selama 3 hari berturut-turut, tulis 15-20 menit tentang kerugianmu: apa yang terjadi, apa yang kamu rasakan, apa maknanya. Jujur untuk diri sendiri, tanpa memperbaiki bahasa. Hari ketiga, akhiri dengan: \"Apa yang bisa saya pelajari?\" 5. Reframing pikiran Pikiran otomatis setelah loss sering ekstrem dan menggeneralisasi. Gantilah dengan versi yang akurat dan konstruktif."
+    },
+    {
+     "type": "p",
+     "text": "\"Saya melanggar aturan X pada kejadian ini. Saya bisa memperbaikinya.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Market tidak peduli padaku. Yang bisa kukendalikan adalah risiko dan eksekusi.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Setup berikutnya selalu ada. Menunggu adalah posisi yang valid.\""
+    },
+    {
+     "type": "p",
+     "text": "Jalan kaki 20-30 menit, peregangan, atau olahraga ringan mengurangi ketegangan dan memperbaiki tidur. Tidak perlu intens. Konsistensi lebih penting daripada beratnya. 7. Pisahkan identitas dari akun"
+    },
+    {
+     "type": "p",
+     "text": "\"Aku bukan saldo akunku.\" Tulis tiga hal tentang dirimu yang tidak berhubungan dengan trading."
+    },
+    {
+     "type": "p",
+     "text": "Bicara dengan orang tepercaya (teman, keluarga, mentor, atau sesama Plan Warrior) terbukti meringankan beban. Kamu tidak harus menanggung ini sendirian. ANALOGI PESAN YANG DIKIRIM SAAT MARAH"
+    },
+    {
+     "type": "p",
+     "text": "Pesan yang ditulis saat marah hampir selalu kamu sesali setelah dibaca ulang. Entry saat emosi sama: tombolnya sekali klik, penyesalannya tidak bisa ditarik. Jeda 10-30-60 adalah \"simpan sebagai draf\" untuk keputusan trading."
+    },
+    {
+     "type": "p",
+     "text": "Protokol darurat emosi: Jeda 10-30-60 Gunakan saat dorongan untuk \"membalas\" atau trading impulsif muncul."
+    },
+    {
+     "type": "p",
+     "text": "Jika setelah 60 menit dorongan masih kuat dan kamu baru saja loss, berhentilah trading hari itu. Ini sejalan dengan aturan Cooling Off (2 loss berturut-turut) dan sanksi R4 di Modul 1."
+    },
+    {
+     "type": "p",
+     "text": "Pernapasan 4-6 (pagi dan malam), tidak membuka platform, tidur cukup"
+    },
+    {
+     "type": "p",
+     "text": "Journaling hari ke-3 dan tulis \"Apa yang bisa saya pelajari?\""
+    },
+    {
+     "type": "p",
+     "text": "Tulis 3 hal tentang dirimu di luar trading, lakukan satu aktivitas yang kamu nikmati"
+    },
+    {
+     "type": "p",
+     "text": "Nilai kondisi emosi 1-10. Jika masih di bawah 6, lanjutkan istirahat dan pertimbangkan bantuan profesional"
+    },
+    {
+     "type": "p",
+     "text": "Teknik di atas mendukung pemulihan sehari-hari, tetapi tidak menggantikan tenaga profesional. Pertimbangkan bicara dengan psikolog, psikiater, atau konselor jika kamu mengalami:"
+    },
+    {
+     "type": "p",
+     "text": "Sulit tidur, makan, atau berkonsentrasi lebih dari dua minggu"
+    },
+    {
+     "type": "p",
+     "text": "Kesulitan menjalani pekerjaan, studi, atau hubungan sehari-hari"
+    },
+    {
+     "type": "p",
+     "text": "Jika terpikir untuk menyakiti diri sendiri, segera hubungi orang terdekat, layanan darurat setempat, atau tenaga profesional kesehatan jiwa SEKARANG. Kamu tidak perlu menghadapinya sendirian. Uang bisa dicari kembali."
+    },
+    {
+     "type": "p",
+     "text": "Mencari bantuan adalah tindakan berani dan sejalan dengan semangat Plan Warrior: mengenali kebutuhan, lalu mengambil langkah yang tepat. Kesalahan umum mengatasi trauma loss"
+    },
+    {
+     "type": "p",
+     "text": "Menekan emosi dan berpura-pura baik-baik saja. Emosi yang dikubur biasanya muncul kembali sebagai keputusan impulsif."
+    },
+    {
+     "type": "p",
+     "text": "Langsung trading untuk \"menyembuhkan\" diri. Trading bukan terapi. Kembali dalam kondisi emosional hanya mengulang siklus."
+    },
+    {
+     "type": "p",
+     "text": "Mengatasi dengan alkohol, begadang, atau isolasi. Semuanya merusak penilaian. Pilih kebiasaan yang memulihkan."
+    },
+    {
+     "type": "p",
+     "text": "Tawar-menawar (dan dorongan membalas). Pengganti: \"Targetku sekarang kepatuhan, bukan kecepatan pulih.\""
+    },
+    {
+     "type": "p",
+     "text": "10 detik: napas 3 kali, lepas mouse. 30 menit: jalan, minum, jauhi layar. 60 menit atau esok: baca ulang plan dan jurnal. Masih kuat dan baru loss: stop hari itu."
+    },
+    {
+     "type": "p",
+     "text": "3. Sudah 3 minggu kamu sulit tidur dan kehilangan minat pada hobi. Tekniknya sudah dicoba. Apa langkah berikutnya?"
+    },
+    {
+     "type": "p",
+     "text": "Bicara dengan psikolog, psikiater, atau konselor. Gejala lebih dari dua minggu adalah tanda perlu bantuan profesional."
+    }
+   ],
+   "key_points": [
+    "Emosi pasca-loss itu wajar. Yang berbahaya adalah emosi yang mengambil keputusan.",
+    "Pilih 2-3 dari 8 teknik: pernapasan 4-6, grounding, relaksasi otot, journaling, reframing, gerak fisik, pisahkan identitas, dukungan sosial.",
+    "Jeda 10-30-60 memutus dorongan revenge trading.",
+    "Skor emosi di bawah 6 setelah 7 hari, atau gejala lebih dari dua minggu: cari bantuan profesional."
+   ],
+   "briefing": "Tenang bukan berarti tidak merasakan apa-apa. Tenang adalah memilih tindakan di tengah perasaan. Rasakan, catat, lalu kembali ke plan. 1. Setelah 2 loss kamu merasa \"harus balik modal sekarang\". Pikiran ini masuk kategori reaksi apa, dan apa pengganti akuratnya?"
+  },
+  {
+   "code": "6.3",
+   "title": "Recovery Roadmap",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "\"Kapan aku boleh kembali ke market?\" Jawabannya bukan \"secepatnya\" dan bukan \"tidak m bukti. pernah\". Jawabannya: bertahap, berdasarkan"
+    },
+    {
+     "type": "p",
+     "text": "Recovery Roadmap adalah peta lima fase yang membawamu kembali ke trading live dengan fondasi lebih kuat. Prinsipnya sama dengan scaling up (5.3): setiap fase punya gerbang, dan kamu tidak naik fase sebelum gerbangnya lolos."
+    },
+    {
+     "type": "p",
+     "text": "TARGET PEMULIHAN = KEPATUHAN, BUKAN BALIK MODAL Kepatuhan yang konsisten akan membawa hasilnya sendiri."
+    },
+    {
+     "type": "p",
+     "text": "Mengapa \"balik modal cepat\" berbahaya Recovery Math dari Modul 2: semakin dalam turunnya akun, semakin besar kenaikan yang dibutuhkan untuk kembali. Rumusnya sederhana."
+    },
+    {
+     "type": "p",
+     "text": "KEBUTUHAN = 1 ÷ (1 - DD) - 1 Contoh: DD 20% → 1 ÷ 0,8 - 1 = 25%."
+    },
+    {
+     "type": "p",
+     "text": "Semakin dalam drawdown, semakin tidak simetris jalan pulangnya. Pesan"
+    },
+    {
+     "type": "p",
+     "text": "Mengejar angka sebesar itu dengan cepat hanya mungkin dengan risiko besar, dan risiko besar adalah jalan tercepat menuju margin call berikutnya."
+    },
+    {
+     "type": "p",
+     "text": "Equity $1,000 turun ke $400 (-60%). Kebutuhan = 1 ÷ 0,4 - 1 = 150%, setara $600 dari $400. Ilustrasi MPT (RPT 0.5%, +0.3R, 40 trade/bulan) memberi sekitar 6% per bulan secara teori. Dengan bunga-berbunga, 1,06 pangkat 16 ≈ 2,54, jadi sekitar 16 bulan, itu pun jika expectancy bertahan."
+    },
+    {
+     "type": "p",
+     "text": "Kesimpulan: mengejar +150% \"dalam seminggu\" berarti berjudi. Pemulihan sehat diukur dalam bulan."
+    },
+    {
+     "type": "p",
+     "text": "Gagal gerbang? Tetap di fase itu atau mundur satu fase. Pelanggaran berat? Kembali ke Fase 1, tanpa rasa malu. Fase"
+    },
+    {
+     "type": "p",
+     "text": "Skor emosi stabil 7+, autopsi selesai, aturan pencegah tertulis"
+    },
+    {
+     "type": "p",
+     "text": "Tinjau Modul 1-5, perbaiki aturan, siapkan Trading Plan baru"
+    },
+    {
+     "type": "p",
+     "text": "Total 11-22 minggu adalah penjumlahan durasi minimal tiap fase (1+2+4+4 sampai 2+4+8+8). Itu batas bawah, bukan target. Gerbang yang menentukan, bukan kalender."
+    },
+    {
+     "type": "p",
+     "text": "Setelah operasi, atlet tidak langsung bertanding. Ia terapi dulu (Fase 1-2), latihan di lapangan tanpa lawan (demo), bermain 10 menit di laga uji coba (live mikro), baru kembali ke tim utama (Tangga Scaling). Dokter menilai dari kondisi, bukan kalender."
+    },
+    {
+     "type": "p",
+     "text": "Fase 1 dan 2: Stabilisasi dan Rekonstruksi Fase 1. Selesaikan Protokol 72 Jam dan Rencana Pemulihan Mental 7 Hari. Tidak ada trading sama sekali. Output: laporan autopsi, aturan pencegah baru, kondisi emosi stabil. Fase 2. Bangun ulang sistemmu dari temuan autopsi:"
+    },
+    {
+     "type": "p",
+     "text": "Tulis Trading Plan baru: setup yang diizinkan (A dan B), RPT, batas trade harian, aturan SL dan BEP."
+    },
+    {
+     "type": "p",
+     "text": "Tambahkan aturan pencegah dari autopsi sebagai aturan tertulis."
+    },
+    {
+     "type": "p",
+     "text": "Siapkan jurnal dan template Daily Trading Plan (4.1 dan 5.1)."
+    },
+    {
+     "type": "p",
+     "text": "Tentukan accountability partner dan jadwal check-in mingguan."
+    },
+    {
+     "type": "p",
+     "text": "Fase 3: Bukti di demo Demo bukan hukuman. Ini cara membangun kembali kepercayaan pada diri sendiri tanpa risiko uang nyata. Standarnya sama dengan live:"
+    },
+    {
+     "type": "p",
+     "text": "Jurnal lengkap untuk setiap trade dan Weekly Review tiap minggu."
+    },
+    {
+     "type": "p",
+     "text": "Gerbang: minimal 60 trade dengan kepatuhan 90% atau lebih (setidaknya 54 dari 60 trade sesuai aturan)."
+    },
+    {
+     "type": "p",
+     "text": "Kembali ke live dengan skala yang sengaja dibuat kecil. Tujuannya melatih kembali perilaku di bawah tekanan uang nyata, bukan mencari profit besar. Parameter"
+    },
+    {
+     "type": "p",
+     "text": "Equity $500, RPT 0.5% → risiko $2.50 per trade. Batas rugi harian 2 × $2.50 = $5 (1%). SL 25 pips: LOT = $2.50 ÷ (25 × $10) = 0.01. Verifikasi: 25 × $0.10 = $2.50 ✓ SL 100 pips: $2.50 ÷ (100 × $10) = 0.0025, di bawah lot minimum 0.01. Jangan dipaksa: cari SL lebih dekat, tunggu equity naik, atau skip."
+    },
+    {
+     "type": "p",
+     "text": "Pada equity $500, RPT 0.25% = $1.25. Dengan SL 25 pips, lot ideal 0.005, di bawah minimum 0.01 (0.01 lot × 25 pips = $2.50 = 0.5%). Maka RPT 0.25% di akun sekecil ini hanya cocok untuk SL sangat dekat (≤12 pips: 12 × $0.10 = $1.20). Jika tidak, pakai RPT 0.5% atau skip. Jangan pernah memaksakan lot melebihi RPT."
+    },
+    {
+     "type": "p",
+     "text": "Mundur fase adalah bagian dari sistem yang melindungimu, bukan tanda kegagalan."
+    },
+    {
+     "type": "p",
+     "text": "Fase 5: Kembali ke Tangga Scaling Setelah gerbang Fase 4 lolos (minimal 1-2 bulan live mikro dengan kepatuhan 90%+ dan tanpa drawdown Danger), kamu masuk Level 1 Tangga Scaling (5.3). Dari sini ikuti Scaling Gate seperti trader lain. Tidak ada jalan pintas. CONTOH: GAMBARAN LOGIKA WAKTU (BUKAN PREDIKSI ATAU JAMINAN)"
+    },
+    {
+     "type": "p",
+     "text": "Fase 4: RPT 0.5%, expectancy +0.3R per trade. Ekspektasi per trade = 0.3 × 0.5% = 0.15% equity. Dengan sekitar 40 trade per bulan: 40 × 0.15% = 6% per bulan, hanya secara teori. Realitasnya expectancy bisa jauh lebih kecil atau negatif, dan hasil bulanan berfluktuasi."
+    },
+    {
+     "type": "p",
+     "text": "Pelajarannya: pemulihan yang sehat berlangsung berbulan-bulan. Jika kamu menargetkan sembuh dalam beberapa hari, kamu sedang berjudi, bukan memulihkan diri."
+    },
+    {
+     "type": "p",
+     "text": "Kontrak Pemulihan Plan Warrior Salin, isi, tanda tangani, dan serahkan kepada accountability partner-mu. Boleh juga dibuat sebelum kamu pernah mengalami margin call."
+    },
+    {
+     "type": "p",
+     "text": "Mengirim laporan kepatuhan mingguan kepada: ______________________."
+    },
+    {
+     "type": "p",
+     "text": "Mundur satu fase jika melanggar aturan berat. Tanggal: ________ Tanda tangan: ________"
+    },
+    {
+     "type": "p",
+     "text": "Bagian paling jujur dari roadmap ini adalah pertanyaan: apakah trading cocok untukmu saat ini? Jawabannya bisa \"ya\", \"belum\", atau \"tidak\". Semuanya valid."
+    },
+    {
+     "type": "p",
+     "text": "Terus melanggar aturan walau sudah berkali-kali autopsi? Mungkin kamu perlu lebih banyak waktu atau dukungan."
+    },
+    {
+     "type": "p",
+     "text": "Trading membuatmu stres berkepanjangan atau menekan keuangan? Menjeda atau berhenti adalah keputusan sehat."
+    },
+    {
+     "type": "p",
+     "text": "Belum punya dana siap hilang? Tidak ada kewajiban untuk trading live."
+    },
+    {
+     "type": "p",
+     "text": "Menjadi Plan Warrior bukan berarti harus selalu bertempur. Warrior yang bijak tahu kapan maju, kapan bertahan, dan kapan beristirahat. Checklist kesiapan kembali ke live"
+    },
+    {
+     "type": "bullet",
+     "text": "Laporan autopsi selesai dan aturan pencegah tertulis ☐ Kondisi emosi stabil (skor 7 atau lebih) selama minimal 2 minggu ☐ Trading Plan baru tertulis dan dibahas dengan accountability partner ☐ Minimal 60 trade demo dengan kepatuhan 90% atau lebih ☐ Modal live berasal dari dana siap hilang (bukan pinjaman) ☐ RPT awal 0.25-0.5% dan batas rugi harian sudah ditetapkan ☐ Kontrak Pemulihan sudah ditandatangani"
+    },
+    {
+     "type": "bullet",
+     "text": "Jadwal check-in mingguan sudah disepakati Kesalahan umum dalam recovery"
+    },
+    {
+     "type": "p",
+     "text": "Melompati fase. Dari margin call langsung ke live \"kecil\". Tanpa autopsi dan bukti di demo, perilaku lama akan kembali."
+    },
+    {
+     "type": "p",
+     "text": "Mengukur pemulihan dengan saldo. Fokus pada angka membuatmu mengejar profit. Ukur dengan skor kepatuhan dan kualitas proses."
+    },
+    {
+     "type": "p",
+     "text": "Merahasiakan rencana pemulihan. Tanpa saksi, aturan mudah dilanggar. Accountability partner menaikkan peluang konsistensi. BRIEFING ARKA"
+    },
+    {
+     "type": "p",
+     "text": "Gerbang tidak bisa dinegosiasikan. Jika kamu gagal di satu gerbang, kita tetap di fase itu atau mundur satu langkah. Itu bukan hukuman, itu navigasi."
+    },
+    {
+     "type": "p",
+     "text": "1. Di Fase 3 kamu menyelesaikan 60 trade demo dengan 50 sesuai aturan. Lolos gerbang?"
+    },
+    {
+     "type": "p",
+     "text": "50 ÷ 60 = 83.3%, di bawah 90% (minimal 54 dari 60). Belum lolos, tetap di Fase 3."
+    },
+    {
+     "type": "p",
+     "text": "2. Di Fase 4 equity awal $500 dan kamu melanggar SL. Apa tindakannya?"
+    },
+    {
+     "type": "p",
+     "text": "3. Mengapa target pemulihan adalah kepatuhan, bukan balik modal?"
+    },
+    {
+     "type": "p",
+     "text": "Stop live 1 minggu, kembali ke Fase 3 (demo). Tanpa penalti rasa malu. Mengejar saldo mendorong risiko besar (jalan cepat ke margin call berikutnya). Kepatuhan konsisten membawa hasilnya sendiri."
+    }
+   ],
+   "key_points": [
+    "Target pemulihan adalah kepatuhan, bukan balik",
+    "Recovery Math: kebutuhan = 1 ÷ (1 - DD) m- 1. DD 50% butuh +100%, DD 80% butuh +400%. POIN KUNCI",
+    "Lima fase berbasis gerbang: Stabilisasi, Rekonstruksi, Demo (60+ trade, 90%+), Re-entry Mikro (RPT 0.25-0.5%), Tangga Scaling.",
+    "Mundur fase adalah bagian dari sistem, dan \"belum\" atau \"tidak\" adalah jawaban yang valid."
+   ],
+   "briefing": ""
+  }
+ ]
+}

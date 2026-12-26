@@ -1,0 +1,20 @@
+# Local/VPS stack: MongoDB + FastAPI + nginx-served React build.  Usage: docker compose up -d --build
+services:
+  mongo:
+    image: mongo:7
+    volumes: [mongo-data:/data/db]
+  backend:
+    build: ./backend
+    env_file: ./backend/.env
+    environment:
+      MONGO_URL: mongodb://mongo:27017
+      UPLOAD_DIR: /data/uploads
+    volumes: [uploads:/data/uploads]
+    depends_on: [mongo]
+  frontend:
+    build: ./frontend
+    ports: ["80:80"]
+    depends_on: [backend]
+volumes:
+  mongo-data:
+  uploads:
